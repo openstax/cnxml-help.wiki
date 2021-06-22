@@ -1,0 +1,2739 @@
+
+
+<h1 id="cnx_eip_help_title">Introduction to CNXML tags</h1>
+
+<div><a href="#tags">CNXML tag list</a></div>
+
+<table border="0" cellspacing="0" cellpadding="0" id="cnx_eip_help_taglist">
+<tbody>
+<tr>
+<td valign="top">
+<ul class="bullet">
+<li class="item"><a href="#para">para</a></li>
+<li class="item"><a href="#section">section</a></li>
+<li class="item"><a href="#code">code</a> (block)</li>
+<li class="item"><a href="#list">list</a></li>
+<li class="item"><a href="#equation">equation</a></li>
+<li class="item"><a href="#note">note</a></li>
+<li class="item"><a href="#exercise">exercise</a></li>
+<li class="item"><a href="#example">example</a></li>
+<li class="item"><a href="#table">table</a></li>
+</ul>
+</td>
+<td valign="top">
+<ul class="bullet">
+<li class="item"><a href="#rule">rule</a></li>
+<li class="item"><a href="#definition">definition</a></li>
+<li class="item"><a href="#quote">quote</a> (block)</li>
+<li class="item"><a href="#figure">figure</a></li>
+<li class="item"><a href="#preformat">preformat</a> (block)</li>
+</ul>
+</td>
+<td valign="top">
+<ul class="bullet">
+<li class="item"><a href="#media">media</a></li>
+<li class="item"><a href="#emphasis">emphasis</a></li>
+<li class="item"><a href="#quote">quote</a> (inline)</li>
+<li class="item"><a href="#foreign">foreign</a></li>
+<li class="item"><a href="#code">code</a> (inline)</li>
+<li class="item"><a href="#sub">sub</a></li>
+<li class="item"><a href="#sup">sup</a></li>
+<li class="item"><a href="#preformat">preformat</a> (inline)</li>
+<li class="item"><a href="#link">link</a></li>
+<li class="item"><a href="#cite">cite</a></li>
+<li class="item"><a href="#term">term</a></li>
+<li class="item"><a href="#title">title</a></li>
+</ul>
+</td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+<div id="para"><h1 id="cnx_eip_help_title">Using the 
+            &lt;para&gt; tag
+          </h1></div>
+
+
+  The <code class="codeline">para</code> tag contains a paragraph of 
+  text. The text may contain other CNXML elements and markup.
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;para id="para1"&gt;
+  Prince Andrei was on duty that day and in 
+  constant attendance on the Commander in 
+  Chief.
+&lt;/para&gt;
+&lt;para id="para2"&gt;
+  At six o'clock in the evening Kutuzov went 
+  to the Emperor's headquarters, and after 
+  remaining but a short time with him, went 
+  to the Grand Marshal of the Court, Count 
+  Tolstoy.  
+&lt;/para&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <p class="para" id="para1">
+      Prince Andrei was on duty that day and in constant 
+      attendance on the Commander in Chief.
+          </p>
+          <p class="para" id="para2">
+      At six o'clock in the evening Kutuzov went to the Emperor's 
+      headquarters, and after remaining but a short time with him, 
+      went to the Grand Marshal of the Court, Count Tolstoy.  
+          </p>
+        
+      </div>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong>
+</h2>
+<ul class="bullet"><li class="item">
+<b>id</b> <i>(required)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li></ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong>
+</h2>
+<div class="para" id="cnx_eip_help_children">
+<a href="#title">title</a> (one, optional), <a href="#term">term</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#foreign">foreign</a>, <a href="#emphasis">emphasis</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#code">code</a>, <a href="#preformat">preformat</a>, <a href="#quote">quote</a>, <a href="#note">note</a>, <a href="#list">list</a>, <a href="#media">media</a>, <a href="#footnote">footnote</a>, <a href="#link">link</a>, <a href="#newline">newline</a>, <a href="#space">space</a>, <a href="#definition">definition</a>, <a href="#example">example</a>, <a href="#figure">figure</a>, <a href="#table">table</a>, <a href="#rule">rule</a>, <a href="#equation">equation</a>, <a href="#exercise">exercise</a>, Unicode text</div>
+      <h2 class="para-header">
+<span class="title">Parents</span>
+</h2>
+<div class="para" id="cnx_eip_help_parents">
+<a href="#content">content</a>, <a href="#section">section</a>, <a href="#preformat">preformat</a>, <a href="#quote">quote</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#example">example</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#statement">statement</a>, <a href="#proof">proof</a>, <a href="#entry">entry</a>
+</div>
+
+
+
+
+
+
+
+<div id="section"><h1 id="cnx_eip_help_title">Using the 
+            &lt;section&gt; tag
+          </h1></div>
+
+
+  The <code class="codeline">section</code> tag divides a document into 
+  sections, topics, subsections, or subtopics.
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;section id="res"&gt;
+  &lt;title&gt;Resistor&lt;/title&gt; 
+  &lt;para id="para2"&gt;
+ .
+ .
+ .
+  &lt;/para&gt;
+&lt;/section&gt;
+&lt;section id="cap"&gt;
+  &lt;title&gt;Capacitor&lt;/title&gt;
+  &lt;para id="para3"&gt;
+ .
+ .
+ .
+  &lt;/para&gt;
+&lt;/section&gt;
+&lt;section id="ind"&gt;
+  &lt;title&gt;Inductor&lt;/title&gt;
+  &lt;para id="para4"&gt;
+ .
+ .
+ .
+  &lt;/para&gt;
+&lt;/section&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <div class="section" id="res">
+            <h3 class="section-header"><strong class="title">Resistor</strong></h3>
+            <p class="para" id="para2">
+         .
+         .
+         .
+            </p>
+          </div>
+          <div class="section" id="cap">
+            <h3 class="section-header"><strong class="title">Capacitor</strong></h3>
+            <p class="para" id="para3">
+         .
+         .
+         .
+            </p>
+          </div>
+          <div class="section" id="ind">
+            <h3 class="section-header"><strong class="title">Inductor</strong></h3>
+            <p class="para" id="para4">
+         .
+         .
+         .
+            </p>
+          </div>
+        
+      </div>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong>
+</h2>
+<ul class="bullet">
+<li class="item">
+<b>type</b> <i>(optional)</i>: 
+      
+          Defines the type of section. Type can be any user-defined value that reflects the purpose of the section. 
+        </li>
+<li class="item">
+<b>id</b> <i>(required)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li>
+</ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong>
+</h2>
+<div class="para" id="cnx_eip_help_children">
+<a href="#label">label</a> (one, optional), <a href="#title">title</a> (one, optional), <a href="#para">para</a>, <a href="#code">code</a> (block display only), <a href="#section">section</a>, <a href="#definition">definition</a>, <a href="#example">example</a>, <a href="#figure">figure</a>, <a href="#preformat">preformat</a>, <a href="#quote">quote</a>, <a href="#note">note</a>, <a href="#media">media</a> (block display only), <a href="#list">list</a>, <a href="#table">table</a>, <a href="#rule">rule</a>, <a href="#equation">equation</a>, <a href="#exercise">exercise</a>
+</div>
+      <h2 class="para-header">
+<span class="title">Parents</span>
+</h2>
+<div class="para" id="cnx_eip_help_parents">
+<a href="#content">content</a>, <a href="#section">section</a>, <a href="#example">example</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#statement">statement</a>, <a href="#proof">proof</a>
+</div>
+
+
+
+
+
+
+
+
+
+<div id="code"><h1 id="cnx_eip_help_title">Using the 
+            &lt;code&gt; tag
+          </h1></div>
+
+
+      The <code class="codeline">code</code> tag is used to insert a line or 
+      block of computer code (for example a command) into a document.
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;para id="codeexample"&gt;
+  Enter the command &lt;code&gt;ls /etc&lt;/code&gt; to
+  get a listing of configuration files.
+&lt;/para&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <p class="para" id="cd1">
+          Enter the command <code class="codeline">ls /etc</code> to
+           get a listing of configuration files.
+          </p>
+        
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;code display="block" id="popup"&gt;
+   function popUp() {
+       var popmsg = 'Hello &amp;amp; goodbye';
+       alert($popmsg);
+   }
+&lt;/code&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <div id="popup" class="code"><pre class="codeblock"><code>
+   function popUp() {
+       var popmsg = 'Hello &amp; goodbye';
+       alert($popmsg);
+   }
+            </code></pre></div>
+        
+      </div>
+      <p id="cnx_eip_help_code_escaping_cdata" class="para">
+      Note that ampersand and angle bracket characters (<code class="codeline">&amp;</code>, <code class="codeline">&lt;</code>, and <code class="codeline">&gt;</code>) must be 
+        <dfn class="term">escaped</dfn>.  Their escaped equivalents are <code class="codeline">&amp;amp;</code>, <code class="codeline">&amp;lt;</code>, and <code class="codeline">&amp;gt;</code>,
+       respectively.  Alternatively, 
+           one can insert <code class="codeline">&lt;![CDATA[</code> before 
+           the code text and <code class="codeline">]]&gt;</code> after it 
+           to eliminate the need for escaping.
+      </p>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong>
+</h2>
+<ul class="bullet">
+<li class="item">
+<b>display</b> <i>(optional)</i>: 
+      
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">inline - The code will be included in the 
+                current line of text (default).</li>
+            <li class="item">block - The code will be set apart from the 
+                surrounding text. If the display attribute is set to "block", then an id is required.</li>
+		    <li class="item">none - The code will not be displayed.</li>
+          </ul></div>
+        </li>
+<li class="item">
+<b>lang</b> <i>(optional)</i>: 
+      
+        Defines the language contained within the code block, e.g. "PHP," "Visual C#,"
+        or "FORTRAN."
+        </li>
+<li class="item">
+<b>id</b> <i>(required for block display code)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li>
+</ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong>
+</h2>
+<div class="para" id="cnx_eip_help_children">
+<a href="#label">label</a> (one, optional), <a href="#title">title</a> (one, optional), <a href="#term">term</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#foreign">foreign</a>, <a href="#emphasis">emphasis</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#code">code</a>, <a href="#preformat">preformat</a>, <a href="#quote">quote</a>, <a href="#note">note</a>, <a href="#list">list</a>, <a href="#media">media</a> (block display only), <a href="#footnote">footnote</a>, <a href="#link">link</a>, <a href="#newline">newline</a>, <a href="#space">space</a>, <a href="#caption">caption</a>, Unicode text</div>
+      <h2 class="para-header">
+<span class="title">Parents</span>
+</h2>
+<div class="para" id="cnx_eip_help_parents">
+<a href="#title">title</a> (one, optional), <a href="#label">label</a> (one, optional), <a href="#preformat">preformat</a> (code must be block display), <a href="#para">para</a>, <a href="#cite-title">cite-title</a>, <a href="#cite">cite</a>, <a href="#link">link</a>, <a href="#emphasis">emphasis</a>, <a href="#term">term</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#quote">quote</a> (code must be block display), <a href="#foreign">foreign</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a> (code must be block display), <a href="#item">item</a>, <a href="#code">code</a>, <a href="#figure">figure</a>, <a href="#subfigure">subfigure</a>, <a href="#caption">caption</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#entry">entry</a>, <a href="#content">content</a> (code must be block display), <a href="#section">section</a> (code must be block display), <a href="#example">example</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#statement">statement</a>, <a href="#proof">proof</a>, <a href="#audio">audio</a>, <a href="#flash">flash</a>, <a href="#video">video</a>, <a href="#java-applet">java-applet</a>, <a href="#image">image</a>, <a href="#labview">labview</a>, <a href="#download">download</a>
+</div>
+
+
+
+
+
+
+<div id="list"><h1 id="cnx_eip_help_title">Using the 
+            &lt;list&gt; tag
+          </h1></div>
+  
+
+  The <code class="codeline">list</code> tag is used to organize items 
+  into a list. Lists can be either inline or block, and the element
+  offers a variety of different attributes that control the display and
+  behavior of the list.
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;list id="grocerylist"&gt;
+  &lt;title&gt;Grocery List&lt;/title&gt;
+  &lt;item&gt;Milk&lt;/item&gt;
+  &lt;item&gt;Eggs&lt;/item&gt;
+  &lt;item&gt;Sugar&lt;/item&gt;
+&lt;/list&gt; 
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <div id="grocerylist" class="list">
+            <h2 class="list-header"><strong class="title">Grocery List</strong></h2>
+            <ul class="bullet">
+              <li class="item">Milk </li>
+              <li class="item">Eggs </li>
+              <li class="item">Sugar</li>
+            </ul>
+          </div>
+        
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;list id="write-numbers-list"
+      list-type="enumerated"
+      start-value="50"
+      mark-suffix=":"
+      item-sep="."&gt;
+  &lt;title&gt;How to Write Some Numbers&lt;/title&gt;
+  &lt;item&gt;Fifty&lt;/item&gt; 
+  &lt;item&gt;Fifty-one&lt;/item&gt; 
+  &lt;item&gt;Fifty-two&lt;/item&gt;
+&lt;/list&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+        <div class="list" id="write-numbers-list">
+          <h5 class="list-header"><strong class="title">How to Write Some Numbers</strong></h5>
+          <ol class="other">
+            <li class="item" value="50">
+<span class="item-decoration">50:</span> Fifty. </li>
+            <li class="item">
+<span class="item-decoration">51:</span> Fifty-one. </li>
+            <li class="item">
+<span class="item-decoration">52:</span> Fifty-two.</li>
+          </ol>
+        </div>
+        
+      </div>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong>
+</h2>
+<ul class="bullet">
+<li class="item">
+<b>list-type</b> <i>(optional)</i>: 
+      
+            Defines the type of list: Ordered, unordered, or bulleted by <a href="#label">label</a>s on each of the items.
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">bulleted - Bullets the list of items (default).</li>
+            <li class="item">enumerated - Creates a list in which each item is numbered in order.</li>
+            <li class="item">labeled-item - Creates a list ordered by user-specified <a href="#label">label</a>s.</li>
+          </ul></div>
+        </li>
+<li class="item">
+<b>bullet-style</b> <i>(optional)</i>: 
+      
+          Changes the bullet character in front of each list item.  Currently, the supported values are
+          "bullet" (default), "open-circle", "pilcrow", "rpilcrow", "asterisk", "dash", "section", literal text, and "none".
+        </li>
+<li class="item">
+<b>number-style</b> <i>(optional)</i>: 
+      
+          The numeric system used to display an enumerated list. Currently, the supported values are
+		  "arabic" (default), "upper-alpha", "lower-alpha", "upper-roman", and "lower-roman".
+        </li>
+<li class="item">
+<b>start-value</b> <i>(optional)</i>: 
+      
+          The value at which an enumerated list begins incrementing (default is "1"). Must be a positive integer,
+          even for alphabetic or Roman numeral lists.
+        </li>
+<li class="item">
+<b>mark-prefix</b> <i>(optional)</i>: 
+      
+          Adds text before each list item mark (e.g. a bullet in a bulleted list, or a
+          number in an enumerated list).  The default is nothing for all list
+          types.
+        </li>
+<li class="item">
+<b>mark-suffix </b> <i>(optional)</i>: 
+      
+          Adds text after each list item mark (e.g. a bullet in a bulleted list, or a
+          number in an enumerated list).  The default is "." for enumerated lists, ":" for labeled-item lists, 
+          and nothing for other list types.
+        </li>
+<li class="item">
+<b>item-sep</b> <i>(optional)</i>: 
+      
+          The character used between list items.  The default is ";" for inline lists
+          and nothing for block lists.
+        </li>
+<li class="item">
+<b>display</b> <i>(optional)</i>: 
+      
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">block - The list will be set apart from the surrounding text (default). 
+              If the display attribute is set to "block" or is absent, then an id is required.</li>
+            <li class="item">inline - The list will be included in the 
+              current line of text.</li>
+            <li class="item">none - The list will not be displayed.</li>
+          </ul></div>
+        </li>
+<li class="item">
+<b>type</b> <i>(optional)</i>: 
+      
+          Defines the type of list. Type can be any user-defined value that reflects the purpose of the list.
+        </li>
+<li class="item">
+<b>id</b> <i>(optional for inline display lists)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li>
+</ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong>
+</h2>
+<div class="para" id="cnx_eip_help_children">
+<a href="#label">label</a> (one, optional), <a href="#title">title</a> (one, optional), <a href="#item">item</a> (one or more, required)</div>
+      <h2 class="para-header">
+<span class="title">Parents</span>
+</h2>
+<div class="para" id="cnx_eip_help_parents">
+<a href="#content">content</a>, <a href="#section">section</a>, <a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#quote">quote</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#example">example</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#statement">statement</a>, <a href="#proof">proof</a>, <a href="#entry">entry</a>, <a href="#label">label</a>, <a href="#title">title</a>, <a href="#cite-title">cite-title</a>, <a href="#cite">cite</a>, <a href="#link">link</a>, <a href="#emphasis">emphasis</a>, <a href="#term">term</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#foreign">foreign</a>, <a href="#code">code</a>, <a href="#caption">caption</a>, <a href="#audio">audio</a>, <a href="#flash">flash</a>, <a href="#video">video</a>, <a href="#java-applet">java-applet</a>, <a href="#image">image</a>, <a href="#labview">labview</a>, <a href="#download">download</a>
+</div>
+
+
+
+
+
+
+<div id="equation"><h1 id="cnx_eip_help_title">Using the 
+            &lt;equation&gt; tag
+          </h1></div>
+
+
+    The <code class="codeline">equation</code> tag is used to set off 
+    equations in CNXML documents by using the Math Mark-up Language 
+    (MathML) or embedded media to display math.
+        <div class="note">
+          <h2 class="note-header">
+            <span class="cnx_label">Note:</span>
+          </h2> 
+        You are strongly encouraged to use 
+          <code class="codeline">equation</code> with <a href="#http://cnx.org/content/m9008/latest/" target="_blank" class="link">Content MathML</a> 
+        tags when you want to display mathematical formulas or 
+        equations in your CNXML document.
+        </div>
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;equation id="simpleaddmathml"&gt;
+  &lt;title&gt;Addition using MathML&lt;/title&gt;
+  &lt;m:math&gt;
+    &lt;m:apply&gt;
+      &lt;m:eq/&gt;
+      &lt;m:apply&gt;
+        &lt;m:plus/&gt;
+          &lt;m:cn&gt;1&lt;/m:cn&gt;
+          &lt;m:cn&gt;2&lt;/m:cn&gt;
+        &lt;/m:apply&gt;
+      &lt;m:cn&gt;3&lt;/m:cn&gt;
+    &lt;/m:apply&gt;
+  &lt;/m:math&gt;
+&lt;/equation&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <div id="simpleaddmathml" class="equation">
+            <h3 class="equation-header">
+              <strong class="name">Addition using MathML</strong>
+            </h3>
+            <math display="inline" mml="http://www.w3.org/1998/Math/MathML" m="http://www.w3.org/1998/Math/MathML">
+              <semantics>
+                <mrow>
+                  <mrow xmlns="http://www.w3.org/1998/Math/MathML">
+                    <mrow>
+                      <mn>1</mn>
+                      <mo>+</mo>
+                      <mn>2</mn>
+                    </mrow>
+                    <mo>=</mo>
+                    <mn>3</mn>
+                  </mrow>
+                </mrow>
+                <!--
+                  <annotation-xml encoding="MathML-Content">
+                    <apply>
+                      <eq></eq>
+                      <apply>
+                        <plus></plus>
+                        <cn>1</cn>
+                        <cn>2</cn>
+                      </apply>
+                      <cn>3</cn>
+                    </apply>
+                  </annotation-xml>
+                -->
+              </semantics>
+            </math>
+            <span class="equation-number">(1)</span>
+          </div>
+        
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;equation id="simpleaddplain"&gt;
+  &lt;title&gt;Addition without MathML&lt;/title&gt;
+  1 + 2 = 3
+&lt;/equation&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <div id="simpleaddplain" class="equation">
+            <h3 class="equation-header">
+              <strong class="name">
+                    Addition without MathML
+              </strong>
+            </h3>
+          1 + 2 = 3
+            <span class="equation-number">(2)</span>
+          </div>
+        
+      </div>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong>
+</h2>
+<ul class="bullet">
+<li class="item">
+<b>type</b> <i>(optional)</i>: 
+      
+      Defines the type of equation in order to give specialized control over numbering.
+              Equations of the same type are numbered in series (i.e., Equation (1), Equation (2)...).
+              Type can be used in conjunction with <a href="#label">label</a> so that equations of each
+              user-defined type appear with their own label. Type can be any user-defined value that 
+              reflects the purpose of the equation.
+        </li>
+<li class="item">
+<b>id</b> <i>(required)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li>
+</ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong>
+</h2>
+<div class="para" id="cnx_eip_help_children">First, <code class="codeline">equation</code> may contain an optional <a href="#label">label</a> tag.
+        Next, it may contain an optional <a href="#title">title</a> tag. Finally, <code class="codeline">equation</code>
+        must contain either <a href="#media">media</a>, MathML, or Unicode Text.</div>
+      <h2 class="para-header">
+<span class="title">Parents</span>
+</h2>
+<div class="para" id="cnx_eip_help_parents">
+<a href="#content">content</a>, <a href="#section">section</a>, <a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#quote">quote</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#example">example</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#statement">statement</a>, <a href="#proof">proof</a>, <a href="#entry">entry</a>
+</div>
+
+
+
+
+
+
+<div id="note"><h1 id="cnx_eip_help_title">Using the 
+            &lt;note&gt; tag
+          </h1></div>
+
+
+        The <code class="codeline">note</code> tag is used to add additional 
+        information that is related to text in a CNXML document, which 
+        you may want set apart from the current body of text. These 
+        notes can be points of information, cautions, warnings, and so 
+        on.
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;para id="acids"&gt;
+  Chemistry lab was always a lot of fun. We played 
+  with a lot of chemicals such as Sulfuric and 
+  Hydrochloric acid. 
+  &lt;note type="warning" id="dangerous"&gt;
+    Sulfuric and Hydrochloric Acid are very 
+    dangerous. Please handle with caution.
+  &lt;/note&gt;
+&lt;/para&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <div class="para" id="acids">
+            Chemistry lab was always a lot of fun. We 
+            played with a lot of chemicals such as 
+            Sulfuric and Hydrochloric acid. 
+            <div class="note" id="dangerous">
+              <h3 class="note-header">
+                <span class="cnx_label">Warning: </span>
+              </h3>
+              Sulfuric and Hydrochloric 
+              Acid are very dangerous. 
+              Please handle with caution.
+            </div>
+          </div>
+        
+      </div>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong>
+</h2>
+<ul class="bullet">
+<li class="item">
+<b>display</b> <i>(optional)</i>: 
+      
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">block - The note will be set apart from the surrounding text (default).
+              If the display attribute is set to "block" or is absent, then an id is required.
+            </li>
+            <li class="item">inline - The note will be included in the current line of text.
+            </li>
+            <li class="item">none - The note will not be displayed.</li>
+          </ul></div>
+        </li>
+<li class="item">
+<b>type</b> <i>(optional)</i>: 
+      
+          Defines the type of note in order to give specialized control over numbering.
+          Notes of the same type are numbered in series (i.e., Note 1, Rule 2...).
+	  Type can be any user-defined value, but specially supported values ("note", "aside", 
+          "warning", "tip", and "important") will auto-generate a label corresponding to that type.
+        </li>
+<li class="item">
+<b>id</b> <i>(optional for inline display notes)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li>
+</ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong>
+</h2>
+<div class="para" id="cnx_eip_help_children">
+<a href="#label">label</a> (one, optional), <a href="#title">title</a> (one, optional), <a href="#para">para</a>, <a href="#term">term</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#foreign">foreign</a>, <a href="#emphasis">emphasis</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#code">code</a> (block display only), <a href="#preformat">preformat</a>, <a href="#quote">quote</a>, <a href="#note">note</a>, <a href="#list">list</a>, <a href="#media">media</a> (block display only), <a href="#footnote">footnote</a>, <a href="#link">link</a>, <a href="#newline">newline</a>, <a href="#space">space</a>, <a href="#definition">definition</a>, <a href="#example">example</a>, <a href="#figure">figure</a>, <a href="#table">table</a>, <a href="#rule">rule</a>, <a href="#equation">equation</a>, <a href="#exercise">exercise</a>, Unicode text</div>
+      <h2 class="para-header">
+<span class="title">Parents</span>
+</h2>
+<div class="para" id="cnx_eip_help_parents">
+<a href="#content">content</a>, <a href="#section">section</a>, <a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#quote">quote</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#example">example</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#statement">statement</a>, <a href="#proof">proof</a>, <a href="#entry">entry</a>, <a href="#title">title</a>, <a href="#label">label</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#link">link</a>, <a href="#emphasis">emphasis</a>, <a href="#term">term</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#foreign">foreign</a>, <a href="#code">code</a>, <a href="#caption">caption</a>, <a href="#audio">audio</a>, <a href="#flash">flash</a>, <a href="#video">video</a>, <a href="#java-applet">java-applet</a>, <a href="#image">image</a>, <a href="#labview">labview</a>, <a href="#download">download</a>
+</div>
+
+
+
+
+
+
+<div id="exercise"><h1 id="cnx_eip_help_title">Using the 
+            &lt;exercise&gt; tag
+          </h1></div>
+
+
+  The <code class="codeline">exercise</code> tag is used to present a 
+  question or task to the reader, with an optional answer hidden 
+  from view until the reader wants to reveal it. The question or 
+  task is contained within a <a href="#problem">problem</a> tag and the 
+  answer is contained within a <a href="#solution">solution</a> tag, both of 
+  which are inside the <code class="codeline">exercise</code> tag. 
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;exercise id="texas-exercise"&gt;
+  &lt;problem id="texas-problem"&gt;
+    &lt;para id="texas-problem-para"&gt;
+      What is the capital of Texas?
+    &lt;/para&gt;
+  &lt;/problem&gt;
+  &lt;solution id="texas-solution"&gt;
+    &lt;para id="texas-solution-para"&gt;
+      Austin is the capital of Texas.
+    &lt;/para&gt;
+  &lt;/solution&gt;
+&lt;/exercise&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+            <div class="exercise" id="texas-exercise">
+<h3 class="exercise-header">
+                <span class="cnx_label">Exercise 1</span>
+</h3>
+              <div class="problem" id="texas-problem">
+                <p class="para" id="texas-problem-para">
+                     What is the capital of Texas?
+                </p>
+              </div>
+              <div class="solution" id="texas-solution" style="display: none;">
+                <h4 class="solution-header"><span class="cnx_label">Solution</span></h4>
+                <p class="para" id="texas-solution-para">
+                     Austin is the capital of Texas.
+                </p>
+              </div>
+              <div class="solution-toggles" style="display: block;">
+<a href="#" onclick="toggleSolution('texas-exercise',1); return false;"><span class="solution-toggle">
+                      [
+                      Show Solution
+                      ]
+                  </span><span class="solution-toggle" style="display: none;">
+                      [ 
+                      Hide Solution
+                      ]
+                  </span></a>
+              </div>
+            </div>
+        
+      </div>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong>
+</h2>
+<ul class="bullet">
+<li class="item">
+<b>print-placement</b> <i>(optional)</i>: 
+      
+          Determines where the exercise will be placed relative to other content in the PDF version of the document.
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">end - When viewing the PDF version of the content, the exercise will
+              be moved to the end of the chapter (default, except for an <code class="codeline">exercise</code> contained in an   
+              <a href="#example">example</a>).</li>
+            <li class="item">here - The exercise will be displayed inline with the rest of the text (default for an exercise 
+              contained in an <a href="#example">example</a>).</li>
+          </ul></div>
+        </li>
+<li class="item">
+<b>type</b> <i>(optional)</i>: 
+      
+              Defines the type of exercise in order to give specialized control over numbering.
+              Exercises of the same type are labeled in series (i.e., Exercise 1, Exercise 2...).
+              Type can be used in conjunction with <a href="#label">label</a> so that exercises of each
+              user-defined type appear with their own label. Type can be any user-defined value
+              that reflects the purpose of the exercise.
+        </li>
+<li class="item">
+<b>id</b> <i>(required)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li>
+</ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong>
+</h2>
+<div class="para" id="cnx_eip_help_children">
+<a href="#label">label</a> (one, optional), <a href="#title">title</a> (one, optional), <a href="#problem">problem</a> (one, required), <a href="#solution">solution</a> (zero or more), <a href="#commentary">commentary</a> (one, optional)</div>
+      <h2 class="para-header">
+<span class="title">Parents</span>
+</h2>
+<div class="para" id="cnx_eip_help_parents">
+<a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#quote">quote</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#entry">entry</a>, <a href="#content">content</a>, <a href="#section">section</a>, <a href="#example">example</a>, <a href="#meaning">meaning</a>, <a href="#proof">proof</a>, <a href="#statement">statement</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#commentary">commentary</a>
+</div>
+
+
+
+
+
+
+
+<div id="example"><h1 id="cnx_eip_help_title">Using the 
+            &lt;example&gt; tag
+          </h1></div>
+
+
+      The <code class="codeline">example</code> tag is used to contain an 
+      example of something. This is especially useful in connection 
+      with the <a href="#definition">definition</a> tag where it can be used to 
+      give an example of the <a href="#meaning">meaning</a> of a 
+        <a href="#term">term</a>.
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;example id="lincoln-example"&gt;
+  &lt;para id="lincoln-para"&gt;
+    The Lincoln Memorial is an example of a monument.
+  &lt;/para&gt;    
+&lt;/example&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+<div class="example" id="lincoln-example">
+<h3 class="example-header">
+<span class="cnx_label">Example 1</span>
+</h3>
+<p class="para" id="lincoln-para">
+    The Lincoln Memorial is an example of a monument.
+  </p>
+  </div>
+        
+      </div>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong>
+</h2>
+<ul class="bullet">
+<li class="item">
+<b>type</b> <i>(optional)</i>: 
+      
+              Defines the type of example in order to give specialized control over numbering.
+              Examples of the same type are labeled in series (i.e., Example 1, Example 2...).
+              Type can be used in conjunction with <a href="#label">label</a> so that examples of each
+              user-defined type appear with their own label. Type can be any user-defined value 
+              that reflects the purpose of the example.
+        </li>
+<li class="item">
+<b>id</b> <i>(required)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li>
+</ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong>
+</h2>
+<div class="para" id="cnx_eip_help_children">
+<a href="#label">label</a> (one, optional), <a href="#title">title</a> (one, optional), <a href="#section">section</a>, <a href="#definition">definition</a>, <a href="#example">example</a>, <a href="#code">code</a>, <a href="#preformat">preformat</a>, <a href="#quote">quote</a>, <a href="#note">note</a>, <a href="#media">media</a>, <a href="#list">list</a>, <a href="#table">table</a>, <a href="#rule">rule</a>, <a href="#equation">equation</a>, <a href="#exercise">exercise</a>, <a href="#para">para</a>
+</div>
+      <h2 class="para-header">
+<span class="title">Parents</span>
+</h2>
+<div class="para" id="cnx_eip_help_parents">
+<a href="#content">content</a>, <a href="#section">section</a>, <a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#quote">quote</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#example">example</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#commentary">commentary</a>, <a href="#definition">definition</a>, <a href="#meaning">meaning</a>, <a href="#rule">rule</a>, <a href="#statement">statement</a>, <a href="#proof">proof</a>, <a href="#entry">entry</a>
+</div>
+
+
+
+
+
+
+
+<div id="table"><h1 id="cnx_eip_help_title">Using the 
+            &lt;table&gt; tag
+          </h1></div>
+
+
+  The <code class="codeline">table</code> tag marks beginning of a table.  
+  CNXML uses the <a href="#http://www.oasis-open.org/specs/a502.htm" target="_blank" class="link">CALS Table 
+  Model</a> for including tables in CNXML documents.  For a 
+  more complete description of the CALS Table consult the <a href="#http://www.oasis-open.org/specs/a502.htm" target="_blank" class="link">CALS Table 
+  Model Spec</a>.
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;table id="report_card" summary="The first column 
+    lists each course. Each row in the second column 
+    delineates a semester. The corresponding row in
+    the third column shows that semester's grade.  
+    The footer tallies the student's average."&gt;
+  &lt;title&gt;Report card&lt;/title&gt;
+  &lt;tgroup cols="3"&gt;
+    &lt;colspec colnum="1" colname="c1" /&gt;
+    &lt;colspec colnum="2" colname="c2" /&gt;
+    &lt;colspec colnum="3" colname="c3" /&gt;
+    &lt;thead&gt;
+      &lt;row&gt;
+        &lt;entry&gt;Course&lt;/entry&gt;
+        &lt;entry&gt;Semester&lt;/entry&gt;
+        &lt;entry&gt;Grade&lt;/entry&gt;
+      &lt;/row&gt;
+    &lt;/thead&gt;
+    &lt;tfoot&gt;
+      &lt;row&gt;
+        &lt;entry namest="c1" nameend="c2"&gt;
+          Average:
+        &lt;/entry&gt;
+        &lt;entry&gt;85.5%&lt;/entry&gt;
+      &lt;/row&gt;
+    &lt;/tfoot&gt;
+    &lt;tbody&gt;
+      &lt;row&gt;
+        &lt;entry morerows="1"&gt;Biology&lt;/entry&gt;
+        &lt;entry&gt;1&lt;/entry&gt;
+        &lt;entry&gt;86%&lt;/entry&gt;
+      &lt;/row&gt;
+      &lt;row&gt;
+        &lt;entry&gt;2&lt;/entry&gt;
+        &lt;entry&gt;91%&lt;/entry&gt;
+      &lt;/row&gt;
+      &lt;row&gt;
+        &lt;entry morerows="1"&gt;English&lt;/entry&gt;
+        &lt;entry&gt;1&lt;/entry&gt;
+        &lt;entry&gt;87%&lt;/entry&gt;
+      &lt;/row&gt;
+      &lt;row&gt;
+        &lt;entry&gt;2&lt;/entry&gt;
+        &lt;entry&gt;78%&lt;/entry&gt;
+      &lt;/row&gt;
+    &lt;/tbody&gt;
+  &lt;/tgroup&gt;
+&lt;/table&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <div id="report_card" class="table">
+            <table style="border: 1px solid ;" summary="The first column lists each course. Each row in the second column delineates a semester. The corresponding row in the third column shows that semester's grade.  The footer tallies the student's average." align="center" cellpadding="0" cellspacing="0">
+              <caption class="table-text" align="bottom">
+                <span class="cnx_label">Table 1: </span>
+                <strong class="title">Report card</strong>
+              </caption>
+              <thead valign="bottom">
+                <tr>
+                  <th style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 1px solid; text-align: left ! important;">Course</th>
+                  <th style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 1px solid; text-align: left ! important;">Semester</th>
+                  <th style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 0 none ! important; border-bottom: 1px solid; text-align: left ! important;">Grade</th>
+                </tr>
+              </thead>
+              <tbody valign="top">
+                <tr>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 1px solid; text-align: left ! important;" rowspan="2">Biology</td>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 1px solid; text-align: left ! important;">1</td>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 0 none ! important; border-bottom: 1px solid; text-align: left ! important;">86%</td>
+                </tr>
+                <tr>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 1px solid; text-align: left ! important;">2</td>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 0 none ! important; border-bottom: 1px solid; text-align: left ! important;">91%</td>
+                </tr>
+                <tr>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 1px solid; text-align: left ! important;" rowspan="2">English</td>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 1px solid; text-align: left ! important;">1</td>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 0 none ! important; border-bottom: 1px solid; text-align: left ! important;">87%</td>
+                </tr>
+                <tr>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 1px solid; text-align: left ! important;">2</td>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 0 none ! important; border-bottom: 1px solid; text-align: left ! important;">78%</td>
+                </tr>
+              </tbody>
+              <tfoot valign="top">
+                <tr>
+                  <th style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 0 none ! important; text-align: left ! important;" colspan="2">
+                    Average:
+                  </th>
+                  <th style="border: 0 none  ! important; text-align: left ! important;">85.5%</th>
+                </tr>
+              </tfoot>
+            </table>
+          </div>
+        
+      </div>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong>
+</h2>
+<ul class="bullet">
+<li class="item">
+<b>summary</b> <i>(required)</i>: 
+      
+      The table summary should describe the main purpose of the table 
+      and explain its overall structure. The contents of the 
+      summary will not show on the screen, but can be used to 
+      help visually impaired readers that are listening to the 
+      content understand the table.
+        </li>
+<li class="item">
+<b>frame</b> <i>(optional)</i>: 
+      
+      Position of lines drawn around table.
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">all - All sides of the table (default).</li>
+            <li class="item">sides - Left and right.</li>
+            <li class="item">top - Above the first row.</li>
+            <li class="item">bottom - After the last row.</li>
+            <li class="item">topbot - Top and bottom.</li>
+            <li class="item">none - None of the above.</li>
+          </ul></div>
+        </li>
+<li class="item">
+<b>colsep</b> <i>(optional)</i>: 
+      
+      Sets whether the internal column rulings are displayed or not (ignored for the rightmost column of the 
+      <code class="codeline">table</code>, where the "frame" value applies).
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">0 - Do not display column rulings.</li>
+            <li class="item">any positive integer - Display column rulings.</li>
+          </ul></div>
+      Default is "1".
+        </li>
+<li class="item">
+<b>rowsep</b> <i>(optional)</i>: 
+      
+      Sets whether the internal row rulings are displayed or not (ignored for the last <a href="#row">row</a> of the 
+      <code class="codeline">table</code>, where the "frame" value applies).
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">0 - Do not display column rulings.</li>
+            <li class="item">any positive integer - Display column rulings.</li>
+          </ul></div>
+      Default is "1".
+        </li>
+<li class="item">
+<b>pgwide</b> <i>(optional)</i>: 
+      
+      Determines the available width of the table.
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">0 - Maximum width of the table is the galley 
+        width (default).</li>
+            <li class="item">any positive integer - The width of the table is the 
+        entire width of the page.</li>
+          </ul></div>
+        </li>
+<li class="item">
+<b>id</b> <i>(required)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li>
+</ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong>
+</h2>
+<div class="para" id="cnx_eip_help_children">
+<a href="#label">label</a> (one, optional), <a href="#title">title</a> (one, optional), <a href="#tgroup">tgroup</a> (one or more, required), <a href="#caption">caption</a> (one, optional)</div>
+      <h2 class="para-header">
+<span class="title">Parents</span>
+</h2>
+<div class="para" id="cnx_eip_help_parents">
+<a href="#content">content</a>, <a href="#section">section</a>, <a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#quote">quote</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#figure">figure</a>, <a href="#subfigure">subfigure</a>, <a href="#example">example</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#statement">statement</a>, <a href="#proof">proof</a>, <a href="#entry">entry</a>
+</div>
+
+
+
+
+
+
+
+<div id="rule"><h1 id="cnx_eip_help_title">Using the 
+            &lt;rule&gt; tag
+          </h1></div>
+
+
+  The <code class="codeline">rule</code> tag defines any type of "rule," 
+  such as a theorem, axiom, lemma, rule of thumb, etc., that 
+  is presented as a statement optionally accompanied by a proof or  
+  examples. This tag is especially useful for mathematical texts.
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;rule type='theorem' id='pythag-rule'&gt;
+  &lt;title&gt;Pythagorean Theorem&lt;/title&gt;
+  &lt;statement id='pythag-statement'&gt;
+    &lt;para id='pythag-para1'&gt;
+      On a right triangle, the sum of the squares of 
+      the sides equals the square of the hypotenuse.
+    &lt;/para&gt;
+  &lt;/statement&gt;
+  &lt;proof id='pythag-proof'&gt;
+    &lt;para id='pythag-para2'&gt;
+      Your favorite proof goes here.
+    &lt;/para&gt;
+  &lt;/proof&gt;
+  &lt;example id="pythag-example"&gt;
+    &lt;para id='pythag-para3'&gt;
+      Take a right triangle whose sides are of length 
+      3, 4, and 5. In this case the sum of the square 
+      of the two shorter sides is 9+16=25. The square 
+      of the hypotenuse is 25. So the theorem holds.
+    &lt;/para&gt;
+  &lt;/example&gt;
+&lt;/rule&gt; 
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+         <div class="rule" id="pythag-rule">
+<h2 class="rule-header">
+<span class="cnx_label">Theorem 1: </span><strong class="title">Pythagorean Theorem</strong>
+</h2>
+<div class="statement" id="pythag-statement"><p class="para" id="pythag-para1">
+      On a right triangle, the sum of the 
+      squares of the sides equals the square 
+      of the hypotenuse.
+    </p></div>
+<div class="proof" id="pythag-proof">
+<h3 class="proof-header"><span class="cnx_label">Proof</span></h3>
+<p class="para" id="pythag-para2">
+      Your favorite proof goes here.
+    </p>
+</div>
+<div class="example" id="pythag-example">
+<h3 class="example-header"><span class="cnx_label">Example</span></h3>
+<p class="para" id="pythag-para3">
+      Take a right triangle whose sides are 
+      of length 3, 4, and 5. In this case 
+      the sum of the square of the two 
+      shorter sides is 9+16=25. The square 
+      of the hypotenuse is 25. So the 
+      theorem holds.
+    </p>
+</div>
+</div>
+        
+      </div>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong>
+</h2>
+<ul class="bullet">
+<li class="item">
+<b>type</b> <i>(optional)</i>: 
+      
+          Defines the type of rule in order to give specialized control over numbering.
+          Rules of the same type are numbered in series (i.e., Rule 1, Rule 2...).
+          Type can be any user-defined value, but specially supported values 
+          ("rule", "theorem", "lemma", "corollary", "law", and "proposition") will
+          auto-generate a label corresponding to that type.
+        </li>
+<li class="item">
+<b>id</b> <i>(required)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li>
+</ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong>
+</h2>
+<div class="para" id="cnx_eip_help_children">First, <code class="codeline">rule</code> may contain an optional <a href="#label">label</a> tag.
+        Next, it may contain an optional <a href="#title">title</a> tag. Next, it must contain one or
+        more <a href="#statement">statement</a> tags. Finally, <code class="codeline">rule</code> may contain zero
+        or more <a href="#proof">proof</a> tags and zero or more <a href="#example">example</a> tags in any order.</div>
+      <h2 class="para-header">
+<span class="title">Parents</span>
+</h2>
+<div class="para" id="cnx_eip_help_parents">
+<a href="#content">content</a>, <a href="#section">section</a>, <a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#quote">quote</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#example">example</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#statement">statement</a>, <a href="#proof">proof</a>, <a href="#entry">entry</a>
+</div>
+
+
+
+
+
+
+<div id="definition"><h1 id="cnx_eip_help_title">Using the 
+            &lt;definition&gt; tag
+          </h1></div>
+
+
+    The <code class="codeline">definition</code> tag is used to define a 
+    word or a term.
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+                <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;definition id='quarter-def'&gt;
+  &lt;term&gt;quarter&lt;/term&gt;
+  &lt;meaning id="meaning-part"&gt;
+    One fourth of something.
+  &lt;/meaning&gt;
+  &lt;example id='quarter-ex-1'&gt;
+    &lt;para id='quarter-para-1'&gt;
+      "He cut the pie into quarters and 
+      gave all four people a piece."
+    &lt;/para&gt;
+  &lt;/example&gt;
+  &lt;meaning id="meaning-money"&gt;
+    25 cents; a quarter of a dollar.
+  &lt;/meaning&gt;
+  &lt;seealso&gt;
+    &lt;term&gt;dollar&lt;/term&gt;
+    &lt;term&gt;penny&lt;/term&gt;
+  &lt;/seealso&gt;
+&lt;/definition&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <dl class="definition" id="quarter-def">
+<dt>
+<span class="cnx_label">Definition 1: </span><dfn class="term">quarter</dfn>
+</dt>
+<dd>
+<div class="meaning" id="meaning-part">
+<span class="cnx_label">1. 
+        </span>
+    One fourth of something.
+  </div>
+<div class="example" id="quarter-ex-1">
+<h3 class="example-header"><span class="cnx_label">Example</span></h3>
+<p class="para" id="quarter-para-1">
+      "He cut the pie into quarters and gave 
+      all four people a piece."
+    </p>
+</div>
+</dd>
+<dd><div class="meaning" id="meaning-money">
+<span class="cnx_label">2. 
+        </span>
+    25 cents; a quarter of a dollar.
+  </div></dd>
+<dd class="seealso">
+<span class="cnx_label">See Also: </span><dfn class="term">dollar</dfn>, <dfn class="term">penny</dfn>
+</dd>
+</dl>
+        
+      </div>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong>
+</h2>
+<ul class="bullet">
+<li class="item">
+<b>type</b> <i>(optional)</i>: 
+      
+        Defines the type of definition in order to give specialized control over numbering.
+              Definitions of the same type are numbered in series (i.e., Definition 1, Definition 2...).
+              Type can be used in conjunction with <a href="#label">label</a> so that definitions of each
+              user-defined type appear with their own label.  Type can be any user-defined value that 
+              reflects the purpose of the definition.
+        </li>
+<li class="item">
+<b>id</b> <i>(required)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li>
+</ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong>
+</h2>
+<div class="para" id="cnx_eip_help_children">
+        First, <code class="codeline">definition</code> may contain an optional <a href="#label">label</a>
+        tag. Next, it must contain a single <a href="#term">term</a> tag.  Then, it must contain
+        one or more <a href="#meaning">meaning</a> tags, followed in turn by any optional 
+        <a href="#example">example</a> tags associated with that meaning.  Finally,
+        <code class="codeline">definition</code> may contain an optional <a href="#seealso">seealso</a> tag.
+        </div>
+      <h2 class="para-header">
+<span class="title">Parents</span>
+</h2>
+<div class="para" id="cnx_eip_help_parents">
+<a href="#content">content</a>, <a href="#glossary">glossary</a>, <a href="#section">section</a>, <a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#quote">quote</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#example">example</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#statement">statement</a>, <a href="#proof">proof</a>, <a href="#entry">entry</a>
+</div>
+
+
+
+
+
+
+
+
+
+<div id="quote(block)"><h1 id="cnx_eip_help_title">Using the 
+            &lt;quote&gt; tag
+          </h1></div>
+
+
+  The <code class="codeline">quote</code> tag is used to insert a 
+  quotation, either inline or set apart in a block.
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;para id="quoteexample"&gt;
+  &lt;title&gt; To be or not to be...&lt;/title&gt;
+  &lt;quote id="hamlet-quote"
+         url='http://tinyurl.com/bu393'&gt; 
+  "To be, or not to be: that is the question: 
+  Whether 'tis nobler in the mind to suffer 
+  The slings and arrows of outrageous fortune, 
+  Or to take arms against a sea of troubles, 
+  And by opposing end them?"&lt;/quote&gt;
+&lt;/para&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <h3 class="para-header">
+            <strong class="title"> To be or not to be...</strong>
+          </h3>
+          <div class="para" id="quoteexample">
+            <blockquote id="hamlet-quote" class="quote" cite="http://tinyurl.com/bu393">
+  "To be, or not to be: that is the question: Whether 'tis nobler in the mind
+  to suffer The slings and arrows of outrageous fortune, Or to take arms against
+  a sea of troubles, And by opposing end them?"
+              <span class="quote-source">[<a class="link" href="http://tinyurl.com/bu393">source</a>]</span>
+            </blockquote>
+          </div>
+        
+      </div>
+	  <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+		<p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;para id="famous-quote"&gt;
+  One of Shakespeare's most famous quotes is
+  &lt;quote display="inline"&gt;To be or not to be,
+  that is the question.&lt;/quote&gt;
+&lt;/para&gt;   
+		</code></pre></div>
+	    <p class="para">Results in this display:</p>
+		<p class="para" id="famous-quote">One of Shakespeare's most famous quotes is <span class="quote inline">"To be or not to be, that is the question."</span></p>
+		
+	  </div>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong>
+</h2>
+<ul class="bullet">
+<li class="item">
+<b>display</b> <i>(optional)</i>: 
+      
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">block - The quote will be set apart from the surrounding text (default).
+              If the display attribute is set to "block" or is absent, then an id is required.</li>
+            <li class="item">inline - The quote will be included in the 
+              current line of text and will be surrounded by quotation marks.</li>
+            <li class="item">none - The quote will not be displayed.</li>
+          </ul></div>
+        </li>
+<li>
+<i>Optional linking attributes (used to link to a quote's source):</i><div id="cnx_eip_help_linking_attributes_list" class="list"><ul class="bullet">
+<li class="item">
+<b>url</b> <i>(optional)</i>: 
+      A Web path being linked to.  Verify that the location is stable and will not change.  You cannot use the "url" attribute in 
+      combination with the "document", "target-id", "resource", or "version" attributes.
+    </li>
+<li class="item">
+<b>document</b> <i>(optional)</i>: 
+      The id of the module or collection being linked to (default is the present module).
+    </li>
+<li class="item">
+<b>target-id</b> <i>(optional)</i>: 
+      The id of an element in a module or collection, such as a section or an image (default is the root element of the target module 
+      or collection).  Can refer to an element in the present module or, alternately, an element on a separate module if the 
+      "document" attribute has been specified.  You cannot use the "target-id" attribute in combination with the "resource" attribute.
+    </li>
+<li class="item">
+<b>resource</b> <i>(optional)</i>: 
+      The name of a resource, such as a supplemental PDF or text document (default is nothing).  The resource must be a part of the 
+      present module or, if the "document" attribute has been specified, must be part of the target module.
+    </li>
+<li class="item">
+<b>version</b> <i>(optional)</i>: 
+      The version of the module or collection being linked to (default is the latest version of the module or collection).  Can refer 
+      to the module you are on or, alternately, a separate module or collection if the "document" attribute has been specified.
+    </li>
+<li class="item">
+<b>window</b> <i>(optional)</i>: 
+      <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+<li class="item">replace - The code will navigate to the reference URL in the same current window (default).</li>
+<li class="item">new - The code will be navigate to the reference URL in a new window</li>
+</ul></div>
+</li>
+</ul></div>
+</li>
+<li class="item">
+<b>type</b> <i>(optional)</i>: 
+      
+        The type of quote. Can be any user-defined value. You decide the value 
+              of "type". The value should reflect the purpose of the quote. 
+        </li>
+<li class="item">
+<b>id</b> <i>(optional for inline display quotes)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li>
+</ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong>
+</h2>
+<div class="para" id="cnx_eip_help_children">
+<a href="#label">label</a> (one, optional), <a href="#title">title</a> (one, optional), <a href="#para">para</a>, <a href="#term">term</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#foreign">foreign</a>, <a href="#emphasis">emphasis</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#code">code</a> (block display only), <a href="#preformat">preformat</a>, <a href="#quote">quote</a>, <a href="#note">note</a>, <a href="#list">list</a>, <a href="#media">media</a> (block display only), <a href="#footnote">footnote</a>, <a href="#link">link</a>, <a href="#newline">newline</a>, <a href="#space">space</a>, <a href="#definition">definition</a>, <a href="#example">example</a>, <a href="#figure">figure</a>, <a href="#table">table</a>, <a href="#rule">rule</a>, <a href="#equation">equation</a>, <a href="#exercise">exercise</a>, Unicode text</div>
+      <h2 class="para-header">
+<span class="title">Parents</span>
+</h2>
+<div class="para" id="cnx_eip_help_parents">
+<a href="#content">content</a>, <a href="#section">section</a>, <a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#quote">quote</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#example">example</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#statement">statement</a>, <a href="#proof">proof</a>, <a href="#entry">entry</a>, <a href="#title">title</a>, <a href="#label">label</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#link">link</a>, <a href="#emphasis">emphasis</a>, <a href="#term">term</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#quote">quote</a>, <a href="#foreign">foreign</a>, <a href="#code">code</a>, <a href="#caption">caption</a>, <a href="#audio">audio</a>, <a href="#flash">flash</a>, <a href="#video">video</a>, <a href="#java-applet">java-applet</a>, <a href="#image">image</a>, <a href="#labview">labview</a>, <a href="#download">download</a>
+</div>
+
+
+
+
+
+
+
+
+
+<div id="figure"><h1 id="cnx_eip_help_title">Using the 
+            &lt;figure&gt; tag
+          </h1></div>
+
+
+  The <code class="codeline">figure</code> tag is used to provide the 
+  structure for inserting a figure into a CNXML document. A figure 
+  may contain an image, multimedia object, or caption tag.
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;figure id="cute-dog"&gt;
+  &lt;title&gt;The World's Cutest Dog&lt;/title&gt;
+  &lt;media id="dogpic" alt="A dog sitting on a bed"&gt;
+    &lt;image mime-type="image/jpeg" src="image1.jpg" /&gt;
+  &lt;/media&gt;
+  &lt;caption&gt;
+     Notice how cute the dog is just sitting there.
+  &lt;/caption&gt;
+&lt;/figure&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <div class="figure" id="cute-dog"><table border="0" cellpadding="0" cellspacing="0" align="center" width="50%">
+<caption class="figure-caption" align="bottom">
+<strong class="cnx_label">Figure 1: </strong>Notice how cute the dog is just sitting there.</caption>
+<thead><tr><th class="figure-name"><strong class="title">The World's Cutest Dog</strong></th></tr></thead>
+<tbody><tr><td class="inner-figure"><span class="media" id="dogpic"><img src="image1.jpg" alt="A dog sitting on a bed"></span></td></tr></tbody>
+</table></div>
+        
+      </div>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong>
+</h2>
+<ul class="bullet">
+<li class="item">
+<b>orient</b> <i>(optional)</i>: 
+      
+    Allows you to determine which way <a href="#subfigure">subfigure</a> elements are 
+    arranged. Has no effect if the figure has no <a href="#subfigure">subfigure</a> children.
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">horizontal - 
+        Subfigures appear side by side (default).
+            </li>
+            <li class="item">vertical - 
+        Subfigures appear one on top of the other.
+            </li>
+          </ul></div>
+        </li>
+<li class="item">
+<b>type</b> <i>(optional)</i>: 
+      
+          Defines the type of figure in order to give specialized control over numbering.
+              Figures of the same type are numbered in series (i.e., Figure 1, Figure 2...).
+              Type can be used in conjunction with <a href="#label">label</a> so that figures of each
+              user-defined type appear with their own label. Type can be any user-defined 
+              value that reflects the purpose of the figure.
+        </li>
+<li class="item">
+<b>id</b> <i>(required)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li>
+</ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong>
+</h2>
+<div class="para" id="cnx_eip_help_children">
+          First, <code class="codeline">figure</code> may contain an optional 
+          <a href="#label">label</a> tag, followed by an optional <a href="#title">title</a> tag.
+          Next, it must contain:
+          <ul>
+            <li> Two or more <a href="#subfigure">subfigure</a> tags, - OR - </li>
+            <li> One <a href="#media">media</a> tag, - OR -</li>
+            <li> One <a href="#table">table</a> tag, - OR - </li>
+            <li> One <a href="#code">code</a> tag.   </li>
+          </ul>
+
+        Finally, <code class="codeline">figure</code> may contain an 
+        optional <a href="#caption">caption</a> tag.
+        </div>
+      <h2 class="para-header">
+<span class="title">Parents</span>
+</h2>
+<div class="para" id="cnx_eip_help_parents">
+<a href="#content">content</a>, <a href="#section">section</a>, <a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#quote">quote</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#example">example</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#statement">statement</a>, <a href="#proof">proof</a>, <a href="#entry">entry</a>
+</div>
+
+
+
+
+
+
+
+
+<div id="preformat (block)"><h1 id="cnx_eip_help_title">Using the 
+            &lt;preformat&gt; tag
+          </h1></div>
+
+
+    The <code class="codeline">preformat</code> tag is used to insert a line or 
+    block of pre-formatted text into a document.  This can be useful for 
+    situations where explicit line breaks or character alignment is necessary.
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;para id="fav-poem"&gt;
+  When I was in first grade, my favorite 
+  poem went something like this:
+  &lt;preformat id="pre-poem"&gt;
+Roses are red
+  Violets are blue
+    Sugar is sweet
+      And all girls have cooties!
+  &lt;/preformat&gt; 
+&lt;/para&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+ <div class="para" id="fav-poem">
+  When I was in first grade, my favorite poem 
+  went something like this:
+  <div id="pre-poem" class="preformat"><pre class="preformatted">
+Roses are red
+  Violets are blue
+    Sugar is sweet
+      And all girls have cooties!
+  </pre></div> 
+</div>
+        
+      </div>     
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong>
+</h2>
+<ul class="bullet">
+<li class="item">
+<b>display</b> <i>(optional)</i>: 
+      
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">block - The pre-formatted text will be set apart from the surrounding text (default). 
+                If the display attribute is set to "block" or is absent, then an id is required.</li>
+            <li class="item">inline - The pre-formatted text will be included in the 
+                current line of text.</li>
+            <li class="item">none - The pre-formatted text will not be displayed.</li>
+          </ul></div>
+        </li>
+<li class="item">
+<b>id</b> <i>(optional for inline display preformat)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li>
+</ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong>
+</h2>
+<div class="para" id="cnx_eip_help_children">
+<a href="#title">title</a> (one, optional), <a href="#para">para</a>, <a href="#term">term</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#foreign">foreign</a>, <a href="#emphasis">emphasis</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#code">code</a> (block display only), <a href="#preformat">preformat</a>, <a href="#quote">quote</a>, <a href="#note">note</a>, <a href="#list">list</a>, <a href="#media">media</a> (block display only), <a href="#footnote">footnote</a>, <a href="#link">link</a>, <a href="#newline">newline</a>, <a href="#space">space</a>, <a href="#definition">definition</a>, <a href="#example">example</a>, <a href="#figure">figure</a>, <a href="#table">table</a>, <a href="#rule">rule</a>, <a href="#equation">equation</a>, <a href="#exercise">exercise</a>, Unicode text</div>
+      <h2 class="para-header">
+<span class="title">Parents</span>
+</h2>
+<div class="para" id="cnx_eip_help_parents">
+<a href="#content">content</a>, <a href="#section">section</a>, <a href="#para">para</a>, <a href="#preformat">preformat</a>, <a href="#quote">quote</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#example">example</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#statement">statement</a>, <a href="#proof">proof</a>, <a href="#entry">entry</a>, <a href="#title">title</a>, <a href="#label">label</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#link">link</a>, <a href="#emphasis">emphasis</a>, <a href="#term">term</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#foreign">foreign</a>, <a href="#code">code</a>, <a href="#caption">caption</a>, </div>
+
+
+
+
+
+
+
+<div id="media"><h1 id="cnx_eip_help_title">Using the 
+            &lt;media&gt; tag
+          </h1></div>
+
+
+  The <code class="codeline">media</code> tag is used to insert media 
+  objects into a CNXML document. The media objects can be images, 
+  applets, movies, sounds, or any object with a valid <a href="#http://www.duke.edu/websrv/file-extensions.html" target="_blank" class="link">MIME 
+  type</a>.
+  <div class="note">
+<h3 class="note-header"><span class="cnx_label">Note: </span></h3>
+Starting with version 0.6, the CNXML language does not permit URLs that contain
+ampersand (&amp;) characters (i.e., http://cnx.org/example?i=1<b>&amp;</b>p=2).
+Check all media <dfn class="term">src</dfn> URLs and replace any ampersands with the entity
+reference "&amp;amp;". More information can be found on the
+<a class="link" href="http://www.w3.org/TR/xhtml1/#C_12" target="_blank">W3C's page</a>.
+</div>
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;media id="dog_on_couch"
+       alt="A dog sitting on a couch."&gt;
+	   
+  &lt;image mime-type="image/jpeg"
+         src="image1.jpg" /&gt;
+		 
+&lt;/media&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <img src="image1.jpg" alt="A dog sitting on a couch">
+        
+      </div>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong>
+</h2>
+<ul class="bullet">
+<li class="item">
+<b>alt</b> <i>(required)</i>: 
+      
+       "Alt" text is used by browsers 
+          and other tools to make the content of images available to all 
+          users, including visually impaired users with screen readers.  
+          It is a text representation of the meaning of an image. 
+          Remember, "alt" text replaces an image; it does not describe 
+          it.
+        </li>
+<li class="item">
+<b>display</b> <i>(optional)</i>: 
+      
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">block - The media will be set apart from the 
+          surrounding text.</li>
+            <li class="item">inline - The media will be included in the 
+                current line of text.</li>
+            <li class="item">none - The media will not be displayed.</li>
+          </ul></div>
+        </li>
+<li class="item">
+<b>longdesc</b> <i>(optional)</i>: 
+      
+      The URL of a file containing a long description of the media. 
+      Not all readers will be able to see your included media in
+      their browser, either due to blindness, low-vision, or an
+      environment that doesn't support the media. Some media are
+      too complex to describe fully in a few words using the "alt"
+      attribute, however. For media like charts and graphs that are
+      important for understanding the material, use "longdesc" to point
+      to a Web file that contains a full explanation of the media. 
+        </li>
+<li class="item">
+<b>id</b> <i>(required)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li>
+</ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong>
+</h2>
+<div class="para" id="cnx_eip_help_children">
+<a href="#audio">audio</a>, <a href="#flash">flash</a>, <a href="#video">video</a>, <a href="#java-applet">java-applet</a>, <a href="#image">image</a>, <a href="#labview">labview</a>, <a href="#download">download</a>
+</div>
+      <h2 class="para-header">
+<span class="title">Parents</span>
+</h2>
+<div class="para" id="cnx_eip_help_parents">
+<a href="#preformat">preformat</a> (media must be block display), <a href="#para">para</a>, <a href="#title">title</a>, <a href="#label">label</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#link">link</a>, <a href="#emphasis">emphasis</a>, <a href="#term">term</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#quote">quote</a> (media must be block display), <a href="#foreign">foreign</a>, <a href="#footnote">footnote</a>, <a href="#equation">equation</a>, <a href="#note">note</a> (media must be block display), <a href="#item">item</a>, <a href="#code">code</a> (media must be block display), <a href="#figure">figure</a>, <a href="#subfigure">subfigure</a>, <a href="#caption">caption</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#entry">entry</a>, <a href="#statement">statement</a>, <a href="#proof">proof</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#content">content</a> (media must be block display), <a href="#section">section</a> (media must be block display)</div>
+
+
+
+
+
+
+
+
+<div id="emphasis"><h1 id="cnx_eip_help_title">Using the 
+            &lt;emphasis&gt; tag
+          </h1></div>
+
+
+  The <code class="codeline">emphasis</code> tag is used to identify text 
+  in a CNXML document that you want or need to emphasize. Please 
+  note that this tag refers to <i>semantic</i> emphasis and not to 
+  any specific font, since different style sheets may render 
+  emphasized text using different fonts and styles.
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;para id="emphexample"&gt;
+  In addition to bananas and ice cream, a 
+  proper banana split requires whipped cream, 
+  nuts, &lt;emphasis&gt;and&lt;/emphasis&gt;
+  cherries.  Remember that the quality of
+  the dessert depends on the ice cream, so do 
+  &lt;emphasis effect="italics"&gt;not&lt;/emphasis&gt;
+  use a generic brand.
+&lt;/para&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <p class="para" id="emphexample">
+       In addition to bananas and ice cream, a 
+       proper banana split requires whipped cream, 
+       nuts, <em class="emphasis">and</em> cherries.  
+       Remember that the quality of the dessert 
+       depends on the ice cream, so do 
+            <i class="emphasis">not</i> use a generic 
+       brand.
+          </p>
+        
+      </div>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong>
+</h2>
+<ul class="bullet">
+<li class="item">
+<b>effect</b> <i>(optional)</i>: 
+      
+    A style to apply to the emphasized text.
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">bold - The text will be boldface (default).</li>
+            <li class="item">italics - The text will be italicized.</li>
+            <li class="item">underline - The text will be underlined.</li>
+            <li class="item">smallcaps - The text will be capitalized using small capitals.</li>
+            <li class="item">normal - Do not apply a text effect.</li>
+          </ul></div>
+        </li>
+<li class="item">
+<b>id</b> <i>(optional)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li>
+</ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong>
+</h2>
+<div class="para" id="cnx_eip_help_children">
+<a href="#term">term</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#foreign">foreign</a>, <a href="#emphasis">emphasis</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#code">code</a>, <a href="#preformat">preformat</a>, <a href="#quote">quote</a>, <a href="#note">note</a>, <a href="#list">list</a>, <a href="#media">media</a>, <a href="#footnote">footnote</a>, <a href="#link">link</a>, <a href="#newline">newline</a>, <a href="#space">space</a>, Unicode text</div>
+      <h2 class="para-header">
+<span class="title">Parents</span>
+</h2>
+<div class="para" id="cnx_eip_help_parents">
+<a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#title">title</a>, <a href="#label">label</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#link">link</a>, <a href="#emphasis">emphasis</a>, <a href="#term">term</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#quote">quote</a>, <a href="#foreign">foreign</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#code">code</a>, <a href="#caption">caption</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#entry">entry</a>, <a href="#audio">audio</a>, <a href="#flash">flash</a>, <a href="#video">video</a>, <a href="#java-applet">java-applet</a>, <a href="#image">image</a>, <a href="#labview">labview</a>, <a href="#download">download</a>
+</div>
+
+
+
+
+
+
+
+<div id="quote(inline)"><h1 id="cnx_eip_help_title">Using the 
+            &lt;quote&gt; tag
+          </h1></div>
+
+
+  The <code class="codeline">quote</code> tag is used to insert a 
+  quotation, either inline or set apart in a block.
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;para id="quoteexample"&gt;
+  &lt;title&gt; To be or not to be...&lt;/title&gt;
+  &lt;quote id="hamlet-quote"
+         url='http://tinyurl.com/bu393'&gt; 
+  "To be, or not to be: that is the question: 
+  Whether 'tis nobler in the mind to suffer 
+  The slings and arrows of outrageous fortune, 
+  Or to take arms against a sea of troubles, 
+  And by opposing end them?"&lt;/quote&gt;
+&lt;/para&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <h3 class="para-header">
+            <strong class="title"> To be or not to be...</strong>
+          </h3>
+          <div class="para" id="quoteexample">
+            <blockquote id="hamlet-quote" class="quote" cite="http://tinyurl.com/bu393">
+  "To be, or not to be: that is the question: Whether 'tis nobler in the mind
+  to suffer The slings and arrows of outrageous fortune, Or to take arms against
+  a sea of troubles, And by opposing end them?"
+              <span class="quote-source">[<a class="link" href="http://tinyurl.com/bu393">source</a>]</span>
+            </blockquote>
+          </div>
+        
+      </div>
+	  <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+		<p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;para id="famous-quote"&gt;
+  One of Shakespeare's most famous quotes is
+  &lt;quote display="inline"&gt;To be or not to be,
+  that is the question.&lt;/quote&gt;
+&lt;/para&gt;   
+		</code></pre></div>
+	    <p class="para">Results in this display:</p>
+		<p class="para" id="famous-quote">One of Shakespeare's most famous quotes is <span class="quote inline">"To be or not to be, that is the question."</span></p>
+		
+	  </div>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong>
+</h2>
+<ul class="bullet">
+<li class="item">
+<b>display</b> <i>(optional)</i>: 
+      
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">block - The quote will be set apart from the surrounding text (default).
+              If the display attribute is set to "block" or is absent, then an id is required.</li>
+            <li class="item">inline - The quote will be included in the 
+              current line of text and will be surrounded by quotation marks.</li>
+            <li class="item">none - The quote will not be displayed.</li>
+          </ul></div>
+        </li>
+<li>
+<i>Optional linking attributes (used to link to a quote's source):</i><div id="cnx_eip_help_linking_attributes_list" class="list"><ul class="bullet">
+<li class="item">
+<b>url</b> <i>(optional)</i>: 
+      A Web path being linked to.  Verify that the location is stable and will not change.  You cannot use the "url" attribute in 
+      combination with the "document", "target-id", "resource", or "version" attributes.
+    </li>
+<li class="item">
+<b>document</b> <i>(optional)</i>: 
+      The id of the module or collection being linked to (default is the present module).
+    </li>
+<li class="item">
+<b>target-id</b> <i>(optional)</i>: 
+      The id of an element in a module or collection, such as a section or an image (default is the root element of the target module 
+      or collection).  Can refer to an element in the present module or, alternately, an element on a separate module if the 
+      "document" attribute has been specified.  You cannot use the "target-id" attribute in combination with the "resource" attribute.
+    </li>
+<li class="item">
+<b>resource</b> <i>(optional)</i>: 
+      The name of a resource, such as a supplemental PDF or text document (default is nothing).  The resource must be a part of the 
+      present module or, if the "document" attribute has been specified, must be part of the target module.
+    </li>
+<li class="item">
+<b>version</b> <i>(optional)</i>: 
+      The version of the module or collection being linked to (default is the latest version of the module or collection).  Can refer 
+      to the module you are on or, alternately, a separate module or collection if the "document" attribute has been specified.
+    </li>
+<li class="item">
+<b>window</b> <i>(optional)</i>: 
+      <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+<li class="item">replace - The code will navigate to the reference URL in the same current window (default).</li>
+<li class="item">new - The code will be navigate to the reference URL in a new window</li>
+</ul></div>
+</li>
+</ul></div>
+</li>
+<li class="item">
+<b>type</b> <i>(optional)</i>: 
+      
+        The type of quote. Can be any user-defined value. You decide the value 
+              of "type". The value should reflect the purpose of the quote. 
+        </li>
+<li class="item">
+<b>id</b> <i>(optional for inline display quotes)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li>
+</ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong>
+</h2>
+<div class="para" id="cnx_eip_help_children">
+<a href="#label">label</a> (one, optional), <a href="#title">title</a> (one, optional), <a href="#para">para</a>, <a href="#term">term</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#foreign">foreign</a>, <a href="#emphasis">emphasis</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#code">code</a> (block display only), <a href="#preformat">preformat</a>, <a href="#quote">quote</a>, <a href="#note">note</a>, <a href="#list">list</a>, <a href="#media">media</a> (block display only), <a href="#footnote">footnote</a>, <a href="#link">link</a>, <a href="#newline">newline</a>, <a href="#space">space</a>, <a href="#definition">definition</a>, <a href="#example">example</a>, <a href="#figure">figure</a>, <a href="#table">table</a>, <a href="#rule">rule</a>, <a href="#equation">equation</a>, <a href="#exercise">exercise</a>, Unicode text</div>
+      <h2 class="para-header">
+<span class="title">Parents</span>
+</h2>
+<div class="para" id="cnx_eip_help_parents">
+<a href="#content">content</a>, <a href="#section">section</a>, <a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#quote">quote</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#example">example</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#statement">statement</a>, <a href="#proof">proof</a>, <a href="#entry">entry</a>, <a href="#title">title</a>, <a href="#label">label</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#link">link</a>, <a href="#emphasis">emphasis</a>, <a href="#term">term</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#quote">quote</a>, <a href="#foreign">foreign</a>, <a href="#code">code</a>, <a href="#caption">caption</a>, <a href="#audio">audio</a>, <a href="#flash">flash</a>, <a href="#video">video</a>, <a href="#java-applet">java-applet</a>, <a href="#image">image</a>, <a href="#labview">labview</a>, <a href="#download">download</a>
+</div>
+
+
+
+
+
+
+
+
+<div id="foreign"><h1 id="cnx_eip_help_title">Using the 
+            &lt;foreign&gt; tag
+          </h1></div>
+
+
+  The <code class="codeline">foreign</code> tag is used to identify any 
+  text that is a foreign word or phrase.
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;para id="spanish-hello"&gt;
+  In Spanish speaking countries you may hear 
+  people say &lt;foreign&gt;hola amigo&lt;/foreign&gt;, 
+  which means 'hello friend'.
+&lt;/para&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <p id="spanish-hello" class="para">
+      In Spanish speaking countries you may hear people say
+            <span class="foreign">hola amigo</span>, which means 'hello friend'.
+          </p>
+        
+      </div>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong>
+</h2>
+<ul class="bullet">
+<li>
+<i>Optional linking attributes (used to link to a translation or other source):</i><div id="cnx_eip_help_linking_attributes_list" class="list"><ul class="bullet">
+<li class="item">
+<b>url</b> <i>(optional)</i>: 
+      A Web path being linked to.  Verify that the location is stable and will not change.  You cannot use the "url" attribute in 
+      combination with the "document", "target-id", "resource", or "version" attributes.
+    </li>
+<li class="item">
+<b>document</b> <i>(optional)</i>: 
+      The id of the module or collection being linked to (default is the present module).
+    </li>
+<li class="item">
+<b>target-id</b> <i>(optional)</i>: 
+      The id of an element in a module or collection, such as a section or an image (default is the root element of the target module 
+      or collection).  Can refer to an element in the present module or, alternately, an element on a separate module if the 
+      "document" attribute has been specified.  You cannot use the "target-id" attribute in combination with the "resource" attribute.
+    </li>
+<li class="item">
+<b>resource</b> <i>(optional)</i>: 
+      The name of a resource, such as a supplemental PDF or text document (default is nothing).  The resource must be a part of the 
+      present module or, if the "document" attribute has been specified, must be part of the target module.
+    </li>
+<li class="item">
+<b>version</b> <i>(optional)</i>: 
+      The version of the module or collection being linked to (default is the latest version of the module or collection).  Can refer 
+      to the module you are on or, alternately, a separate module or collection if the "document" attribute has been specified.
+    </li>
+<li class="item">
+<b>window</b> <i>(optional)</i>: 
+      <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+<li class="item">replace - The code will navigate to the reference URL in the same current window (default).</li>
+<li class="item">new - The code will be navigate to the reference URL in a new window</li>
+</ul></div>
+</li>
+</ul></div>
+</li>
+<li class="item">
+<b>id</b> <i>(optional)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li>
+</ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong>
+</h2>
+<div class="para" id="cnx_eip_help_children">
+<a href="#term">term</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#foreign">foreign</a>, <a href="#emphasis">emphasis</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#code">code</a>, <a href="#preformat">preformat</a>, <a href="#quote">quote</a>, <a href="#note">note</a>, <a href="#list">list</a>, <a href="#media">media</a>, <a href="#footnote">footnote</a>, <a href="#link">link</a>, <a href="#newline">newline</a>, <a href="#space">space</a>, Unicode text</div>
+      <h2 class="para-header">
+<span class="title">Parents</span>
+</h2>
+<div class="para" id="cnx_eip_help_parents">
+<a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#title">title</a>, <a href="#label">label</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#link">link</a>, <a href="#emphasis">emphasis</a>, <a href="#term">term</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#quote">quote</a>, <a href="#foreign">foreign</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#code">code</a>, <a href="#caption">caption</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#entry">entry</a>, <a href="#audio">audio</a>, <a href="#flash">flash</a>, <a href="#video">video</a>, <a href="#java-applet">java-applet</a>, <a href="#image">image</a>, <a href="#labview">labview</a>, <a href="#download">download</a>
+</div>
+
+
+
+
+
+
+<div id="code(inline)"><h1 id="cnx_eip_help_title">Using the 
+            &lt;code&gt; tag
+          </h1></div>
+
+
+      The <code class="codeline">code</code> tag is used to insert a line or 
+      block of computer code (for example a command) into a document.
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;para id="codeexample"&gt;
+  Enter the command &lt;code&gt;ls /etc&lt;/code&gt; to
+  get a listing of configuration files.
+&lt;/para&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <p class="para" id="cd1">
+          Enter the command <code class="codeline">ls /etc</code> to
+           get a listing of configuration files.
+          </p>
+        
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;code display="block" id="popup"&gt;
+   function popUp() {
+       var popmsg = 'Hello &amp;amp; goodbye';
+       alert($popmsg);
+   }
+&lt;/code&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <div id="popup" class="code"><pre class="codeblock"><code>
+   function popUp() {
+       var popmsg = 'Hello &amp; goodbye';
+       alert($popmsg);
+   }
+            </code></pre></div>
+        
+      </div>
+      <p id="cnx_eip_help_code_escaping_cdata" class="para">
+      Note that ampersand and angle bracket characters (<code class="codeline">&amp;</code>, <code class="codeline">&lt;</code>, and <code class="codeline">&gt;</code>) must be 
+        <dfn class="term">escaped</dfn>.  Their escaped equivalents are <code class="codeline">&amp;amp;</code>, <code class="codeline">&amp;lt;</code>, and <code class="codeline">&amp;gt;</code>,
+       respectively.  Alternatively, 
+           one can insert <code class="codeline">&lt;![CDATA[</code> before 
+           the code text and <code class="codeline">]]&gt;</code> after it 
+           to eliminate the need for escaping.
+      </p>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong>
+</h2>
+<ul class="bullet">
+<li class="item">
+<b>display</b> <i>(optional)</i>: 
+      
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">inline - The code will be included in the 
+                current line of text (default).</li>
+            <li class="item">block - The code will be set apart from the 
+                surrounding text. If the display attribute is set to "block", then an id is required.</li>
+		    <li class="item">none - The code will not be displayed.</li>
+          </ul></div>
+        </li>
+<li class="item">
+<b>lang</b> <i>(optional)</i>: 
+      
+        Defines the language contained within the code block, e.g. "PHP," "Visual C#,"
+        or "FORTRAN."
+        </li>
+<li class="item">
+<b>id</b> <i>(required for block display code)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li>
+</ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong>
+</h2>
+<div class="para" id="cnx_eip_help_children">
+<a href="#label">label</a> (one, optional), <a href="#title">title</a> (one, optional), <a href="#term">term</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#foreign">foreign</a>, <a href="#emphasis">emphasis</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#code">code</a>, <a href="#preformat">preformat</a>, <a href="#quote">quote</a>, <a href="#note">note</a>, <a href="#list">list</a>, <a href="#media">media</a> (block display only), <a href="#footnote">footnote</a>, <a href="#link">link</a>, <a href="#newline">newline</a>, <a href="#space">space</a>, <a href="#caption">caption</a>, Unicode text</div>
+      <h2 class="para-header">
+<span class="title">Parents</span>
+</h2>
+<div class="para" id="cnx_eip_help_parents">
+<a href="#title">title</a> (one, optional), <a href="#label">label</a> (one, optional), <a href="#preformat">preformat</a> (code must be block display), <a href="#para">para</a>, <a href="#cite-title">cite-title</a>, <a href="#cite">cite</a>, <a href="#link">link</a>, <a href="#emphasis">emphasis</a>, <a href="#term">term</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#quote">quote</a> (code must be block display), <a href="#foreign">foreign</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a> (code must be block display), <a href="#item">item</a>, <a href="#code">code</a>, <a href="#figure">figure</a>, <a href="#subfigure">subfigure</a>, <a href="#caption">caption</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#entry">entry</a>, <a href="#content">content</a> (code must be block display), <a href="#section">section</a> (code must be block display), <a href="#example">example</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#statement">statement</a>, <a href="#proof">proof</a>, <a href="#audio">audio</a>, <a href="#flash">flash</a>, <a href="#video">video</a>, <a href="#java-applet">java-applet</a>, <a href="#image">image</a>, <a href="#labview">labview</a>, <a href="#download">download</a>
+</div>
+
+
+
+
+
+
+
+<div id="sub"><h1 id="cnx_eip_help_title">Using the 
+            &lt;sub&gt; tag
+          </h1></div>
+
+
+      The <code class="codeline">sub</code> tag is used to display subscript text. It should not be used to
+      markup mathematical expressions; instead, use <a href="#http://cnx.org/content/m9008/latest/" target="_blank" class="link">
+      Content MathML</a> to create expressions with subscripts.
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;para id="directionse"&gt;
+  The northern tip of the lake, or
+  Tip&lt;sub&gt;North&lt;/sub&gt;, 
+  is 10 miles south of the campsite.
+&lt;/para&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <p class="para" id="directions">
+           The northern tip of the lake, or Tip<sub class="sub">North</sub>, is 10 miles south of the campsite.
+          </p>
+        
+      </div>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong>
+</h2>
+<ul class="bullet"><li class="item">
+<b>id</b> <i>(optional)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li></ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong>
+</h2>
+<div class="para" id="cnx_eip_help_children">
+<a href="#term">term</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#foreign">foreign</a>, <a href="#emphasis">emphasis</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#code">code</a>, <a href="#preformat">preformat</a>, <a href="#quote">quote</a>, <a href="#note">note</a>, <a href="#list">list</a>, <a href="#media">media</a>, <a href="#footnote">footnote</a>, <a href="#link">link</a>, <a href="#newline">newline</a>, <a href="#space">space</a>, Unicode text</div>
+      <h2 class="para-header">
+<span class="title">Parents</span>
+</h2>
+<div class="para" id="cnx_eip_help_parents">
+<a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#title">title</a>, <a href="#label">label</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#link">link</a>, <a href="#emphasis">emphasis</a>, <a href="#term">term</a>, <a href="#sup">sup</a>, <a href="#sub">sub</a>, <a href="#quote">quote</a>, <a href="#foreign">foreign</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#code">code</a>, <a href="#caption">caption</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#entry">entry</a>, <a href="#audio">audio</a>, <a href="#flash">flash</a>, <a href="#video">video</a>, <a href="#java-applet">java-applet</a>, <a href="#image">image</a>, <a href="#labview">labview</a>, <a href="#download">download</a>
+</div>
+
+
+
+
+
+<div id="sup"><h1 id="cnx_eip_help_title">Using the 
+            &lt;sup&gt; tag
+          </h1></div>
+
+
+      The <code class="codeline">sup</code> tag is used to display superscript text.  It should not be used to
+      markup mathematical exponents; instead, use <a href="#http://cnx.org/content/m9008/latest/" target="_blank" class="link">
+      Content MathML</a> to create exponents and math with superscripts.
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;para id="armstrong"&gt;
+  Neil Armstrong was the 1&lt;sup&gt;st&lt;/sup&gt; 
+  man on the moon.
+&lt;/para&gt; 
+
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <p class="para" id="armstrong">
+          Neil Armstrong was the 1<sup class="sup">st</sup> man on the moon.
+          </p>
+        
+      </div>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong>
+</h2>
+<ul class="bullet"><li class="item">
+<b>id</b> <i>(optional)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li></ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong>
+</h2>
+<div class="para" id="cnx_eip_help_children">
+<a href="#term">term</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#foreign">foreign</a>, <a href="#emphasis">emphasis</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#code">code</a>, <a href="#preformat">preformat</a>, <a href="#quote">quote</a>, <a href="#note">note</a>, <a href="#list">list</a>, <a href="#media">media</a>, <a href="#footnote">footnote</a>, <a href="#link">link</a>, <a href="#newline">newline</a>, <a href="#space">space</a>, Unicode text</div>
+      <h2 class="para-header">
+<span class="title">Parents</span>
+</h2>
+<div class="para" id="cnx_eip_help_parents">
+<a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#title">title</a>, <a href="#label">label</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#link">link</a>, <a href="#emphasis">emphasis</a>, <a href="#term">term</a>, <a href="#sup">sup</a>, <a href="#sub">sub</a>, <a href="#quote">quote</a>, <a href="#foreign">foreign</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#code">code</a>, <a href="#caption">caption</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#entry">entry</a>, <a href="#audio">audio</a>, <a href="#flash">flash</a>, <a href="#video">video</a>, <a href="#java-applet">java-applet</a>, <a href="#image">image</a>, <a href="#labview">labview</a>, <a href="#download">download</a>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+<div id="preformat(inline)"><h1 id="cnx_eip_help_title">Using the 
+            &lt;preformat&gt; tag
+          </h1></div>
+
+
+    The <code class="codeline">preformat</code> tag is used to insert a line or 
+    block of pre-formatted text into a document.  This can be useful for 
+    situations where explicit line breaks or character alignment is necessary.
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;para id="fav-poem"&gt;
+  When I was in first grade, my favorite 
+  poem went something like this:
+  &lt;preformat id="pre-poem"&gt;
+Roses are red
+  Violets are blue
+    Sugar is sweet
+      And all girls have cooties!
+  &lt;/preformat&gt; 
+&lt;/para&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+ <div class="para" id="fav-poem">
+  When I was in first grade, my favorite poem 
+  went something like this:
+  <div id="pre-poem" class="preformat"><pre class="preformatted">
+Roses are red
+  Violets are blue
+    Sugar is sweet
+      And all girls have cooties!
+  </pre></div> 
+</div>
+        
+      </div>     
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong>
+</h2>
+<ul class="bullet">
+<li class="item">
+<b>display</b> <i>(optional)</i>: 
+      
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">block - The pre-formatted text will be set apart from the surrounding text (default). 
+                If the display attribute is set to "block" or is absent, then an id is required.</li>
+            <li class="item">inline - The pre-formatted text will be included in the 
+                current line of text.</li>
+            <li class="item">none - The pre-formatted text will not be displayed.</li>
+          </ul></div>
+        </li>
+<li class="item">
+<b>id</b> <i>(optional for inline display preformat)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li>
+</ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong>
+</h2>
+<div class="para" id="cnx_eip_help_children">
+<a href="#title">title</a> (one, optional), <a href="#para">para</a>, <a href="#term">term</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#foreign">foreign</a>, <a href="#emphasis">emphasis</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#code">code</a> (block display only), <a href="#preformat">preformat</a>, <a href="#quote">quote</a>, <a href="#note">note</a>, <a href="#list">list</a>, <a href="#media">media</a> (block display only), <a href="#footnote">footnote</a>, <a href="#link">link</a>, <a href="#newline">newline</a>, <a href="#space">space</a>, <a href="#definition">definition</a>, <a href="#example">example</a>, <a href="#figure">figure</a>, <a href="#table">table</a>, <a href="#rule">rule</a>, <a href="#equation">equation</a>, <a href="#exercise">exercise</a>, Unicode text</div>
+      <h2 class="para-header">
+<span class="title">Parents</span>
+</h2>
+<div class="para" id="cnx_eip_help_parents">
+<a href="#content">content</a>, <a href="#section">section</a>, <a href="#para">para</a>, <a href="#preformat">preformat</a>, <a href="#quote">quote</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#example">example</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#statement">statement</a>, <a href="#proof">proof</a>, <a href="#entry">entry</a>, <a href="#title">title</a>, <a href="#label">label</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#link">link</a>, <a href="#emphasis">emphasis</a>, <a href="#term">term</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#foreign">foreign</a>, <a href="#code">code</a>, <a href="#caption">caption</a>, </div>
+
+
+
+
+
+
+
+
+
+
+<div id="link"><h1 id="cnx_eip_help_title">Using the 
+            &lt;link&gt; tag
+          </h1></div>
+
+
+  The <code class="codeline">link</code> tag is used to insert links to 
+  internal or external locations or resources.
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;para id="linkexample"&gt;
+  There are many ways to grill
+  &lt;link document="m10275" version="2.1"&gt;a good 
+  steak&lt;/link&gt;. My favorite can be found
+  &lt;link url="http://en.wikibooks.org/" 
+  window="new"&gt;on Wikibooks&lt;/link&gt;.
+&lt;/para&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <p id="linkexample" class="para">
+    There are many ways to grill <a href="#http://cnx.org/content/m10275/2.1">a good steak</a>.
+    My favorite can be found <a href="#http://en.wikibooks.org/" target="_blank">on Wikibooks</a>.
+          </p>
+        
+      </div>
+<div class="note">
+        <h3 class="note-header"><span class="cnx_label">Note: </span></h3>
+        Links must provide a target, so one of the following attributes
+        must be defined: "url", "document", "target-id", "resource", or "version".
+      </div>
+      <div class="note">
+<h3 class="note-header"><span class="cnx_label">Note: </span></h3>
+Starting with version 0.6, the CNXML language does not permit URLs that contain
+ampersand (&amp;) characters (i.e., http://cnx.org/example?i=1<b>&amp;</b>p=2).
+Check all URLs and replace any ampersands with the entity
+reference "&amp;amp;". More information can be found on the
+<a class="link" href="http://www.w3.org/TR/xhtml1/#C_12" target="_blank">W3C's page</a>.
+</div>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong>
+</h2>
+<ul class="bullet">
+<li class="item">
+<b>url</b> <i>(conditional)</i>: 
+      A Web path being linked to.  Verify that the location is stable and will not change.  You cannot use the "url" attribute in 
+      combination with the "document", "target-id", "resource", or "version" attributes.
+    </li>
+<li class="item">
+<b>document</b> <i>(conditional)</i>: 
+      The id of the module or collection being linked to (default is the present module).
+    </li>
+<li class="item">
+<b>target-id</b> <i>(conditional)</i>: 
+      The id of an element in a module or collection, such as a section or an image (default is the root element of the target module 
+      or collection).  Can refer to an element in the present module or, alternately, an element on a separate module if the 
+      "document" attribute has been specified.  You cannot use the "target-id" attribute in combination with the "resource" attribute.
+    </li>
+<li class="item">
+<b>resource</b> <i>(conditional)</i>: 
+      The name of a resource, such as a supplemental PDF or text document (default is nothing).  The resource must be a part of the 
+      present module or, if the "document" attribute has been specified, must be part of the target module.
+    </li>
+<li class="item">
+<b>version</b> <i>(conditional)</i>: 
+      The version of the module or collection being linked to (default is the latest version of the module or collection).  Can refer 
+      to the module you are on or, alternately, a separate module or collection if the "document" attribute has been specified.
+    </li>
+<li class="item">
+<b>window</b> <i>(optional)</i>: 
+      <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+<li class="item">replace - The code will navigate to the reference URL in the same current window (default).</li>
+<li class="item">new - The code will be navigate to the reference URL in a new window</li>
+</ul></div>
+</li>
+<li class="item">
+<b>strength</b> <i>(optional)</i>: 
+      
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">1 - Sets link strength to 1 (the weakest)</li>
+            <li class="item">2 - Sets link strength to 2 (medium strength)</li>
+            <li class="item">3 - Sets link strength to 3 (the strongest)</li>
+          </ul></div>
+        </li>
+<li class="item">
+<b>id</b> <i>(optional)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li>
+</ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong>
+</h2>
+<div class="para" id="cnx_eip_help_children">
+<a href="#term">term</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#foreign">foreign</a>, <a href="#emphasis">emphasis</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#code">code</a>, <a href="#preformat">preformat</a>, <a href="#quote">quote</a>, <a href="#note">note</a>, <a href="#list">list</a>, <a href="#media">media</a>, <a href="#footnote">footnote</a>, <a href="#link">link</a>, <a href="#newline">newline</a>, <a href="#space">space</a>, Unicode text</div>
+      <h2 class="para-header">
+<span class="title">Parents</span>
+</h2>
+<div class="para" id="cnx_eip_help_parents">
+<a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#title">title</a>, <a href="#label">label</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#link">link</a>, <a href="#emphasis">emphasis</a>, <a href="#term">term</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#quote">quote</a>, <a href="#foreign">foreign</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#code">code</a>, <a href="#caption">caption</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#entry">entry</a>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+<div id="cite"><h1 id="cnx_eip_help_title">Using the 
+            &lt;cite&gt; tag
+          </h1></div>
+
+
+    The <code class="codeline">cite</code> tag is used to create
+    citations to other materials. It should be used in
+    in conjunction with the <a href="#cite-title">cite-title</a>
+    element to set the title apart from the rest of the
+    citation.
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;cite&gt;
+  &lt;cite-title&gt;A Tale of Two Cities&lt;/cite-title&gt;
+  by Charles Dickens
+&lt;/cite&gt;
+is a classic novel.
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <p id="citeexample" class="para">
+            <cite class="cite"><span class="cite-title"><i>A Tale of Two Cities</i></span>
+              by Charles Dickens
+            </cite>
+is a classic novel.
+          </p>
+        
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;para id="citeexample2"&gt; This article was taken from 
+  &lt;cite window="new" url="http://www.cnn.com"&gt;
+    CNN.com
+  &lt;/cite&gt;.
+&lt;/para&gt; 
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <p id="citeexample2" class="para">
+          This article was taken from <cite class="cite">CNN.com [<a target="_blank" class="link newwindow" href="http://www.cnn.com">link</a>]</cite>.
+          </p>
+        
+      </div>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong>
+</h2>
+<ul class="bullet">
+<li>
+<i>Optional linking attributes (used to link to a citation's source):</i><div id="cnx_eip_help_linking_attributes_list" class="list"><ul class="bullet">
+<li class="item">
+<b>url</b> <i>(optional)</i>: 
+      A Web path being linked to.  Verify that the location is stable and will not change.  You cannot use the "url" attribute in 
+      combination with the "document", "target-id", "resource", or "version" attributes.
+    </li>
+<li class="item">
+<b>document</b> <i>(optional)</i>: 
+      The id of the module or collection being linked to (default is the present module).
+    </li>
+<li class="item">
+<b>target-id</b> <i>(optional)</i>: 
+      The id of an element in a module or collection, such as a section or an image (default is the root element of the target module 
+      or collection).  Can refer to an element in the present module or, alternately, an element on a separate module if the 
+      "document" attribute has been specified.  You cannot use the "target-id" attribute in combination with the "resource" attribute.
+    </li>
+<li class="item">
+<b>resource</b> <i>(optional)</i>: 
+      The name of a resource, such as a supplemental PDF or text document (default is nothing).  The resource must be a part of the 
+      present module or, if the "document" attribute has been specified, must be part of the target module.
+    </li>
+<li class="item">
+<b>version</b> <i>(optional)</i>: 
+      The version of the module or collection being linked to (default is the latest version of the module or collection).  Can refer 
+      to the module you are on or, alternately, a separate module or collection if the "document" attribute has been specified.
+    </li>
+<li class="item">
+<b>window</b> <i>(optional)</i>: 
+      <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+<li class="item">replace - The code will navigate to the reference URL in the same current window (default).</li>
+<li class="item">new - The code will be navigate to the reference URL in a new window</li>
+</ul></div>
+</li>
+</ul></div>
+</li>
+<li class="item">
+<b>id</b> <i>(optional)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li>
+</ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong>
+</h2>
+<div class="para" id="cnx_eip_help_children">
+<a href="#term">term</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#foreign">foreign</a>, <a href="#emphasis">emphasis</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#code">code</a>, <a href="#preformat">preformat</a>, <a href="#quote">quote</a>, <a href="#note">note</a>, <a href="#list">list</a>, <a href="#media">media</a>, <a href="#foonote">foonote</a>, <a href="#link">link</a>, <a href="#newline">newline</a>, <a href="#space">space</a>, Unicode text</div>
+      <h2 class="para-header">
+<span class="title">Parents</span>
+</h2>
+<div class="para" id="cnx_eip_help_parents">
+<a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#title">title</a>, <a href="#label">label</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#link">link</a>, <a href="#emphasis">emphasis</a>, <a href="#term">term</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#quote">quote</a>, <a href="#foreign">foreign</a>, <a href="#foonote">foonote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#code">code</a>, <a href="#caption">caption</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#entry">entry</a>, <a href="#audio">audio</a>, <a href="#flash">flash</a>, <a href="#video">video</a>, <a href="#java-applet">java-applet</a>, <a href="#image">image</a>, <a href="#labview">labview</a>, <a href="#download">download</a>
+</div>
+
+
+
+
+
+
+
+
+<div id="term"><h1 id="cnx_eip_help_title">Using the 
+            &lt;term&gt; tag
+          </h1></div>
+
+
+  The <code class="codeline">term</code> tag is used to mark a word or 
+  phrase being defined. It can be used inside a 
+        <a href="#definition">definition</a> tag or in regular text. Words marked 
+  with the term tag appear in the index section of a collection PDF.
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;para id='square-term'&gt;
+  A &lt;term&gt;square&lt;/term&gt; is a rectangle 
+  with sides of equal length.
+&lt;/para&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <p id="square-term" class="para">
+      A <dfn class="term">square</dfn> is a rectangle with sides of equal length.
+          </p>
+        
+      </div>
+        <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;para id='square-wave-term'&gt;
+  A &lt;term document="m0004"
+          target-id="sq"
+          window="new"&gt;square wave&lt;/term&gt; is 
+  a periodic signal that alternates instantly 
+  between two amplitudes.
+&lt;/para&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+<p class="para" id="square-wave-term">
+  A <dfn class="term"><a href="#http://cnx.org/content/m0004/latest/#sq" target="_blank">square wave</a></dfn> is a 
+  periodic signal that alternates instantly between two amplitudes.
+</p>
+         
+      </div>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong>
+</h2>
+<ul class="bullet">
+<li>
+<i>Optional linking attributes (used to link to a term's source):</i><div id="cnx_eip_help_linking_attributes_list" class="list"><ul class="bullet">
+<li class="item">
+<b>url</b> <i>(optional)</i>: 
+      A Web path being linked to.  Verify that the location is stable and will not change.  You cannot use the "url" attribute in 
+      combination with the "document", "target-id", "resource", or "version" attributes.
+    </li>
+<li class="item">
+<b>document</b> <i>(optional)</i>: 
+      The id of the module or collection being linked to (default is the present module).
+    </li>
+<li class="item">
+<b>target-id</b> <i>(optional)</i>: 
+      The id of an element in a module or collection, such as a section or an image (default is the root element of the target module 
+      or collection).  Can refer to an element in the present module or, alternately, an element on a separate module if the 
+      "document" attribute has been specified.  You cannot use the "target-id" attribute in combination with the "resource" attribute.
+    </li>
+<li class="item">
+<b>resource</b> <i>(optional)</i>: 
+      The name of a resource, such as a supplemental PDF or text document (default is nothing).  The resource must be a part of the 
+      present module or, if the "document" attribute has been specified, must be part of the target module.
+    </li>
+<li class="item">
+<b>version</b> <i>(optional)</i>: 
+      The version of the module or collection being linked to (default is the latest version of the module or collection).  Can refer 
+      to the module you are on or, alternately, a separate module or collection if the "document" attribute has been specified.
+    </li>
+<li class="item">
+<b>window</b> <i>(optional)</i>: 
+      <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+<li class="item">replace - The code will navigate to the reference URL in the same current window (default).</li>
+<li class="item">new - The code will be navigate to the reference URL in a new window</li>
+</ul></div>
+</li>
+</ul></div>
+</li>
+<li class="item">
+<b>id</b> <i>(optional)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li>
+</ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong>
+</h2>
+<div class="para" id="cnx_eip_help_children">
+<a href="#term">term</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#foreign">foreign</a>, <a href="#emphasis">emphasis</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#code">code</a>, <a href="#preformat">preformat</a>, <a href="#quote">quote</a>, <a href="#note">note</a>, <a href="#list">list</a>, <a href="#media">media</a>, <a href="#footnote">footnote</a>, <a href="#link">link</a>, <a href="#newline">newline</a>, <a href="#space">space</a>, Unicode text</div>
+      <h2 class="para-header">
+<span class="title">Parents</span>
+</h2>
+<div class="para" id="cnx_eip_help_parents">
+<a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#title">title</a>, <a href="#label">label</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#link">link</a>, <a href="#emphasis">emphasis</a>, <a href="#term">term</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#quote">quote</a>, <a href="#foreign">foreign</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#code">code</a>, <a href="#caption">caption</a>, <a href="#commentary">commentary</a>, <a href="#definition">definition</a>, <a href="#meaning">meaning</a>, <a href="#seealso">seealso</a>, <a href="#entry">entry</a>, <a href="#audio">audio</a>, <a href="#flash">flash</a>, <a href="#video">video</a>, <a href="#java-applet">java-applet</a>, <a href="#image">image</a>, <a href="#labview">labview</a>, <a href="#download">download</a>
+</div>
+
+
+
+
+
+
+
+
+
+
+<div id="title"><h1 id="cnx_eip_help_title">Using the 
+            &lt;title&gt; tag
+          </h1></div>
+
+
+  The <code class="codeline">title</code> tag is used to insert an optional label or 
+  title for a CNXML object such as a <a href="#section">section</a>, 
+        <a href="#list">list</a>, 
+        <a href="#exercise">exercise</a>, <a href="#para">para</a>, or other elements where titles may be appropriate.
+      <p id="additionalnote" class="para">
+      Note: The <code class="codeline">title</code> element replaces the now-deprecated <code class="codeline">name</code> element beginning with CNXML 0.6.
+      </p>
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;list id="groceries"&gt;
+  &lt;title&gt;Grocery List&lt;/title&gt;
+  &lt;item&gt;Milk&lt;/item&gt;
+  &lt;item&gt;Eggs&lt;/item&gt;
+  &lt;item&gt;Sugar&lt;/item&gt;
+&lt;/list&gt; 
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <div id="groceries" class="list">
+            <h2 class="list-header"><strong class="title">Grocery List</strong></h2>
+            <ul class="bullet">
+              <li class="item">Milk </li>
+              <li class="item">Eggs </li>
+              <li class="item">Sugar</li>
+            </ul>
+          </div>
+        
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;section id="intro"&gt;
+  &lt;title&gt;An Introduction to CNXML&lt;/title&gt;
+  &lt;para id="cnxml"&gt;
+    &lt;title&gt;Part 1&lt;/title&gt;
+    This paragraph presents a brief introduction 
+    to a customized version of XML called CNXML.
+  &lt;/section&gt; 
+&lt;/section&gt; 
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <div class="section">
+          <h3 class="section-header">
+            <strong class="name">An Introduction to CNXML</strong>
+          </h3>
+          <div class="para">
+          <h3 class="para-header">
+            <strong class="name">Part 1</strong>
+          </h3>
+          <p class="para" id="cnxml">
+            This paragraph presents a brief introduction to a customized 
+            version of XML called CNXML.
+          </p>
+          </div>
+          </div>
+        
+      </div>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong>
+</h2>
+<ul class="bullet"><li class="item">
+<b>id</b> <i>(optional)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li></ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong>
+</h2>
+<div class="para" id="cnx_eip_help_children">
+<a href="#code">code</a> (inline display only), <a href="#preformat">preformat</a> (inline display only), <a href="#quote">quote</a> (inline display only), <a href="#note">note</a> (inline display only), <a href="#list">list</a> (inline display only), <a href="#term">term</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#foreign">foreign</a>, <a href="#emphasis">emphasis</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#media">media</a>, <a href="#footnote">footnote</a>, <a href="#link">link</a>, <a href="#newline">newline</a>, <a href="#space">space</a>, Unicode text</div>
+      <h2 class="para-header">
+<span class="title">Parents</span>
+</h2>
+<div class="para" id="cnx_eip_help_parents">
+<a href="#section">section</a>, <a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#quote">quote</a>, <a href="#footnote">footnote</a>, <a href="#equation">equation</a>, <a href="#note">note</a>, <a href="#list">list</a>, <a href="#code">code</a>, <a href="#figure">figure</a>, <a href="#subfigure">subfigure</a>, <a href="#example">example</a>, <a href="#exercise">exercise</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#rule">rule</a>, <a href="#statement">statement</a>, <a href="#proof">proof</a>, <a href="#table">table</a>
+</div>
