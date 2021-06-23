@@ -44,6 +44,7 @@
 <li class="item"><a href="#cite-title">cite-title</a></li>
 <li class="item"><a href="#term">term</a></li>
 <li class="item"><a href="#title">title</a></li>
+<li class="item"><a href="#footnote">footnote</a></li>
 </ul>
 </td>
 </tr>
@@ -2820,4 +2821,62 @@ is a classic novel.
 </h2>
 <div class="para" id="cnx_eip_help_parents">
 <a href="#section">section</a>, <a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#quote">quote</a>, <a href="#footnote">footnote</a>, <a href="#equation">equation</a>, <a href="#note">note</a>, <a href="#list">list</a>, <a href="#code">code</a>, <a href="#figure">figure</a>, <a href="#subfigure">subfigure</a>, <a href="#example">example</a>, <a href="#exercise">exercise</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#rule">rule</a>, <a href="#statement">statement</a>, <a href="#proof">proof</a>, <a href="#table">table</a>
+</div>
+
+
+
+
+
+<div id="footnote"><h1 id="cnx_eip_help_title">Using the 
+            &lt;footnote&gt; tag
+          </h1></div>
+      
+      The <code class="codeline">footnote</code> tag is used to generate a footnote on selected text.
+
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;para id="example-paragraph"&gt;
+  Many people may not know that cheesecake
+  is tart, not a cake. 
+  &lt;footnote id="example-footnote"&gt; 
+    Alan Davidson, Oxford Companion to Food,
+    s.v. cheesecake: "Cheesecake, not a
+    cake in the ordinary sense, is really a
+    kind of tart."
+  &lt;/footnote&gt;
+&lt;/para&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <p class="para" id="example-paragraph">Many people may not know that cheesecake is tart, not a cake. 
+            <a class="footnote-reference" href="#footnote1">1</a>
+          </p>
+          <div class="footnotes">
+            <h2 class="footnotes-header">Footnotes</h2>
+            <ol id="footnotes">
+              <li id="example-footnote">
+<a name="footnote1"> </a> Alan Davidson, Oxford Companion to Food, s.v. cheesecake: "Cheesecake, not a cake in the ordinary sense, is really a kind of tart."</li>
+            </ol>
+          </div>
+        
+      </div>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong></h2>
+<ul class="bullet"><li class="item">
+<b>id</b> <i>(required)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li></ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong></h2>
+<div class="para" id="cnx_eip_help_children">
+<a class="cnxn" href="title">title</a> (one, optional), <a class="cnxn" href="para">para</a>, <a class="cnxn" href="term">term</a>, <a class="cnxn" href="cite">cite</a>, <a class="cnxn" href="cite-title">cite-title</a>, <a class="cnxn" href="foreign">foreign</a>, <a class="cnxn" href="emphasis">emphasis</a>, <a class="cnxn" href="sub">sub</a>, <a class="cnxn" href="sup">sup</a>, <a class="cnxn" href="code">code</a>, <a class="cnxn" href="preformat">preformat</a>, <a class="cnxn" href="quote">quote</a>, <a class="cnxn" href="note">note</a>, <a class="cnxn" href="list">list</a>, <a class="cnxn" href="media">media</a>, <a class="cnxn" href="footnote">footnote</a>, <a class="cnxn" href="link">link</a>, <a class="cnxn" href="newline">newline</a>, <a class="cnxn" href="space">space</a>, <a class="cnxn" href="definition">definition</a>, <a class="cnxn" href="example">example</a>, <a class="cnxn" href="figure">figure</a>, <a class="cnxn" href="table">table</a>, <a class="cnxn" href="rule">rule</a>, <a class="cnxn" href="equation">equation</a>, <a class="cnxn" href="exercise">exercise</a>, Unicode text</div>
+      <h2 class="para-header">
+<span class="title">Parents</span></h2>
+<div class="para" id="cnx_eip_help_parents">
+<a class="cnxn" href="preformat">preformat</a>, <a class="cnxn" href="para">para</a>, <a class="cnxn" href="title">title</a>, <a class="cnxn" href="label">label</a>, <a class="cnxn" href="cite">cite</a>, <a class="cnxn" href="cite-title">cite-title</a>, <a class="cnxn" href="link">link</a>, <a class="cnxn" href="emphasis">emphasis</a>, <a class="cnxn" href="term">term</a>, <a class="cnxn" href="sub">sub</a>, <a class="cnxn" href="sup">sup</a>, <a class="cnxn" href="quote">quote</a>, <a class="cnxn" href="foreign">foreign</a>, <a class="cnxn" href="footnote">footnote</a>, <a class="cnxn" href="note">note</a>, <a class="cnxn" href="item">item</a>, <a class="cnxn" href="code">code</a>, <a class="cnxn" href="caption">caption</a>, <a class="cnxn" href="commentary">commentary</a>, <a class="cnxn" href="meaning">meaning</a>, <a class="cnxn" href="entry">entry</a>
 </div>
