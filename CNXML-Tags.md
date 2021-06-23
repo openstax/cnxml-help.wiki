@@ -1611,13 +1611,6 @@ Roses are red
 
 
 
-
-<title>Help on using the &lt;newline&gt; 
-	  tag
-	</title>
-
-
-
 <div id="newline"><h1 id="cnx_eip_help_title">Using the 
             &lt;newline&gt; tag
           </h1></div>
@@ -1757,12 +1750,6 @@ Roses are red
 
 
 
-
-
-
-<title>Help on using the &lt;space&gt; 
-	  tag
-	</title>
 
 
 
