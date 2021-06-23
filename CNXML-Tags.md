@@ -28,6 +28,7 @@
 <li class="item"><a href="#figure">figure</a></li>
 <li class="item"><a href="#preformat">preformat</a> (block)</li>
 <li class="item"><a href="#newline">newline</a></li>
+<li class="item"><a href="#space">space</a></li>
 </ul>
 </td>
 <td valign="top">
@@ -1748,6 +1749,120 @@ Roses are red
 </div>
 
 
+
+
+
+
+
+
+
+
+
+
+
+<title>Help on using the &lt;space&gt; 
+	  tag
+	</title>
+
+
+
+<div id="space"><h1 id="cnx_eip_help_title">Using the 
+            &lt;space&gt; tag
+          </h1></div>
+      
+      The <code class="codeline">space</code> tag is used to create inline space within other elements, such as <a href="para" class="cnxn">para</a>.
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;exercise id="chem-exercise"&gt; 
+  &lt;problem id="chem-problem-1"&gt;
+    &lt;para id="chem-para1"&gt;
+      Fill in the blanks:
+    &lt;/para&gt;
+    &lt;para id="chem-para2"&gt; 
+      A water molecule is made up of two 
+      &lt;space count="10" effect="underline"/&gt;
+      atoms and one
+      &lt;space count="10" effect="underline"/&gt;
+      atom.
+    &lt;/para&gt;
+  &lt;/problem&gt;
+  &lt;solution id="chem-solution-1"&gt;
+    &lt;para id="solution1"&gt; Hydrogen; Oxygen &lt;/para&gt;
+  &lt;/solution&gt;
+&lt;/exercise&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <div class="exercise" id="chem-exercise">
+<h2 class="exercise-header"><span class="cnx_label">Exercise 1</span></h2>
+<div class="problem" id="chem-problem-1">
+    <div class="para" id="chem-para1">
+      Fill in the blanks:
+    </div>
+    <div class="para" id="chem-para2"> 
+      A water molecule is made up of two 
+	  <pre class="space underline">          </pre>
+	  atoms and one
+	  <pre class="space underline">          </pre>
+
+	  atom.
+	</div>
+  </div>
+<div class="solution" id="chem-solution-1" style="display: none;">
+<h3 class="solution-header"><span class="cnx_label">Solution</span></h3>
+<p class="para" id="solution1"> Hydrogen; Oxygen </p>
+</div>
+<div class="solution-toggles" style="display: block;"><a href="#" onclick="toggleSolution('chem-exercise',1); return false;"><span class="solution-toggle">
+          [
+          Show Solution
+          ]
+        </span><span class="solution-toggle" style="display: none;">
+          [ 
+          Hide Solution
+          ]
+        </span></a></div>
+</div>
+        
+      </div>
+
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong></h2>
+<ul class="bullet">
+<li class="item">
+<b>count</b> <i>(optional)</i>: 
+      
+        The number of spaces to be inserted (default is "1").  Must be a positive integer.
+        </li>
+<li class="item">
+<b>effect</b> <i>(optional)</i>: 
+      The presentation style of the blank space.
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">normal - Blank space is inserted (default).</li>
+            <li class="item">underline - An underlined space is inserted.</li>
+          </ul></div>
+        </li>
+<li class="item">
+<b>id</b> <i>(optional)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li>
+</ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong></h2>
+<div class="para" id="cnx_eip_help_children">
+          The <code class="codeline">space</code> tag is an empty tag and does 
+          not contain any children.
+        </div>
+      <h2 class="para-header">
+<span class="title">Parents</span></h2>
+<div class="para" id="cnx_eip_help_parents">
+<a class="cnxn" href="preformat">preformat</a>, <a class="cnxn" href="para">para</a>, <a class="cnxn" href="title">title</a>, <a class="cnxn" href="label">label</a>, <a class="cnxn" href="cite">cite</a>, <a class="cnxn" href="cite-title">cite-title</a>, <a class="cnxn" href="link">link</a>, <a class="cnxn" href="emphasis">emphasis</a>, <a class="cnxn" href="term">term</a>, <a class="cnxn" href="sub">sub</a>, <a class="cnxn" href="sup">sup</a>, <a class="cnxn" href="quote">quote</a>, <a class="cnxn" href="foreign">foreign</a>, <a class="cnxn" href="footnote">footnote</a>, <a class="cnxn" href="note">note</a>, <a class="cnxn" href="item">item</a>, <a class="cnxn" href="code">code</a>, <a class="cnxn" href="caption">caption</a>, <a class="cnxn" href="commentary">commentary</a>, <a class="cnxn" href="meaning">meaning</a>, <a class="cnxn" href="entry">entry</a>
+</div>
 
 
 
