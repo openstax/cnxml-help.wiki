@@ -27,6 +27,7 @@
 <li class="item"><a href="#quote">quote</a> (block)</li>
 <li class="item"><a href="#figure">figure</a></li>
 <li class="item"><a href="#preformat">preformat</a> (block)</li>
+<li class="item"><a href="#newline">newline</a></li>
 </ul>
 </td>
 <td valign="top">
@@ -1605,6 +1606,148 @@ Roses are red
 </h2>
 <div class="para" id="cnx_eip_help_parents">
 <a href="#content">content</a>, <a href="#section">section</a>, <a href="#para">para</a>, <a href="#preformat">preformat</a>, <a href="#quote">quote</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#example">example</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#statement">statement</a>, <a href="#proof">proof</a>, <a href="#entry">entry</a>, <a href="#title">title</a>, <a href="#label">label</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#link">link</a>, <a href="#emphasis">emphasis</a>, <a href="#term">term</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#foreign">foreign</a>, <a href="#code">code</a>, <a href="#caption">caption</a>, </div>
+
+
+
+
+
+<title>Help on using the &lt;newline&gt; 
+	  tag
+	</title>
+
+
+
+<div id="newline"><h1 id="cnx_eip_help_title">Using the 
+            &lt;newline&gt; tag
+          </h1></div>
+      
+      The <code class="codeline">newline</code> tag is used to create an explicit line break in a body of text.  It can also be used to 
+      insert one or more blank lines in the document.
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;para id="favorite-lyric"&gt;
+  &lt;quote display="inline"&gt;All we 
+  are is dust in the wind.&lt;/quote&gt;
+  &lt;newline /&gt;
+  - &lt;cite&gt;Kansas&lt;/cite&gt;
+&lt;/para&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+
+          <div class="para" id="favorite-lyric">
+<span class="quote inline">"All we 
+  are is dust in the wind."</span>
+  <span class="newline"><br></span>
+  - <cite class="cite">Kansas</cite>
+          </div>
+        
+      </div>
+
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;exercise id="exercise1"&gt;
+  &lt;problem id="ex1problem"&gt;
+    &lt;para id="ex1para"&gt;
+      Name three ways you can conserve water at home.
+      &lt;newline count="2" /&gt;
+      1.
+      &lt;newline count="2" /&gt;
+      2.
+      &lt;newline count="2" /&gt;
+      3.
+    &lt;/para&gt;
+  &lt;/problem&gt;
+&lt;/exercise&gt;
+
+&lt;exercise id="exercise2"&gt;
+  &lt;problem id="ex2problem"&gt;
+    &lt;para id="ex2para"&gt;
+      In the space below, explain why water
+      conservation is important for the environment.
+      &lt;newline count="5" effect="underline" /&gt;
+    &lt;/para&gt;
+  &lt;/problem&gt;
+&lt;/exercise&gt;        
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <div id="exercise1" class="exercise">
+            <h3 class="exercise-header">
+              <span class="cnx_label">Exercise 1</span>
+            </h3>
+            <div class="problem" id="problem1">
+              <p id="ex1para" class="para">
+              Name three ways you can conserve water at home.<span class="newline"><br>
+                <br></span>
+              1.<span class="newline"><br>
+                <br></span>
+              2.<span class="newline"><br>
+                <br></span>
+              3.
+              </p>
+            </div>
+          </div>
+          <div id="exercise2" class="exercise">
+            <h3 class="exercise-header">
+              <span class="cnx_label">Exercise 2</span>
+            </h3>
+            <div class="problem" id="ex2problem">
+              <p id="ex2para" class="para">
+              In the space below, explain why water conservation is important for the environment.
+              <span class="newline underline"><hr>
+<hr>
+<hr>
+<hr>
+<hr></span>
+              </p>
+            </div>
+          </div>        
+        
+
+      </div>
+
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong></h2>
+<ul class="bullet">
+<li class="item">
+<b>count</b> <i>(optional)</i>: 
+      
+        The number of new lines to be inserted (default is "1").  Must be a positive integer.
+        </li>
+<li class="item">
+<b>effect</b> <i>(optional)</i>: 
+      The presentation style of the line.
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">normal - A blank line is inserted (default).</li>
+            <li class="item">underline - An underlined line is inserted.</li>
+          </ul></div>
+        </li>
+<li class="item">
+<b>id</b> <i>(optional)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li>
+</ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong></h2>
+<div class="para" id="cnx_eip_help_children">
+          The <code class="codeline">newline</code> tag is an empty tag and does 
+          not contain any children.
+        </div>
+      <h2 class="para-header">
+<span class="title">Parents</span></h2>
+<div class="para" id="cnx_eip_help_parents">
+<a class="cnxn" href="preformat">preformat</a>, <a class="cnxn" href="para">para</a>, <a class="cnxn" href="title">title</a>, <a class="cnxn" href="label">label</a>, <a class="cnxn" href="cite">cite</a>, <a class="cnxn" href="cite-title">cite-title</a>, <a class="cnxn" href="link">link</a>, <a class="cnxn" href="emphasis">emphasis</a>, <a class="cnxn" href="term">term</a>, <a class="cnxn" href="sub">sub</a>, <a class="cnxn" href="sup">sup</a>, <a class="cnxn" href="quote">quote</a>, <a class="cnxn" href="foreign">foreign</a>, <a class="cnxn" href="footnote">footnote</a>, <a class="cnxn" href="note">note</a>, <a class="cnxn" href="item">item</a>, <a class="cnxn" href="code">code</a>, <a class="cnxn" href="caption">caption</a>, <a class="cnxn" href="commentary">commentary</a>, <a class="cnxn" href="meaning">meaning</a>, <a class="cnxn" href="entry">entry</a>
+</div>
+
+
 
 
 
