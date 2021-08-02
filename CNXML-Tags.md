@@ -4347,7 +4347,7 @@ of the module. The Web-ready JPEG image, here used as the default option, will b
       </div>
       <div id="cnx_eip_help_attributes_list" class="list">
 <h2 class="list-header">
-<strong class="title">Attributes</strong><span class="whats-this">(<a href="terminology#cnx_eip_help_define_attribute_section">what's this?</a>)</span>
+<strong class="title">Attributes</strong>
 </h2>
 <ul class="bullet">
 <li class="item">
