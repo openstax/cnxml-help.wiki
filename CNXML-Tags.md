@@ -1520,6 +1520,1310 @@
 
 
 
+<div id="cnx_module_header"><h1 id="cnx_eip_help_title">Using the 
+            &lt;tgroup&gt; tag
+          </h1></div>
+
+  The <code class="codeline">tgroup</code> tag identifies a new portion 
+  of a <a href="table">table</a>.
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;table id="report_card" summary="The first column 
+    lists each course. Each row in the second column 
+    delineates a semester. The corresponding row in
+    the third column shows that semester's grade.  
+    The footer tallies the student's average."&gt;
+  &lt;title&gt;Report card&lt;/title&gt;
+  &lt;tgroup cols="3"&gt;
+    &lt;colspec colnum="1" colname="c1" /&gt;
+    &lt;colspec colnum="2" colname="c2" /&gt;
+    &lt;colspec colnum="3" colname="c3" /&gt;
+    &lt;thead&gt;
+      &lt;row&gt;
+        &lt;entry&gt;Course&lt;/entry&gt;
+        &lt;entry&gt;Semester&lt;/entry&gt;
+        &lt;entry&gt;Grade&lt;/entry&gt;
+      &lt;/row&gt;
+    &lt;/thead&gt;
+    &lt;tfoot&gt;
+      &lt;row&gt;
+        &lt;entry namest="c1" nameend="c2"&gt;
+          Average:
+        &lt;/entry&gt;
+        &lt;entry&gt;85.5%&lt;/entry&gt;
+      &lt;/row&gt;
+    &lt;/tfoot&gt;
+    &lt;tbody&gt;
+      &lt;row&gt;
+        &lt;entry morerows="1"&gt;Biology&lt;/entry&gt;
+        &lt;entry&gt;1&lt;/entry&gt;
+        &lt;entry&gt;86%&lt;/entry&gt;
+      &lt;/row&gt;
+      &lt;row&gt;
+        &lt;entry&gt;2&lt;/entry&gt;
+        &lt;entry&gt;91%&lt;/entry&gt;
+      &lt;/row&gt;
+      &lt;row&gt;
+        &lt;entry morerows="1"&gt;English&lt;/entry&gt;
+        &lt;entry&gt;1&lt;/entry&gt;
+        &lt;entry&gt;87%&lt;/entry&gt;
+      &lt;/row&gt;
+      &lt;row&gt;
+        &lt;entry&gt;2&lt;/entry&gt;
+        &lt;entry&gt;78%&lt;/entry&gt;
+      &lt;/row&gt;
+    &lt;/tbody&gt;
+  &lt;/tgroup&gt;
+&lt;/table&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <div id="report_card" class="table">
+            <table style="border: 1px solid ;" summary="The first column lists each course. Each row in the second column delineates a semester. The corresponding row in the third column shows that semester's grade.  The footer tallies the student's average." align="center" cellpadding="0" cellspacing="0">
+              <caption class="table-text" align="bottom">
+                <span class="cnx_label">Table 1: </span>
+                <strong class="title">Report card</strong>
+              </caption>
+              <thead valign="bottom">
+                <tr>
+                  <th style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 1px solid; text-align: left ! important;">Course</th>
+                  <th style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 1px solid; text-align: left ! important;">Semester</th>
+                  <th style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 0 none ! important; border-bottom: 1px solid; text-align: left ! important;">Grade</th>
+                </tr>
+              </thead>
+              <tbody valign="top">
+                <tr>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 1px solid; text-align: left ! important;" rowspan="2">Biology</td>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 1px solid; text-align: left ! important;">1</td>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 0 none ! important; border-bottom: 1px solid; text-align: left ! important;">86%</td>
+                </tr>
+                <tr>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 1px solid; text-align: left ! important;">2</td>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 0 none ! important; border-bottom: 1px solid; text-align: left ! important;">91%</td>
+                </tr>
+                <tr>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 1px solid; text-align: left ! important;" rowspan="2">English</td>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 1px solid; text-align: left ! important;">1</td>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 0 none ! important; border-bottom: 1px solid; text-align: left ! important;">87%</td>
+                </tr>
+                <tr>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 1px solid; text-align: left ! important;">2</td>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 0 none ! important; border-bottom: 1px solid; text-align: left ! important;">78%</td>
+                </tr>
+              </tbody>
+              <tfoot valign="top">
+                <tr>
+                  <th style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 0 none ! important; text-align: left ! important;" colspan="2">
+                    Average:
+                  </th>
+                  <th style="border: 0 none  ! important; text-align: left ! important;">85.5%</th>
+                </tr>
+              </tfoot>
+            </table>
+          </div>
+        
+      </div>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong><span class="whats-this">(<a href="terminology#cnx_eip_help_define_attribute_section">what's this?</a>)</span>
+</h2>
+<ul class="bullet">
+<li class="item">
+<b>cols</b> <i>(required)</i>: 
+      
+    Number of columns in the tgroup.  Must be a positive integer.
+        </li>
+<li class="item">
+<b>colsep</b> <i>(optional)</i>: 
+      
+    Sets whether the internal column rulings are displayed or not (ignored for the rightmost column of the <a href="table">table</a>, where 
+    the "frame" value applies).
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">0 - Do not display column rulings.</li>
+            <li class="item">any other integer - Display column rulings.</li>
+          </ul></div>
+    Default comes from the "colsep" value in <a href="table">table</a>, if any, 
+    otherwise it is "1".
+        </li>
+<li class="item">
+<b>rowsep</b> <i>(optional)</i>: 
+      
+    Sets whether the internal row rulings are displayed or not (ignored for the last <a href="row">row</a> of the <a href="table">table</a>, where 
+    the "frame" value applies).
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">0 - Do not display row rulings.</li>
+            <li class="item">any other integer - Display row rulings.</li>
+          </ul></div>
+    Default comes from the "rowsep" value in <a href="table">table</a>, if any. 
+    Otherwise it is "1".
+        </li>
+<li class="item">
+<b>align</b> <i>(optional)</i>: 
+      
+    Sets how the text will be aligned.
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">left - Left aligned (default).</li>
+            <li class="item">right - Right aligned.</li>
+            <li class="item">center - Center aligned.</li>
+            <li class="item">justify - Right and left aligned.</li>
+            <li class="item">char - Aligns to the leftmost occurrence of the value of the char attribute.</li>
+          </ul></div>
+        </li>
+<li class="item">
+<b>char</b> <i>(optional)</i>: 
+      
+    The character used in the align attribute.  Default is no aligning character.
+        </li>
+<li class="item">
+<b>charoff</b> <i>(optional)</i>: 
+      
+    The pertcentage of the column width to the left of the char 
+    used in the align attribute.  Default is "50".
+        </li>
+<li class="item">
+<b>id</b> <i>(optional)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li>
+</ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong><span class="whats-this">(<a href="terminology#cnx_eip_help_define_child_parent_section">what's this?</a>)</span>
+</h2>
+<div class="para" id="cnx_eip_help_children">
+<a href="colspec">colspec</a> (zero or more), <a href="spanspec">spanspec</a> (zero or more), <a href="thead">thead</a> (zero or one), <a href="tfoot">tfoot</a> (zero or one), <a href="tbody">tbody</a> (one, required)</div>
+      <h2 class="para-header">
+<span class="title">Parents</span><span class="whats-this">(<a href="terminology#cnx_eip_help_define_child_parent_section">what's this?</a>)</span>
+</h2>
+<div class="para" id="cnx_eip_help_parents"><a href="table">table</a></div>
+
+
+
+
+<div id="cnx_module_header"><h1 id="cnx_eip_help_title">Using the 
+            &lt;colspec&gt; tag
+          </h1></div>
+
+  The <code class="codeline">colspec</code> tag specifies a column of a 
+        <a href="table">table</a> or <a href="entrytbl">entrytbl</a>
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;table id="myers_briggs" summary="Chart of 
+    Myers-Briggs types, with each column representing 
+    opposite ends of the four dichotomies."&gt;
+  &lt;tgroup cols="2" align="center"&gt;
+    &lt;colspec colname="col1" colnum="1" /&gt;
+    &lt;colspec colname="col2" colnum="2" /&gt;
+    &lt;thead&gt;
+      &lt;row&gt;
+        &lt;entry namest="col1" nameend="col2"&gt;
+          Dichotomies
+        &lt;/entry&gt;
+      &lt;/row&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+      &lt;row&gt;
+        &lt;entry&gt;Extroverted&lt;/entry&gt;
+        &lt;entry&gt;Introverted&lt;/entry&gt;
+      &lt;/row&gt;
+      &lt;row&gt;
+        &lt;entry&gt;Sensing&lt;/entry&gt;
+        &lt;entry&gt;iNtuition&lt;/entry&gt;
+      &lt;/row&gt;
+      &lt;row&gt;
+        &lt;entry&gt;Thinking&lt;/entry&gt;
+        &lt;entry&gt;Feeling&lt;/entry&gt;
+      &lt;/row&gt;
+      &lt;row&gt;
+        &lt;entry&gt;Judging&lt;/entry&gt;
+        &lt;entry&gt;Perceiving&lt;/entry&gt;
+      &lt;/row&gt;
+    &lt;/tbody&gt;
+  &lt;/tgroup&gt;
+&lt;/table&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <div class="table" id="myers_briggs"><table cellspacing="0" cellpadding="0" align="center" summary="Chart of Myers-Briggs types, with each column representing opposite ends of the four dichotomies." style="border: 1px solid ;">
+<caption align="bottom" class="table-text"><span class="cnx_label">Table 1</span></caption>
+<thead valign="bottom">
+                <tr>
+                  <th colspan="2" style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 0 none ! important; border-bottom: 1px solid; text-align: center ! important;">
+          Dichotomies
+                  </th>
+                </tr>
+              </thead>
+<tbody valign="top">
+                <tr>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 1px solid; text-align: center ! important;">Extroverted</td>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 0 none ! important; border-bottom: 1px solid; text-align: center ! important;">Introverted</td>
+                </tr>
+                <tr>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 1px solid; text-align: center ! important;">Sensing</td>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 0 none ! important; border-bottom: 1px solid; text-align: center ! important;">iNtuition</td>
+                </tr>
+                <tr>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 1px solid; text-align: center ! important;">Thinking</td>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 0 none ! important; border-bottom: 1px solid; text-align: center ! important;">Feeling</td>
+                </tr>
+                <tr>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 0 none ! important; text-align: center ! important;">Judging</td>
+                  <td style="border: 0 none  ! important; text-align: center ! important;">Perceiving</td>
+                </tr>
+              </tbody>
+</table></div>
+        
+      </div>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong><span class="whats-this">(<a href="terminology#cnx_eip_help_define_attribute_section">what's this?</a>)</span>
+</h2>
+<ul class="bullet">
+<li class="item">
+<b>colnum</b> <i>(optional)</i>: 
+      
+    Number of the column.  Must be a positive integer.
+        </li>
+<li class="item">
+<b>colname</b> <i>(optional)</i>: 
+      
+    Name of the column (for reference by <a href="entry">entry</a> and 
+          <a href="entrytbl">entrytbl</a>).
+        </li>
+<li class="item">
+<b>colwidth</b> <i>(optional)</i>: 
+      
+    The width of the column.
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">a proportional measure (i.e., number*) - "5*" means five times the proportion.</li>
+            <li class="item">a fixed measure (i.e., a number followed by units) - "3pt" means 3 points.</li>
+<!--
+            <value name="a mixed measure">5*+3pt means five times the proportion plus 3 points.</value>
+-->
+          </ul></div>
+    Default is "1*".
+        </li>
+<li class="item">
+<b>colsep</b> <i>(optional)</i>: 
+      
+    Sets whether the internal column rulings are displayed or not (ignored for the rightmost column of a <a href="table">table</a>, where the 
+    "frame" value applies, and for the rightmost column of an <a href="entrytbl">entrytbl</a>, where the <a href="entrytbl">entrytbl</a>'s 
+    "colsep" value applies).
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">0 - Do not display column rulings.</li>
+            <li class="item">any other integer - Display column rulings.</li>
+          </ul></div>
+    Default is implied from the nearest ancestor with a declared or implied "colsep" value (<a href="entrytbl">entrytbl</a>, if any, or 
+    <a href="tgroup">tgroup</a>).
+        </li>
+<li class="item">
+<b>rowsep</b> <i>(optional)</i>: 
+      
+    Sets whether the internal row rulings are displayed or not (ignored for the last <a href="row">row</a> of the <a href="table">table</a>, where 
+    the "frame" value applies, and for the last <a href="row">row</a> of an <a href="entrytbl">entrytbl</a>, where the <a href="entrytbl">entrytbl</a>'s 
+    "rowsep" value applies).
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">0 - Do not display row rulings.</li>
+            <li class="item">any other integer - Display row rulings.</li>
+          </ul></div>
+    Default is implied from the nearest ancestor with a declared or implied "rowsep" value (<a href="entrytbl">entrytbl</a>, if any, or 
+    <a href="tgroup">tgroup</a>).
+        </li>
+<li class="item">
+<b>align</b> <i>(optional)</i>: 
+      
+    Sets how the text will be aligned.
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">left - Left aligned.</li>
+            <li class="item">right - Right aligned.</li>
+            <li class="item">center - Center aligned.</li>
+            <li class="item">justify - Right and left aligned.</li>
+            <li class="item">char - Aligns to the leftmost occurrence of the value of the char attribute.</li>
+          </ul></div>
+        </li>
+<li class="item">
+<b>char</b> <i>(optional)</i>: 
+      
+    The character used in the align attribute.  
+    Default is implied from the nearest ancestor with a declared of implied "char" value (<a href="entrytbl">entrytbl</a>, if any, or 
+    <a href="tgroup">tgroup</a>).
+        </li>
+<li class="item">
+<b>charoff</b> <i>(optional)</i>: 
+      
+    The pertcentage of the column width to the left of the char 
+    used in the align attribute.  
+    Default is implied from the nearest ancestor with a declared of implied "charoff" value (<a href="entrytbl">entrytbl</a>, if any, or 
+    <a href="tgroup">tgroup</a>).
+        </li>
+<li class="item">
+<b>id</b> <i>(optional)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li>
+</ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong><span class="whats-this">(<a href="terminology#cnx_eip_help_define_child_parent_section">what's this?</a>)</span>
+</h2>
+<div class="para" id="cnx_eip_help_children">
+      The <code class="codeline">colspec</code> tag is an empty tag and 
+      does not contain any children.
+        </div>
+      <h2 class="para-header">
+<span class="title">Parents</span><span class="whats-this">(<a href="terminology#cnx_eip_help_define_child_parent_section">what's this?</a>)</span>
+</h2>
+<div class="para" id="cnx_eip_help_parents">
+<a href="tgroup">tgroup</a>, <a href="thead">thead</a>, <a href="tfoot">tfoot</a>, <a href="entrytbl">entrytbl</a>
+</div>
+
+
+
+<div id="cnx_module_header"><h1 id="cnx_eip_help_title">Using the 
+            &lt;spanspec&gt; tag
+          </h1></div>
+
+  The <code class="codeline">spanspec</code> tag identifies a horizontal 
+  span of columns and associated attributes that can subsequently 
+  be referenced by its spanname for repeated use in 
+        <a href="entry">entry</a> or <a href="entrytbl">entrytbl</a> in different 
+        <a href="row">row</a>s.
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;table id="myers_briggs" summary="Chart of 
+    Myers-Briggs types, with each column representing 
+    opposite ends of the four dichotomies."&gt;
+  &lt;tgroup cols="2" align="center"&gt;
+    &lt;colspec colname="col1" colnum="1" /&gt;
+    &lt;colspec colname="col2" colnum="2" /&gt;
+    &lt;spanspec namest="col1" nameend="col2"
+              spanname="dich" /&gt;
+    &lt;thead&gt;
+      &lt;row&gt;
+        &lt;entry spanname="dich"&gt;
+          Dichotomies
+        &lt;/entry&gt;
+      &lt;/row&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+      &lt;row&gt;
+        &lt;entry&gt;Extroverted&lt;/entry&gt;
+        &lt;entry&gt;Introverted&lt;/entry&gt;
+      &lt;/row&gt;
+      &lt;row&gt;
+        &lt;entry&gt;Sensing&lt;/entry&gt;
+        &lt;entry&gt;iNtuition&lt;/entry&gt;
+      &lt;/row&gt;
+      &lt;row&gt;
+        &lt;entry&gt;Thinking&lt;/entry&gt;
+        &lt;entry&gt;Feeling&lt;/entry&gt;
+      &lt;/row&gt;
+      &lt;row&gt;
+        &lt;entry&gt;Judging&lt;/entry&gt;
+        &lt;entry&gt;Perceiving&lt;/entry&gt;
+      &lt;/row&gt;
+    &lt;/tbody&gt;
+  &lt;/tgroup&gt;
+&lt;/table&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <div class="table" id="myers_briggs"><table cellspacing="0" cellpadding="0" align="center" summary="Chart of Myers-Briggs types, with each column representing opposite ends of the four dichotomies." style="border: 1px solid ;">
+<caption align="bottom" class="table-text"><span class="cnx_label">Table 1</span></caption>
+<thead valign="bottom">
+                <tr>
+                  <th colspan="2" style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 0 none ! important; border-bottom: 1px solid; text-align: center ! important;">
+          Dichotomies
+                  </th>
+                </tr>
+              </thead>
+<tbody valign="top">
+                <tr>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 1px solid; text-align: center ! important;">Extroverted</td>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 0 none ! important; border-bottom: 1px solid; text-align: center ! important;">Introverted</td>
+                </tr>
+                <tr>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 1px solid; text-align: center ! important;">Sensing</td>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 0 none ! important; border-bottom: 1px solid; text-align: center ! important;">iNtuition</td>
+                </tr>
+                <tr>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 1px solid; text-align: center ! important;">Thinking</td>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 0 none ! important; border-bottom: 1px solid; text-align: center ! important;">Feeling</td>
+                </tr>
+                <tr>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 0 none ! important; text-align: center ! important;">Judging</td>
+                  <td style="border: 0 none  ! important; text-align: center ! important;">Perceiving</td>
+                </tr>
+              </tbody>
+</table></div>
+        
+      </div>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong><span class="whats-this">(<a href="terminology#cnx_eip_help_define_attribute_section">what's this?</a>)</span>
+</h2>
+<ul class="bullet">
+<li class="item">
+<b>namest</b> <i>(required)</i>: 
+      
+    Name of the furthest left column in the span. Must correspond to the value of a "colname" attribute in a <a href="colspec">colspec</a>.
+        </li>
+<li class="item">
+<b>nameend</b> <i>(required)</i>: 
+      
+    Name of the furthest right column in the span. Must correspond to the value of a "colname" attribute in a <a href="colspec">colspec</a>.
+        </li>
+<li class="item">
+<b>spanname</b> <i>(required)</i>: 
+      
+    Name for the horizontal span (for reference by <a href="entry">entry</a> and 
+          <a href="entrytbl">entrytbl</a>).
+        </li>
+<li class="item">
+<b>colsep</b> <i>(optional)</i>: 
+      
+    Sets whether the internal column rulings are displayed or not (ignored for the rightmost column of a <a href="table">table</a>, where the 
+    "frame" value applies, and for the rightmost column of an <a href="entrytbl">entrytbl</a>, where the <a href="entrytbl">entrytbl</a>'s 
+    "colsep" value applies).
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">0 - Do not display column rulings.</li>
+            <li class="item">any other integer - Display column rulings.</li>
+          </ul></div>
+    Default is implied from the <a href="colspec">colspec</a> of the column specified by the "namest" attribute.
+        </li>
+<li class="item">
+<b>rowsep</b> <i>(optional)</i>: 
+      
+    Sets whether the internal row rulings are displayed or not (ignored for the last <a href="row">row</a> of the <a href="table">table</a>, where 
+    the "frame" value applies, and for the last <a href="row">row</a> of an <a href="entrytbl">entrytbl</a>, where the <a href="entrytbl">entrytbl</a>'s 
+    "rowsep" value applies).
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">0 - Do not display row rulings.</li>
+            <li class="item">any other integer - Display row rulings.</li>
+          </ul></div>
+    Default is implied from the <a href="colspec">colspec</a> of the column specified by the "namest" attribute.
+        </li>
+<li class="item">
+<b>align</b> <i>(optional)</i>: 
+      
+    Sets how the text will be aligned.
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">left - Left aligned.</li>
+            <li class="item">right - Right aligned.</li>
+            <li class="item">center - Center aligned (default).</li>
+            <li class="item">justify - Right and left aligned.</li>
+            <li class="item">char - Aligns to the leftmost occurrence of the value of the char attribute.</li>
+          </ul></div>
+        </li>
+<li class="item">
+<b>char</b> <i>(optional)</i>: 
+      
+    The character used in the align attribute.  
+    Default is implied from the <a href="colspec">colspec</a> of the column specified by the "namest" attribute.
+        </li>
+<li class="item">
+<b>charoff</b> <i>(optional)</i>: 
+      
+    The pertcentage of the column width to the left of the char 
+    used in the align attribute.  
+    Default is implied from the <a href="colspec">colspec</a> of the column specified by the "namest" attribute.
+        </li>
+<li class="item">
+<b>id</b> <i>(optional)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li>
+</ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong><span class="whats-this">(<a href="terminology#cnx_eip_help_define_child_parent_section">what's this?</a>)</span>
+</h2>
+<div class="para" id="cnx_eip_help_children">
+      The <code class="codeline">spanspec</code> tag is an empty tag and 
+      does not contain any children.
+        </div>
+      <h2 class="para-header">
+<span class="title">Parents</span><span class="whats-this">(<a href="terminology#cnx_eip_help_define_child_parent_section">what's this?</a>)</span>
+</h2>
+<div class="para" id="cnx_eip_help_parents">
+<a href="tgroup">tgroup</a>, <a href="entrytbl">entrytbl</a>
+</div>
+
+
+
+<div id="cnx_module_header"><h1 id="cnx_eip_help_title">Using the 
+            &lt;thead&gt; tag
+          </h1></div>
+
+  The <code class="codeline">thead</code> tag identifies the heading 
+        <a href="row">row</a> of a <a href="tgroup">tgroup</a> or 
+        <a href="entrytbl">entrytbl</a>.
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;table id="tictactoe" summary="A 3 by 3 table 
+    representing a completed game of tic tac toe 
+    in which neither player has won."&gt;
+  &lt;tgroup cols="3" align="center"&gt;
+    &lt;colspec colnum="1" colname="c1"/&gt;
+    &lt;colspec colnum="2" colname="c2"/&gt;
+    &lt;colspec colnum="3" colname="c3"/&gt;
+    &lt;thead&gt;
+      &lt;row&gt;
+        &lt;entry namest="c1" nameend="c3"&gt;
+          A game of tic-tac-toe
+        &lt;/entry&gt;
+      &lt;/row&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+      &lt;row&gt;
+        &lt;entry&gt;x&lt;/entry&gt;
+        &lt;entry&gt;o&lt;/entry&gt;
+        &lt;entry&gt;x&lt;/entry&gt;
+      &lt;/row&gt;
+      &lt;row&gt;
+        &lt;entry&gt;o&lt;/entry&gt;
+        &lt;entry&gt;x&lt;/entry&gt;
+        &lt;entry&gt;o&lt;/entry&gt;
+      &lt;/row&gt;
+      &lt;row&gt;
+        &lt;entry&gt;o&lt;/entry&gt;
+        &lt;entry&gt;x&lt;/entry&gt;
+        &lt;entry&gt;o&lt;/entry&gt;
+      &lt;/row&gt;
+    &lt;/tbody&gt;
+  &lt;/tgroup&gt;
+&lt;/table&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <div id="tictactoe" class="table">
+            <table style="border: 1px solid ;" summary="A 3 by 3 table representing a completed game of tic tac toe in which neither player has won." align="center" cellpadding="0" cellspacing="0">
+              <caption class="table-text" align="bottom">
+                <span class="cnx_label">Table 1</span>
+              </caption>
+              <thead valign="bottom">
+                <tr>
+                  <th style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 0 none ! important; border-bottom: 1px solid; text-align: center ! important;" colspan="3">
+                    A game of tic-tac-toe
+                  </th>
+                </tr>
+              </thead>
+              <tbody valign="top">
+                <tr>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 1px solid; text-align: center ! important;">x</td>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 1px solid; text-align: center ! important;">o</td>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 0 none ! important; border-bottom: 1px solid; text-align: center ! important;">x</td>
+                </tr>
+                <tr>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 1px solid; text-align: center ! important;">o</td>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 1px solid; text-align: center ! important;">x</td>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 0 none ! important; border-bottom: 1px solid; text-align: center ! important;">o</td>
+                </tr>
+                <tr>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 0 none ! important; text-align: center ! important;">o</td>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 0 none ! important; text-align: center ! important;">x</td>
+                  <td style="border: 0 none  ! important; text-align: center ! important;">o</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        
+      </div>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong><span class="whats-this">(<a href="terminology#cnx_eip_help_define_attribute_section">what's this?</a>)</span>
+</h2>
+<ul class="bullet">
+<li class="item">
+<b>valign</b> <i>(optional)</i>: 
+      
+          Vertical position of the text within the <a href="entry">entry</a>.
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">top</li>
+            <li class="item">middle</li>
+            <li class="item">bottom - (default)</li>
+          </ul></div>
+        </li>
+<li class="item">
+<b>id</b> <i>(optional)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li>
+</ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong><span class="whats-this">(<a href="terminology#cnx_eip_help_define_child_parent_section">what's this?</a>)</span>
+</h2>
+<div class="para" id="cnx_eip_help_children">
+<a href="colspec">colspec</a> (zero or more), <a href="row">row</a> (one or more)</div>
+      <h2 class="para-header">
+<span class="title">Parents</span><span class="whats-this">(<a href="terminology#cnx_eip_help_define_child_parent_section">what's this?</a>)</span>
+</h2>
+<div class="para" id="cnx_eip_help_parents">
+<a href="tgroup">tgroup</a>, <a href="entrytbl">entrytbl</a>
+</div>
+
+
+
+<div id="cnx_module_header"><h1 id="cnx_eip_help_title">Using the 
+            &lt;tfoot&gt; tag
+          </h1></div>
+
+  The <code class="codeline">tfoot</code> tag identifies the 
+        <a href="row">row</a>s of footer information that are displayed after 
+  the <a href="tbody">tbody</a>.
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;table id="tictactoe" summary="A 3 by 3 table 
+    representing a completed game of tic tac toe 
+    in which neither player has won."&gt;
+  &lt;tgroup cols="3" align="center"&gt;
+    &lt;colspec colnum="1" colname="c1"/&gt;
+    &lt;colspec colnum="2" colname="c2"/&gt;
+    &lt;colspec colnum="3" colname="c3"/&gt;
+    &lt;tfoot&gt;
+      &lt;row&gt;
+        &lt;entry namest="c1" nameend="c3"&gt;
+          A game of tic-tac-toe
+        &lt;/entry&gt;
+      &lt;/row&gt;
+    &lt;/tfoot&gt;
+    &lt;tbody&gt;
+      &lt;row&gt;
+        &lt;entry&gt;x&lt;/entry&gt;
+        &lt;entry&gt;o&lt;/entry&gt;
+        &lt;entry&gt;x&lt;/entry&gt;
+      &lt;/row&gt;
+      &lt;row&gt;
+        &lt;entry&gt;o&lt;/entry&gt;
+        &lt;entry&gt;x&lt;/entry&gt;
+        &lt;entry&gt;o&lt;/entry&gt;
+      &lt;/row&gt;
+      &lt;row&gt;
+        &lt;entry&gt;o&lt;/entry&gt;
+        &lt;entry&gt;x&lt;/entry&gt;
+        &lt;entry&gt;o&lt;/entry&gt;
+      &lt;/row&gt;
+    &lt;/tbody&gt;
+  &lt;/tgroup&gt;
+&lt;/table&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <div id="tictactoe" class="table">
+            <table style="border: 1px solid ;" summary="A 3 by 3 table representing a completed game of tic tac toe in which neither player has won." align="center" cellpadding="0" cellspacing="0">
+              <caption class="table-text" align="bottom">
+                <span class="cnx_label">Table 1</span>
+              </caption>
+              <tbody valign="top">
+                <tr>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 1px solid; text-align: center ! important;">x</td>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 1px solid; text-align: center ! important;">o</td>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 0 none ! important; border-bottom: 1px solid; text-align: center ! important;">x</td>
+                </tr>
+                <tr>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 1px solid; text-align: center ! important;">o</td>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 1px solid; text-align: center ! important;">x</td>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 0 none ! important; border-bottom: 1px solid; text-align: center ! important;">o</td>
+                </tr>
+                <tr>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 1px solid; text-align: center ! important;">o</td>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 1px solid; text-align: center ! important;">x</td>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 0 none ! important; border-bottom: 1px solid; text-align: center ! important;">o</td>
+                </tr>
+              </tbody>
+              <tfoot valign="top">
+                <tr>
+                  <th style="border: 0 none  ! important; text-align: center ! important;" colspan="3">
+                    A game of tic-tac-toe
+                  </th>
+                </tr>
+              </tfoot>
+            </table>
+          </div>
+        
+      </div>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong><span class="whats-this">(<a href="terminology#cnx_eip_help_define_attribute_section">what's this?</a>)</span>
+</h2>
+<ul class="bullet">
+<li class="item">
+<b>valign</b> <i>(optional)</i>: 
+      
+          Vertical position of the text within the <a href="entry">entry</a>.
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">top - (default)</li>
+            <li class="item">middle</li>
+            <li class="item">bottom</li>
+          </ul></div>
+        </li>
+<li class="item">
+<b>id</b> <i>(optional)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li>
+</ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong><span class="whats-this">(<a href="terminology#cnx_eip_help_define_child_parent_section">what's this?</a>)</span>
+</h2>
+<div class="para" id="cnx_eip_help_children">
+<a href="colspec">colspec</a> (zero or more), <a href="row">row</a> (one or more)</div>
+      <h2 class="para-header">
+<span class="title">Parents</span><span class="whats-this">(<a href="terminology#cnx_eip_help_define_child_parent_section">what's this?</a>)</span>
+</h2>
+<div class="para" id="cnx_eip_help_parents">
+<a href="tgroup">tgroup</a>, <a href="entrytbl">entrytbl</a>
+</div>
+
+
+
+<div id="cnx_module_header"><h1 id="cnx_eip_help_title">Using the 
+            &lt;tbody&gt; tag
+          </h1></div>
+
+  The <code class="codeline">tbody</code> tag identifies the body of a 
+        <a href="tgroup">tgroup</a> or <a href="entrytbl">entrytbl</a>.
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;table id="tictactoe" summary="A 3 by 3 table 
+    representing a completed game of tic tac toe 
+    in which neither player has won."&gt;
+  &lt;title&gt;A game of tic-tac-toe&lt;/title&gt;
+  &lt;tgroup cols="3"&gt;
+    &lt;tbody&gt;
+      &lt;row&gt;
+        &lt;entry&gt;x&lt;/entry&gt;
+        &lt;entry&gt;o&lt;/entry&gt;
+        &lt;entry&gt;x&lt;/entry&gt;
+      &lt;/row&gt;
+      &lt;row&gt;
+        &lt;entry&gt;o&lt;/entry&gt;
+        &lt;entry&gt;x&lt;/entry&gt;
+        &lt;entry&gt;o&lt;/entry&gt;
+      &lt;/row&gt;
+      &lt;row&gt;
+        &lt;entry&gt;o&lt;/entry&gt;
+        &lt;entry&gt;x&lt;/entry&gt;
+        &lt;entry&gt;o&lt;/entry&gt;
+      &lt;/row&gt;
+    &lt;/tbody&gt;
+  &lt;/tgroup&gt;
+&lt;/table&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <div id="tictactoe" class="table">
+            <table style="border: 1px solid ;" summary="A 3 by 3 table representing a completed game of tic tac toe in which neither player has won." align="center" cellpadding="0" cellspacing="0">
+              <caption class="table-text" align="bottom">
+                <span class="cnx_label">Table 1: </span>
+                <strong class="title">A game of tic-tac-toe</strong>
+              </caption>
+              <tbody valign="top">
+                <tr>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 1px solid; text-align: left ! important;">x</td>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 1px solid; text-align: left ! important;">o</td>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 0 none ! important; border-bottom: 1px solid; text-align: left ! important;">x</td>
+                </tr>
+                <tr>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 1px solid; text-align: left ! important;">o</td>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 1px solid; text-align: left ! important;">x</td>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 0 none ! important; border-bottom: 1px solid; text-align: left ! important;">o</td>
+                </tr>
+                <tr>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 0 none ! important; text-align: left ! important;">o</td>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 0 none ! important; text-align: left ! important;">x</td>
+                  <td style="border: 0 none  ! important; text-align: left ! important;">o</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        
+      </div>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong><span class="whats-this">(<a href="terminology#cnx_eip_help_define_attribute_section">what's this?</a>)</span>
+</h2>
+<ul class="bullet">
+<li class="item">
+<b>valign</b> <i>(optional)</i>: 
+      
+          Vertical position of the text within the <a href="entry">entry</a>.
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">top - (default)</li>
+            <li class="item">middle</li>
+            <li class="item">bottom</li>
+          </ul></div>
+        </li>
+<li class="item">
+<b>id</b> <i>(optional)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li>
+</ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong><span class="whats-this">(<a href="terminology#cnx_eip_help_define_child_parent_section">what's this?</a>)</span>
+</h2>
+<div class="para" id="cnx_eip_help_children">
+<a href="row">row</a> (one or more)</div>
+      <h2 class="para-header">
+<span class="title">Parents</span><span class="whats-this">(<a href="terminology#cnx_eip_help_define_child_parent_section">what's this?</a>)</span>
+</h2>
+<div class="para" id="cnx_eip_help_parents">
+<a href="tgroup">tgroup</a>, <a href="entrytbl">entrytbl</a>
+</div>
+
+
+
+<div id="cnx_module_header"><h1 id="cnx_eip_help_title">Using the 
+            &lt;row&gt; tag
+          </h1></div>
+
+  The <code class="codeline">row</code> tag identifies the row of 
+  information in a <a href="thead">thead</a>, <a href="tbody">tbody</a>, or 
+        <a href="tfoot">tfoot</a>.
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;table id="myers_briggs" summary="Chart of 
+    Myers-Briggs types, with each column representing 
+    opposite ends of the four dichotomies."&gt;
+  &lt;tgroup cols="2" align="center"&gt;
+    &lt;colspec colname="col1" colnum="1" /&gt;
+    &lt;colspec colname="col2" colnum="2" /&gt;
+    &lt;thead&gt;
+      &lt;row&gt;
+        &lt;entry namest="col1" nameend="col2"&gt;
+          Dichotomies
+        &lt;/entry&gt;
+      &lt;/row&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+      &lt;row&gt;
+        &lt;entry&gt;Extroverted&lt;/entry&gt;
+        &lt;entry&gt;Introverted&lt;/entry&gt;
+      &lt;/row&gt;
+      &lt;row&gt;
+        &lt;entry&gt;Sensing&lt;/entry&gt;
+        &lt;entry&gt;iNtuition&lt;/entry&gt;
+      &lt;/row&gt;
+      &lt;row&gt;
+        &lt;entry&gt;Thinking&lt;/entry&gt;
+        &lt;entry&gt;Feeling&lt;/entry&gt;
+      &lt;/row&gt;
+      &lt;row&gt;
+        &lt;entry&gt;Judging&lt;/entry&gt;
+        &lt;entry&gt;Perceiving&lt;/entry&gt;
+      &lt;/row&gt;
+    &lt;/tbody&gt;
+  &lt;/tgroup&gt;
+&lt;/table&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <div class="table" id="myers_briggs"><table cellspacing="0" cellpadding="0" align="center" summary="Chart of Myers-Briggs types, with each column representing opposite ends of the four dichotomies." style="border: 1px solid ;">
+<caption align="bottom" class="table-text"><span class="cnx_label">Table 1</span></caption>
+<thead valign="bottom">
+                <tr>
+                  <th colspan="2" style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 0 none ! important; border-bottom: 1px solid; text-align: center ! important;">
+          Dichotomies
+                  </th>
+                </tr>
+              </thead>
+<tbody valign="top">
+                <tr>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 1px solid; text-align: center ! important;">Extroverted</td>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 0 none ! important; border-bottom: 1px solid; text-align: center ! important;">Introverted</td>
+                </tr>
+                <tr>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 1px solid; text-align: center ! important;">Sensing</td>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 0 none ! important; border-bottom: 1px solid; text-align: center ! important;">iNtuition</td>
+                </tr>
+                <tr>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 1px solid; text-align: center ! important;">Thinking</td>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 0 none ! important; border-bottom: 1px solid; text-align: center ! important;">Feeling</td>
+                </tr>
+                <tr>
+                  <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 0 none ! important; text-align: center ! important;">Judging</td>
+                  <td style="border: 0 none  ! important; text-align: center ! important;">Perceiving</td>
+                </tr>
+              </tbody>
+</table></div>
+        
+      </div>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong><span class="whats-this">(<a href="terminology#cnx_eip_help_define_attribute_section">what's this?</a>)</span>
+</h2>
+<ul class="bullet">
+<li class="item">
+<b>valign</b> <i>(optional)</i>: 
+      
+          Vertical position of the text within the <a href="entry">entry</a>.
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">top</li>
+            <li class="item">middle</li>
+            <li class="item">bottom</li>
+          </ul></div>
+    Default is implied from the nearest ancestor with a declared or default "valign" value (<a href="thead">thead</a>, <a href="tfoot">tfoot</a>, 
+    <a href="tbody">tbody</a>).
+        </li>
+<li class="item">
+<b>rowsep</b> <i>(optional)</i>: 
+      
+    Sets whether the internal row rulings are displayed or not (ignored for the last <a href="row">row</a> of the <a href="table">table</a>, where 
+    the "frame" value applies, and for the last <a href="row">row</a> of an <a href="entrytbl">entrytbl</a>, where the <a href="entrytbl">entrytbl</a>'s 
+    "rowsep" value applies).
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">0 - Do not display row rulings.</li>
+            <li class="item">any other integer - Display row rulings.</li>
+          </ul></div>
+    Default is implied from the nearest ancestor with a declared or implied "rowsep" value (<a href="entrytbl">entrytbl</a> or <a href="tgroup">tgroup</a>).
+        </li>
+<li class="item">
+<b>id</b> <i>(optional)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li>
+</ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong><span class="whats-this">(<a href="terminology#cnx_eip_help_define_child_parent_section">what's this?</a>)</span>
+</h2>
+<div class="para" id="cnx_eip_help_children">
+<a href="entry">entry</a> (one or more), <a href="entrytbl">entrytbl</a> (one or more)</div>
+      <h2 class="para-header">
+<span class="title">Parents</span><span class="whats-this">(<a href="terminology#cnx_eip_help_define_child_parent_section">what's this?</a>)</span>
+</h2>
+<div class="para" id="cnx_eip_help_parents">
+<a href="thead">thead</a>, <a href="tfoot">tfoot</a>, <a href="tbody">tbody</a>
+</div>
+
+
+
+<div id="cnx_module_header"><h1 id="cnx_eip_help_title">Using the 
+            &lt;entrytbl&gt; tag
+          </h1></div>
+
+  The <code class="codeline">entrytbl</code> tag takes the place of an 
+        <a href="entry">entry</a>, but fits into a single <a href="row">row</a> of 
+        <a href="tbody">tbody</a> in a tgroup. The content model is the same as 
+  that of a <a href="tgroup">tgroup</a> except that <a href="tfoot">tfoot</a> is 
+  ommitted and <code class="codeline">entrytbl</code> is self-excluding.
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;table id="periodic_table"
+       summary="A few elements and
+       their atomic properties."&gt;
+  &lt;tgroup cols="2"&gt;
+    &lt;tbody&gt;
+      &lt;row&gt;
+        &lt;entrytbl cols="2"&gt;
+          &lt;colspec colnum="1" colname="hyd1"/&gt;
+          &lt;colspec colnum="2" colname="hyd2"/&gt;
+          &lt;thead&gt;
+            &lt;row&gt;
+              &lt;entry namest="hyd1" nameend="hyd2"&gt;
+                Hydrogen
+              &lt;/entry&gt;
+            &lt;/row&gt;
+          &lt;/thead&gt;
+          &lt;tbody&gt;
+            &lt;row&gt;
+              &lt;entry&gt;Atomic Number:&lt;/entry&gt;
+              &lt;entry&gt;1&lt;/entry&gt;
+            &lt;/row&gt;
+            &lt;row&gt;
+              &lt;entry&gt;Atomic Symbol:&lt;/entry&gt;
+              &lt;entry&gt;H&lt;/entry&gt;
+            &lt;/row&gt;
+            &lt;row&gt;
+              &lt;entry&gt;Atomic Weight:&lt;/entry&gt;
+              &lt;entry&gt;1.0079&lt;/entry&gt;
+            &lt;/row&gt;
+            &lt;row&gt;
+              &lt;entry&gt;Atomic Radius:&lt;/entry&gt;
+              &lt;entry&gt;78 pm&lt;/entry&gt;
+            &lt;/row&gt;
+            &lt;row&gt;
+              &lt;entry&gt;Melting Point:&lt;/entry&gt;
+              &lt;entry&gt;-259.34 C&lt;/entry&gt;
+            &lt;/row&gt;
+            &lt;row&gt;
+              &lt;entry&gt;Boiling Point:&lt;/entry&gt;
+              &lt;entry&gt;-252.87 C&lt;/entry&gt;
+            &lt;/row&gt;
+          &lt;/tbody&gt;
+        &lt;/entrytbl&gt;
+      &lt;/row&gt;
+      &lt;row&gt;
+        &lt;entrytbl cols="2"&gt;
+          &lt;colspec colnum="1" colname="lit1"/&gt;
+          &lt;colspec colnum="2" colname="lit2"/&gt;
+          &lt;thead&gt;
+            &lt;row&gt;
+              &lt;entry namest="lit1" nameend="lit2"&gt;
+                Lithium
+              &lt;/entry&gt;
+            &lt;/row&gt;
+          &lt;/thead&gt;
+          &lt;tbody&gt;
+            &lt;row&gt;
+              &lt;entry&gt;Atomic Number:&lt;/entry&gt;
+              &lt;entry&gt;3&lt;/entry&gt;
+            &lt;/row&gt;
+            &lt;row&gt;
+              &lt;entry&gt;Atomic Symbol:&lt;/entry&gt;
+              &lt;entry&gt;Li&lt;/entry&gt;
+            &lt;/row&gt;
+            &lt;row&gt;
+              &lt;entry&gt;Atomic Weight:&lt;/entry&gt;
+              &lt;entry&gt;6.941&lt;/entry&gt;
+            &lt;/row&gt;
+            &lt;row&gt;
+              &lt;entry&gt;Atomic Radius:&lt;/entry&gt;
+              &lt;entry&gt;152 pm&lt;/entry&gt;
+            &lt;/row&gt;
+            &lt;row&gt;
+              &lt;entry&gt;Melting Point:&lt;/entry&gt;
+              &lt;entry&gt;108.5 C&lt;/entry&gt;
+            &lt;/row&gt;
+            &lt;row&gt;
+              &lt;entry&gt;Boiling Point:&lt;/entry&gt;
+              &lt;entry&gt;1342 C&lt;/entry&gt;
+            &lt;/row&gt;
+          &lt;/tbody&gt;
+        &lt;/entrytbl&gt;
+      &lt;/row&gt;
+    &lt;/tbody&gt;
+  &lt;/tgroup&gt;
+&lt;/table&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <div class="table" id="periodic_table"><table cellspacing="0" cellpadding="0" align="center" summary="A few elements and their atomic properties." style="border: 1px solid ;">
+<caption align="bottom" class="table-text"><span class="cnx_label">Table 1</span></caption>
+<tbody valign="top">
+                <tr>
+                  <td class="entrytbl" style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 0 none ! important; border-bottom: 1px solid; padding: 0 ! important; height: 100%;"><table width="100%" cellspacing="0" cellpadding="0" style="border: 0 none  ! important; margin: 0 ! important; height: 100%;">
+                      <thead valign="bottom">
+                        <tr>
+                          <th colspan="2" style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 0 none ! important; border-bottom: 1px solid; text-align: left ! important;">
+    Hydrogen
+                          </th>
+                        </tr>
+                      </thead>
+                      <tbody valign="top">
+                        <tr>
+                          <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 1px solid; text-align: left ! important;">Atomic Number:</td>
+                          <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 0 none ! important; border-bottom: 1px solid; text-align: left ! important;">1</td>
+                        </tr>
+                        <tr>
+                          <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 1px solid; text-align: left ! important;">Atomic Symbol:</td>
+                          <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 0 none ! important; border-bottom: 1px solid; text-align: left ! important;">H</td>
+                        </tr>
+                        <tr>
+                          <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 1px solid; text-align: left ! important;">Atomic Weight:</td>
+                          <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 0 none ! important; border-bottom: 1px solid; text-align: left ! important;">1.0079</td>
+                        </tr>
+                        <tr>
+                          <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 1px solid; text-align: left ! important;">Atomic Radius:</td>
+                          <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 0 none ! important; border-bottom: 1px solid; text-align: left ! important;">78 pm</td>
+                        </tr>
+                        <tr>
+                          <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 1px solid; text-align: left ! important;">Melting Point:</td>
+                          <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 0 none ! important; border-bottom: 1px solid; text-align: left ! important;">-259.34 C</td>
+                        </tr>
+                        <tr>
+                          <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 0 none ! important; text-align: left ! important;">Boiling Point:</td>
+                          <td style="border: 0 none  ! important; text-align: left ! important;">-252.87 C</td>
+                        </tr>
+                      </tbody>
+                    </table></td>
+                </tr>
+                <tr>
+                  <td class="entrytbl" style="border: 0 none  ! important; padding: 0 ! important; height: 100%;"><table width="100%" cellspacing="0" cellpadding="0" style="border: 0 none  ! important; margin: 0 ! important; height: 100%;">
+                      <thead valign="bottom">
+                        <tr>
+                          <th colspan="2" style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 0 none ! important; border-bottom: 1px solid; text-align: left ! important;">
+    Lithium
+                          </th>
+                        </tr>
+                      </thead>
+                      <tbody valign="top">
+                        <tr>
+                          <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 1px solid; text-align: left ! important;">Atomic Number:</td>
+                          <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 0 none ! important; border-bottom: 1px solid; text-align: left ! important;">3</td>
+                        </tr>
+                        <tr>
+                          <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 1px solid; text-align: left ! important;">Atomic Symbol:</td>
+                          <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 0 none ! important; border-bottom: 1px solid; text-align: left ! important;">Li</td>
+                        </tr>
+                        <tr>
+                          <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 1px solid; text-align: left ! important;">Atomic Weight:</td>
+                          <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 0 none ! important; border-bottom: 1px solid; text-align: left ! important;">6.941</td>
+                        </tr>
+                        <tr>
+                          <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 1px solid; text-align: left ! important;">Atomic Radius:</td>
+                          <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 0 none ! important; border-bottom: 1px solid; text-align: left ! important;">152 pm</td>
+                        </tr>
+                        <tr>
+                          <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 1px solid; text-align: left ! important;">Melting Point:</td>
+                          <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 0 none ! important; border-bottom: 1px solid; text-align: left ! important;">108.5 C</td>
+                        </tr>
+                        <tr>
+                          <td style="border-top: 0 none ! important; border-left: 0 none ! important; border-right: 1px solid; border-bottom: 0 none ! important; text-align: left ! important;">Boiling Point:</td>
+                          <td style="border: 0 none  ! important; text-align: left ! important;">1342 C</td>
+                        </tr>
+                      </tbody>
+                    </table></td>
+                </tr>
+              </tbody>
+</table></div>
+        
+      </div>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong><span class="whats-this">(<a href="terminology#cnx_eip_help_define_attribute_section">what's this?</a>)</span>
+</h2>
+<ul class="bullet">
+<li class="item">
+<b>cols</b> <i>(required)</i>: 
+      
+    Number of columns in the <a href="entrytbl">entrytbl</a>.  Must be a positive integer.
+        </li>
+<li class="item">
+<b>colname</b> <i>(optional)</i>: 
+      
+    Name referring to the "colname" attribute in the corresponding <a href="colspec">colspec</a> for the <code class="codeline">entrytbl</code>'s 
+    column.
+        </li>
+<li class="item">
+<b>spanname</b> <i>(optional)</i>: 
+      
+    Name of horizontal spanning of columns.  Must correspond to the value of a "spanname" attribute in a <a href="spanspec">spanspec</a> of the 
+    ancestor <a href="tgroup">tgroup</a>.
+        </li>
+<li class="item">
+<b>namest</b> <i>(optional)</i>: 
+      
+    Name of the furthest left column in a horizontal spanning of columns.  Must correspond to the value of a "colname" attribute in a 
+    <a href="colspec">colspec</a> of the ancestor <a href="tgroup">tgroup</a>.
+        </li>
+<li class="item">
+<b>nameend</b> <i>(optional)</i>: 
+      
+    Name of the furthest right column in a horizontal spanning of columns.  Must correspond to the value of a "colname" attribute in a 
+    <a href="colspec">colspec</a> of the ancestor <a href="tgroup">tgroup</a>.
+        </li>
+<li class="item">
+<b>colsep</b> <i>(optional)</i>: 
+      
+    Sets whether the internal column rulings are displayed or not (ignored for the rightmost column of the <a href="table">table</a>, where 
+    the "frame" value applies).
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">0 - Do not display column rulings.</li>
+            <li class="item">any other integer - Display column rulings.</li>
+          </ul></div>
+    Default is implied from the nearest ancestor with a declared or implied "colsep" value (<a href="spanspec">spanspec</a> specified by the 
+    "spanname" attribute, <a href="colspec">colspec</a>, or <a href="tgroup">tgroup</a>).
+        </li>
+<li class="item">
+<b>rowsep</b> <i>(optional)</i>: 
+      
+    Sets whether the internal row rulings are displayed or not (ignored for the last <a href="row">row</a> of the table, where the "frame" 
+    value applies).
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">0 - Do not display row rulings.</li>
+            <li class="item">any other integer - Display row rulings.</li>
+          </ul></div>
+    Default is implied from the nearest ancestor with a declared or implied "rowsep" value (<a href="row">row</a>, <a href="spanspec">spanspec</a> 
+    specified by the "spanname" attribute, <a href="colspec">colspec</a>, or <a href="tgroup">tgroup</a>).
+        </li>
+<li class="item">
+<b>align</b> <i>(optional)</i>: 
+      
+    Sets how the text will be aligned.
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">left - Left aligned.</li>
+            <li class="item">right - Right aligned.</li>
+            <li class="item">center - Center aligned.</li>
+            <li class="item">justify - Right and left aligned.</li>
+            <li class="item">char - Aligns to the leftmost occurrence of the value of the char attribute.</li>
+          </ul></div>
+    Default is implied from the nearest ancestor with a declared or implied "align" value (<a href="spanspec">spanspec</a> specified by the 
+    "spanname" attribute, <a href="colspec">colspec</a>, or <a href="tgroup">tgroup</a>).
+        </li>
+<li class="item">
+<b>char</b> <i>(optional)</i>: 
+      
+    The character used in the align attribute.  
+    Default is implied from the nearest ancestor with a declared or implied "char" value (<a href="spanspec">spanspec</a> specified by the 
+    "spanname" attribute, <a href="colspec">colspec</a>, or <a href="tgroup">tgroup</a>).
+        </li>
+<li class="item">
+<b>charoff</b> <i>(optional)</i>: 
+      
+    The pertcentage of the column width to the left of the char 
+    used in the align attribute.  
+    Default is implied from the nearest ancestor with a declared or implied "charoff" value (<a href="spanspec">spanspec</a> specified by the 
+    "spanname" attribute, <a href="colspec">colspec</a>, or <a href="tgroup">tgroup</a>).
+        </li>
+<li class="item">
+<b>id</b> <i>(optional)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li>
+</ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong><span class="whats-this">(<a href="terminology#cnx_eip_help_define_child_parent_section">what's this?</a>)</span>
+</h2>
+<div class="para" id="cnx_eip_help_children">
+<a href="colspec">colspec</a> (zero or more), <a href="spanspec">spanspec</a> (zero or more), <a href="thead">thead</a> (zero or one), <a href="tbody">tbody</a> (one)</div>
+      <h2 class="para-header">
+<span class="title">Parents</span><span class="whats-this">(<a href="terminology#cnx_eip_help_define_child_parent_section">what's this?</a>)</span>
+</h2>
+<div class="para" id="cnx_eip_help_parents"><a href="row">row</a></div>
+
+
+
+
 
 
 
