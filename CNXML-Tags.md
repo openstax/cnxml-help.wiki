@@ -4355,7 +4355,7 @@ reference "&amp;amp;". More information can be found on the
 &lt;/media&gt;
         </code></pre></div>
         <p class="para">Results in this display:</p>
-          <span class="media" id="greyhound"><img src="image1.jpg" alt="A greyhound relaxing on a bed."></span>
+          <span class="media" id="greyhound"><img src="image1.jpg" alt="A greyhound relaxing on a bed."><img src="https://raw.githubusercontent.com/openstax/cnxml-help/main/image1.jpg"/></span>
         
 <p class="additionalnote">This example demonstrates the use of the <code class="codeline">for</code> attribute to specify an alternate image for the PDF version
 of the module. The Web-ready JPEG image, here used as the default option, will be displayed when viewing the module online and the second image, a higher-resolution EPS file, will be used for the PDF version.
