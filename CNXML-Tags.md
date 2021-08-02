@@ -23,8 +23,8 @@
 </li>
 
 <li class="item"><a href="#example">example</a></li>
-<li class="item"><a href="#table">table</a></li>
-<li class="item"><a href="#entry">entry</a></li>
+<li class="item"><a href="#table">table</a>
+<ul><li class="item"><a href="#entry">entry</a></li></ul></li>
 </ul>
 </td>
 <td valign="top">
