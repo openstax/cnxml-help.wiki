@@ -16,10 +16,12 @@
 <li class="item"><a href="#list">list</a></li>
 <li class="item"><a href="#equation">equation</a></li>
 <li class="item"><a href="#note">note</a></li>
-<li class="item"><a href="#exercise">exercise</a></li>
-<li class="item"><a href="#problem">problem</a></li>
+<li class="item"><a href="#exercise">exercise</a>
+<ul><li class="item"><a href="#problem">problem</a></li>
 <li class="item"><a href="#solution">solution</a></li>
-<li class="item"><a href="#commentary">commentary</a></li>
+<li class="item"><a href="#commentary">commentary</a></li></ul>
+</li>
+
 <li class="item"><a href="#example">example</a></li>
 <li class="item"><a href="#table">table</a></li>
 <li class="item"><a href="#entry">entry</a></li>
