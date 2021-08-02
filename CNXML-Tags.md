@@ -4319,12 +4319,12 @@ reference "&amp;amp;". More information can be found on the
   &lt;image mime-type="image/jpeg" 
          src="image1.jpg" /&gt;
 &lt;/media&gt;
-        </code></pre></div>
+        </code></pre></div>      </div>
         <p class="para">Results in this display:</p>
 
           <span class="media" id="greyhound"><img src="https://raw.githubusercontent.com/openstax/cnxml-help/main/image1.jpg" alt="A greyhound relaxing on a bed."></span>
         
-      </div>
+
 
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
