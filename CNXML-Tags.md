@@ -27,8 +27,11 @@
 </td>
 <td valign="top">
 <ul class="bullet">
-<li class="item"><a href="#rule">rule</a></li>
+<li class="item"><a href="#rule">rule</a>
+<ul>
 <li class="item"><a href="#statement">statement</a></li>
+<li class="item"><a href="#proof">proof</a></li></ul></li>
+
 <li class="item"><a href="#definition">definition</a></li>
 <li class="item"><a href="#meaning">meaning</a></li>
 <li class="item"><a href="#quote">quote</a> (block)</li>
