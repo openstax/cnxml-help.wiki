@@ -4315,6 +4315,811 @@ reference "&amp;amp;". More information can be found on the
 <a href="#preformat">preformat</a> (media must be block display), <a href="#para">para</a>, <a href="#title">title</a>, <a href="#label">label</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#link">link</a>, <a href="#emphasis">emphasis</a>, <a href="#term">term</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#quote">quote</a> (media must be block display), <a href="#foreign">foreign</a>, <a href="#footnote">footnote</a>, <a href="#equation">equation</a>, <a href="#note">note</a> (media must be block display), <a href="#item">item</a>, <a href="#code">code</a> (media must be block display), <a href="#figure">figure</a>, <a href="#subfigure">subfigure</a>, <a href="#caption">caption</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#entry">entry</a>, <a href="#statement">statement</a>, <a href="#proof">proof</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#content">content</a> (media must be block display), <a href="#section">section</a> (media must be block display)</div>
 
 
+<div id="cnx_module_header"><h1 id="cnx_eip_help_title">Using the 
+            &lt;image&gt; tag
+          </h1></div>
+
+      <h2 class="para-header"><strong class="name">Description</strong></h2>
+<div class="para" id="cnx_eip_help_description">
+      The <code class="codeline">image</code> tag is used to place
+      image files, such as JPG, GIF, and PNG, into modules. Any image file with a valid
+        <a href="http://www.duke.edu/websrv/file-extensions.html" target="_blank" class="link">MIME type</a>
+      can be included on the page.
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;media id="greyhound" 
+       alt="A greyhound relaxing on a bed."&gt;
+  &lt;image mime-type="image/jpeg" 
+         src="image1.jpg" /&gt;
+&lt;/media&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <span class="media" id="greyhound"><img src="image1.jpg" alt="A greyhound relaxing on a bed."></span>
+        
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;media id="greyhound" 
+       alt="A greyhound relaxing on a bed."&gt;
+  &lt;image mime-type="image/jpeg" 
+         src="image1.jpg" /&gt;
+  &lt;image mime-type="application/postscript" 
+         src="image1.eps" 
+         for="pdf"/&gt;
+&lt;/media&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <span class="media" id="greyhound"><img src="image1.jpg" alt="A greyhound relaxing on a bed."></span>
+        
+<p class="additionalnote">This example demonstrates the use of the <code class="codeline">for</code> attribute to specify an alternate image for the PDF version
+of the module. The Web-ready JPEG image, here used as the default option, will be displayed when viewing the module online and the second image, a higher-resolution EPS file, will be used for the PDF version.
+</p>
+      </div>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong><span class="whats-this">(<a href="terminology#cnx_eip_help_define_attribute_section">what's this?</a>)</span>
+</h2>
+<ul class="bullet">
+<li class="item">
+<b>src</b> <i>(required)</i>: 
+      
+      The location of the image file. It must be a URL value. If the image is stored
+      alongside the module, the file name itself is sufficient (e.g. "img.jpg").
+        <div class="note">
+<h3 class="note-header"><span class="cnx_label">Note: </span></h3>
+Starting with version 0.6, the CNXML language does not permit URLs that contain
+ampersand (&amp;) characters (i.e., http://cnx.org/example?i=1<b>&amp;</b>p=2).
+Check all object <dfn class="term">src</dfn> URLs and replace any ampersands with the entity
+reference "&amp;amp;". More information can be found on the
+<a class="link" href="http://www.w3.org/TR/xhtml1/#C_12" target="_blank">W3C's page</a>.
+</div>
+        </li>
+<li class="item">
+<b>mime-type</b> <i>(required)</i>: 
+      
+      The MIME type of the image. This requried value tells each
+      visitor's browser what sort of information is contained
+      in the image.
+          The most commonly used image files and their corresponding MIME
+        types are: "image/jpeg" (for .jpg images), "image/gif" (for .gif images), and
+        "image/png" (for .png images).  A list of common Internet media MIME types can be found
+            <a href="http://www.duke.edu/websrv/file-extensions.html" target="_blank" class="link">here</a>.
+        </li>
+<li class="item">
+<b>for</b> <i>(optional)</i>: 
+      
+      Specifies whether this object should be displayed in the online or PDF version of the content, or be used as the default media object.  
+	  If there is no default media object present, then the <code class="codeline">&lt;media&gt;</code> element will only be displayed for the version(s) specified.
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">default - This element is used for both PDF and online versions unless another, version-specific element is present (default).</li>
+            <li class="item">pdf - This element is used only for the PDF version of the content.</li>
+            <li class="item">online - This element is used only for the online version of the content.</li>
+          </ul></div>
+        </li>
+<li class="item">
+<b>height</b> <i>(optional)</i>: 
+      
+      The height of the image in pixels. Must be a nonnegative integer.
+        </li>
+<li class="item">
+<b>width</b> <i>(optional)</i>: 
+      
+      The width of the image in pixels. Must be a nonnegative integer.
+        </li>
+<li class="item">
+<b>print-width</b> <i>(optional)</i>: 
+      
+      The width of the image for the PDF version of the module.  Must be specified as a number plus a unit of width (e.g., "5in").  
+      Supported units include "in" (inches), "cm" (centimeters), "pt" (points) <a href="http://www-h.eng.cam.ac.uk/help/tpl/textprocessing/teTeX/latex/latex2e-html/ltx-86.html" target="_blank" class="link">and others</a>.  There is no 
+      corresponding "print-height" attribute.  The height of the image in PDF will be determined proportionally. 
+        </li>
+<li class="item">
+<b>thumbnail</b> <i>(optional)</i>: 
+      
+      The URL of an image file to be used as a thumbnail for the larger <code class="codeline">image</code>.  The thumbnail file will 
+      automatically link to the larger <code class="codeline">image</code> file set in the "src" attribute.
+        </li>
+<li class="item">
+<b>longdesc</b> <i>(optional)</i>: 
+      
+      The URL of a file containing a long description of the image.  
+      Not all readers will be able to see your included media in
+      their browser, either due to blindness, low-vision, or an
+      environment that doesn't support the media. Some images are
+      too complex to describe fully in a few words using the "alt"
+      attribute, however. For images like charts and graphs that are
+      important for understanding the material, use "longdesc" to point
+      to a Web file that contains a full explanation of the image. 
+        </li>
+<li class="item">
+<b>id</b> <i>(optional)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li>
+</ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong><span class="whats-this">(<a href="terminology#cnx_eip_help_define_child_parent_section">what's this?</a>)</span>
+</h2>
+<div class="para" id="cnx_eip_help_children">
+<a href="param">param</a>, <a href="term">term</a>, <a href="cite">cite</a>, <a href="cite-title">cite-title</a>, <a href="foreign">foreign</a>, <a href="emphasis">emphasis</a>, <a href="sub">sub</a>, <a href="sup">sup</a>, <a href="code">code</a>, <a href="preformat">preformat</a>, <a href="quote">quote</a>, <a href="note">note</a>, <a href="list">list</a>, <a href="audio">audio</a>, <a href="flash">flash</a>, <a href="video">video</a>, <a href="java-applet">java-applet</a>, <a href="image">image</a>, <a href="labview">labview</a>, <a href="download">download</a>, Unicode text</div>
+      <h2 class="para-header">
+</h2>
+<div class="para" id="cnx_eip_help_parents">
+<a href="media">media</a>, <a href="audio">audio</a>, <a href="flash">flash</a>, <a href="video">video</a>, <a href="java-applet">java-applet</a>, <a href="image">image</a>, <a href="labview">labview</a>, <a href="download">download</a>
+</div>
+
+
+
+
+
+<div id="audio"><h1 id="cnx_eip_help_title">Using the 
+            &lt;audio&gt; tag
+          </h1></div>
+      
+      The <code class="codeline">audio</code> tag is used to place
+      audio files, such as MP3, WAV, and AIFF, into modules. Any audio file with a valid
+        <a href="http://www.duke.edu/websrv/file-extensions.html" target="_blank" class="link">MIME type</a>
+      can be included on the page.
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;media id="chromatic-snd" display="block" 
+       alt="A chromatic scale performed on
+       the clarinet by Michael Lawrence"&gt;
+  &lt;audio mime-type="audio/x-wav" 
+         src="chromatic_slurred.wav" /&gt;
+&lt;/media&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <div class="media musical example">
+            <span class="cnx_label">Audio File:</span>
+            <a class="link" href="http://cnx.org/content/m12660/1.9/chromatic_slurred.wav">chromatic_slurred.wav</a>
+          </div>
+        
+      </div>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong></h2>
+<ul class="bullet">
+<li class="item">
+<b>src</b> <i>(required)</i>: 
+      
+      The location of the audio file. It must be a URL value. If the audio is stored
+      alongside the module, the file name itself can be used (e.g. "clip.mp3").
+<div class="note">
+<h3 class="note-header"><span class="cnx_label">Note: </span></h3>
+Starting with version 0.6, the CNXML language does not permit URLs that contain
+ampersand (&amp;) characters (i.e., http://cnx.org/example?i=1<b>&amp;</b>p=2).
+Check all object <dfn class="term">src</dfn> URLs and replace any ampersands with the entity
+reference "&amp;amp;". More information can be found on the
+<a class="link" href="http://www.w3.org/TR/xhtml1/#C_12" target="_blank">W3C's page</a>.
+</div>        
+        </li>
+<li class="item">
+<b>mime-type</b> <i>(required)</i>: 
+      
+      The MIME type of the audio. This requried value tells each
+      visitor's browser what sort of information is contained
+      in the audio file.
+          A list of common Internet media MIME types can be found
+            <a href="http://www.duke.edu/websrv/file-extensions.html" target="_blank" class="link">here</a>.
+        </li>
+<li class="item">
+<b>for</b> <i>(optional)</i>: 
+      
+      Specifies whether this object should be displayed in the online or PDF version of the content, or be used as the default media object.  
+	  If there is no default object present, then the <code class="codeline">&lt;media&gt;</code> element will only be displayed for the version(s) specified.
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">default - This element is used for both PDF and online versions unless another, version-specific element is present (default).</li>
+            <li class="item">pdf - This element is used only for the PDF version of the content.</li>
+            <li class="item">online - This element is used only for the online version of the content.</li>
+          </ul></div>
+        </li>
+<li class="item">
+<b>standby</b> <i>(optional)</i>: 
+      
+      A message to display while the audio data is loading.
+        </li>
+<li class="item">
+<b>autoplay</b> <i>(optional)</i>: 
+      
+      Toggles the audio file on or off autoplay mode.
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">true - Plays the audio file automatically.</li>
+            <li class="item">false - Does not play the audio file automatically.</li>
+          </ul></div>
+        </li>
+<li class="item">
+<b>loop</b> <i>(optional)</i>: 
+      
+      Toggles audio file looping.
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">true - Loops the audio.</li>
+            <li class="item">false - Does not loop the audio (default).</li>
+          </ul></div>
+        </li>
+<li class="item">
+<b>controller</b> <i>(optional)</i>: 
+      
+      Toggles a timeline controller for the audio file.
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">true - Displays a timeline controller.</li>
+            <li class="item">false - Does display a timeline controller.</li>
+          </ul></div>
+        </li>
+<li class="item">
+<b>volume</b> <i>(optional)</i>: 
+      
+      Sets the volume of the audio file.  Must be an integer from 1 to 100 (default is "50").
+        </li>
+<li class="item">
+<b>longdesc</b> <i>(optional)</i>: 
+      
+      The URL of a file containing a long description of the audio. 
+        </li>
+<li class="item">
+<b>id</b> <i>(optional)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li>
+</ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong></h2>
+<div class="para" id="cnx_eip_help_children">
+<a class="cnxn" href="param">param</a>, <a class="cnxn" href="term">term</a>, <a class="cnxn" href="cite">cite</a>, <a class="cnxn" href="cite-title">cite-title</a>, <a class="cnxn" href="foreign">foreign</a>, <a class="cnxn" href="emphasis">emphasis</a>, <a class="cnxn" href="sub">sub</a>, <a class="cnxn" href="sup">sup</a>, <a class="cnxn" href="code">code</a>, <a class="cnxn" href="preformat">preformat</a>, <a class="cnxn" href="quote">quote</a>, <a class="cnxn" href="note">note</a>, <a class="cnxn" href="list">list</a>, <a class="cnxn" href="audio">audio</a>, <a class="cnxn" href="flash">flash</a>, <a class="cnxn" href="video">video</a>, <a class="cnxn" href="java-applet">java-applet</a>, <a class="cnxn" href="image">image</a>, <a class="cnxn" href="labview">labview</a>, <a class="cnxn" href="download">download</a>, Unicode text</div>
+      <h2 class="para-header">
+<span class="title">Parents</span></h2>
+<div class="para" id="cnx_eip_help_parents">
+<a class="cnxn" href="media">media</a>, <a class="cnxn" href="audio">audio</a>, <a class="cnxn" href="flash">flash</a>, <a class="cnxn" href="video">video</a>, <a class="cnxn" href="java-applet">java-applet</a>, <a class="cnxn" href="image">image</a>, <a class="cnxn" href="labview">labview</a>, <a class="cnxn" href="download">download</a>
+</div>
+
+
+
+
+
+
+
+
+
+<div id="video"><h1 id="cnx_eip_help_title">Using the 
+            &lt;video&gt; tag
+          </h1></div>
+      
+      The <code class="codeline">video</code> tag is used to place
+      video files, such as MPEG, AVI, and MOV, into modules. Any video file with a valid
+        <a href="http://www.duke.edu/websrv/file-extensions.html" target="_blank" class="link">MIME type</a>
+      can be included on the page.    
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;media id="building-on-past"
+       alt="Building on the past."&gt;
+  &lt;video mime-type="video/mpeg" 
+         src="Building_on_the_Past.mpg"
+         autoplay="false"
+         width="320" height="260" /&gt;
+&lt;/media&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <span class="media" id="building-on-past">
+            <object width="320" height="260">
+              <param name="src" value="http://cnx.org/content/m12660/1.9/Building_on_the_Past.mpg">
+              <param name="autoplay" value="false">
+              <embed src="http://cnx.org/content/m12660/1.9/Building_on_the_Past.mpg" width="320" height="260" autoplay="false"></embed>
+            </object>
+          </span>
+        
+      </div>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong></h2>
+<ul class="bullet">
+<li class="item">
+<b>src</b> <i>(required)</i>: 
+      
+      The location of the video file. It must be a URL value. If the video is stored
+      alongside the module, the file name itself can be used (e.g. "clip.mp3").
+        <div class="note">
+<h3 class="note-header"><span class="cnx_label">Note: </span></h3>
+Starting with version 0.6, the CNXML language does not permit URLs that contain
+ampersand (&amp;) characters (i.e., http://cnx.org/example?i=1<b>&amp;</b>p=2).
+Check all object <dfn class="term">src</dfn> URLs and replace any ampersands with the entity
+reference "&amp;amp;". More information can be found on the
+<a class="link" href="http://www.w3.org/TR/xhtml1/#C_12" target="_blank">W3C's page</a>.
+</div>
+        </li>
+<li class="item">
+<b>mime-type</b> <i>(required)</i>: 
+      
+      The MIME type of the video. This requried value tells each
+      visitor's browser what sort of information is contained
+      in the video file.
+          A list of common Internet media MIME types can be found
+            <a href="http://www.duke.edu/websrv/file-extensions.html" target="_blank" class="link">here</a>.
+        </li>
+<li class="item">
+<b>for</b> <i>(optional)</i>: 
+      
+      Specifies whether this object should be displayed in the online or PDF version of the content, or be used as the default media object.  
+	  If there is no default media object present, then the <code class="codeline">&lt;media&gt;</code> element will only be displayed for the version(s) specified.
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">default - This element is used for both PDF and online versions unless another, version-specific element is present (default).</li>
+            <li class="item">pdf - This element is used only for the PDF version of the content.</li>
+            <li class="item">online - This element is used only for the online version of the content.</li>
+          </ul></div>
+        </li>
+<li class="item">
+<b>standby</b> <i>(optional)</i>: 
+      
+      A message to display while the video data is loading.
+        </li>
+<li class="item">
+<b>autoplay</b> <i>(optional)</i>: 
+      
+      Toggles the video file on or off autoplay mode.
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">true - Plays the video file automatically.</li>
+            <li class="item">false - Does not play the video file automatically.</li>
+          </ul></div>
+        </li>
+<li class="item">
+<b>loop</b> <i>(optional)</i>: 
+      
+      Toggles video file looping.
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">true - Loops the video.</li>
+            <li class="item">false - Does not loop the video (default).</li>
+          </ul></div>
+        </li>
+<li class="item">
+<b>controller</b> <i>(optional)</i>: 
+      
+      Toggles a timeline controller for the video file.
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">true - Displays a timeline controller.</li>
+            <li class="item">false - Does not display a timeline controller.</li>
+          </ul></div>
+        </li>
+<li class="item">
+<b>volume</b> <i>(optional)</i>: 
+      
+      Sets the volume of the video file.  Default is any integer from 1 to 100 (default is "50").
+        </li>
+<li class="item">
+<b>height</b> <i>(optional)</i>: 
+      
+      The height of the video in pixels.
+        </li>
+<li class="item">
+<b>width</b> <i>(optional)</i>: 
+      
+      The width of the video in pixels.
+        </li>
+<li class="item">
+<b>longdesc</b> <i>(optional)</i>: 
+      
+      The URL of a file containing a long description of the video. 
+      Not all readers will be able to see your included media in
+      their browser, either due to blindness, low-vision, or an
+      environment that doesn't support the media. Some videos are
+      too complex to describe fully in a few words using the "alt"
+      attribute, however. For videos that are
+      important for understanding the material, use "longdesc" to point
+      to a Web file that contains a full explanation of the video. 
+        </li>
+<li class="item">
+<b>id</b> <i>(optional)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li>
+</ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong></h2>
+<div class="para" id="cnx_eip_help_children">
+<a class="cnxn" href="param">param</a>, <a class="cnxn" href="term">term</a>, <a class="cnxn" href="cite">cite</a>, <a class="cnxn" href="cite-title">cite-title</a>, <a class="cnxn" href="foreign">foreign</a>, <a class="cnxn" href="emphasis">emphasis</a>, <a class="cnxn" href="sub">sub</a>, <a class="cnxn" href="sup">sup</a>, <a class="cnxn" href="code">code</a>, <a class="cnxn" href="preformat">preformat</a>, <a class="cnxn" href="quote">quote</a>, <a class="cnxn" href="note">note</a>, <a class="cnxn" href="list">list</a>, <a class="cnxn" href="audio">audio</a>, <a class="cnxn" href="flash">flash</a>, <a class="cnxn" href="video">video</a>, <a class="cnxn" href="java-applet">java-applet</a>, <a class="cnxn" href="image">image</a>, <a class="cnxn" href="labview">labview</a>, <a class="cnxn" href="download">download</a>, Unicode text</div>
+      <h2 class="para-header">
+<span class="title">Parents</span></h2>
+<div class="para" id="cnx_eip_help_parents">
+<a class="cnxn" href="media">media</a>, <a class="cnxn" href="audio">audio</a>, <a class="cnxn" href="flash">flash</a>, <a class="cnxn" href="video">video</a>, <a class="cnxn" href="java-applet">java-applet</a>, <a class="cnxn" href="image">image</a>, <a class="cnxn" href="labview">labview</a>, <a class="cnxn" href="download">download</a>
+</div>
+
+
+
+
+
+
+
+
+
+<div id="java-applet"><h1 id="cnx_eip_help_title">Using the 
+            &lt;java-applet&gt; tag
+          </h1></div>
+      
+      The <code class="codeline">java-applet</code> tag is used to place
+      Java applets into modules. 
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;media id="complex-sinusoid"
+       alt="A Complex Sinusoid"&gt;
+  &lt;java-applet mime-type="application/x-java-applet"
+               code="PhasorDemo.class"
+               width="400"
+               height="500" /&gt;
+&lt;/media&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <span class="media" id="java-example">
+            <applet codebase="http://cnx.org/content/m12660/1.9/" code="PhasorDemo.class" id="complex-sinusoid" alt="A Complex Sinusoid" width="400" height="500"></applet>
+          </span>
+        
+      </div>
+
+      <p id="additionalnote" class="para">
+      Additional Notes
+      </p>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong></h2>
+<ul class="bullet">
+<li class="item">
+<b>code</b> <i>(required)</i>: 
+      
+      This attribute specifies either the name of the class file that contains the applet's compiled applet subclass or the path to 
+      get the class, including the class file itself.
+        </li>
+<li class="item">
+<b>mime-type</b> <i>(required)</i>: 
+      
+        The MIME type of the Java object, e.g., "application/x-java-applet". This requried value tells each
+        visitor's browser what sort of information is contained
+        in the object. A list of common Internet media MIME types can be found
+            <a href="http://www.duke.edu/websrv/file-extensions.html" target="_blank" class="link">here</a>.
+        </li>
+<li class="item">
+<b>for</b> <i>(optional)</i>: 
+      
+      Specifies whether this object should be displayed in the online or PDF version of the content, or be used as the default media object.  
+	  If there is no default object present, then the <code class="codeline">&lt;media&gt;</code> element will only be displayed for the version(s) specified.
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">default - This element is used for both PDF and online versions unless another, version-specific element is present (default).</li>
+            <li class="item">pdf - This element is used only for the PDF version of the content.</li>
+            <li class="item">online - This element is used only for the online version of the content.</li>
+          </ul></div>
+        </li>
+<li class="item">
+<b>codebase</b> <i>(optional)</i>: 
+      
+      A URI specifying the where the applet's files are located.  If this attribute is not set, the browser will by default assume the 
+      applet's files are located in the current directory. 
+        </li>
+<li class="item">
+<b>archive</b> <i>(optional)</i>: 
+      
+      A comma-separated list of URIs for archives containing classes and other resources that will be "preloaded".
+        </li>
+<li class="item">
+<b>name</b> <i>(optional)</i>: 
+      
+      This attribute specifies a name for the applet instance, which makes it possible for applets on the same page to find (and 
+      communicate with) each other.
+        </li>
+<li class="item">
+<b>src</b> <i>(optional)</i>: 
+      
+      The location of the Java object file. It must be a URL value. If the Java object is stored
+      alongside the module, the file name itself can be used.
+        <div class="note">
+<h3 class="note-header"><span class="cnx_label">Note: </span></h3>
+Starting with version 0.6, the CNXML language does not permit URLs that contain
+ampersand (&amp;) characters (i.e., http://cnx.org/example?i=1<b>&amp;</b>p=2).
+Check all object <dfn class="term">src</dfn> URLs and replace any ampersands with the entity
+reference "&amp;amp;". More information can be found on the
+<a class="link" href="http://www.w3.org/TR/xhtml1/#C_12" target="_blank">W3C's page</a>.
+</div>
+        </li>
+<li class="item">
+<b>height</b> <i>(optional)</i>: 
+      
+      The height of the Java applet in pixels.
+        </li>
+<li class="item">
+<b>width</b> <i>(optional)</i>: 
+      
+      The width of the Java applet in pixels.
+        </li>
+<li class="item">
+<b>longdesc</b> <i>(optional)</i>: 
+      
+      The URL of a file containing a long description of the applet. 
+      Not all readers will be able to see your included media in
+      their browser, either due to blindness, low-vision, or an
+      environment that doesn't support the media. Some applets are
+      too complex to describe fully in a few words using the "alt"
+      attribute, however. For applets that are
+      important for understanding the material, use "longdesc" to point
+      to a Web file that contains a full explanation of the applet. 
+        </li>
+<li class="item">
+<b>id</b> <i>(optional)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li>
+</ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong></h2>
+<div class="para" id="cnx_eip_help_children">
+<a class="cnxn" href="param">param</a>, <a class="cnxn" href="term">term</a>, <a class="cnxn" href="cite">cite</a>, <a class="cnxn" href="cite-title">cite-title</a>, <a class="cnxn" href="foreign">foreign</a>, <a class="cnxn" href="emphasis">emphasis</a>, <a class="cnxn" href="sub">sub</a>, <a class="cnxn" href="sup">sup</a>, <a class="cnxn" href="code">code</a>, <a class="cnxn" href="preformat">preformat</a>, <a class="cnxn" href="quote">quote</a>, <a class="cnxn" href="note">note</a>, <a class="cnxn" href="list">list</a>, <a class="cnxn" href="audio">audio</a>, <a class="cnxn" href="flash">flash</a>, <a class="cnxn" href="video">video</a>, <a class="cnxn" href="java-applet">java-applet</a>, <a class="cnxn" href="image">image</a>, <a class="cnxn" href="labview">labview</a>, <a class="cnxn" href="download">download</a>, Unicode text</div>
+      <h2 class="para-header">
+<span class="title">Parents</span></h2>
+<div class="para" id="cnx_eip_help_parents">
+<a class="cnxn" href="media">media</a>, <a class="cnxn" href="audio">audio</a>, <a class="cnxn" href="flash">flash</a>, <a class="cnxn" href="video">video</a>, <a class="cnxn" href="java-applet">java-applet</a>, <a class="cnxn" href="image">image</a>, <a class="cnxn" href="labview">labview</a>, <a class="cnxn" href="download">download</a>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+<div id="labview"><h1 id="cnx_eip_help_title">Using the 
+            &lt;labview&gt; tag
+          </h1></div>
+      
+      The <code class="codeline">labview</code> tag is used to place
+      LabVIEW files (*.vi) into modules.
+      </div> 
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;media id="dist-vi" display="block" 
+    alt="Probability distrubutions"&gt;
+  &lt;labview mime-type="application/x-labview-vi" 
+    viname="common_distributions.viinfo" 
+    version="7.0" src="Common_Distributions.vi" /&gt;
+&lt;/media&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <div class="media labview example">
+<span class="cnx_label">LabVIEW Example:
+            </span>
+       (<a class="cnxn" href="http://cnx.org/content/m11601/1.24/common_distributions.viinfo">run</a>) (<a class="cnxn" href="http://cnx.org/content/m11601/1.24/Common_Distributions.vi">source</a>)
+          </div>
+        
+      </div>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong></h2>
+<ul class="bullet">
+<li class="item">
+<b>src</b> <i>(required)</i>: 
+      
+      The location of the LabVIEW file. It must be a URL value. If the LabVIEW file is stored
+      alongside the module, the file name itself can be used (e.g. "file.vi").
+        <div class="note">
+<h3 class="note-header"><span class="cnx_label">Note: </span></h3>
+Starting with version 0.6, the CNXML language does not permit URLs that contain
+ampersand (&amp;) characters (i.e., http://cnx.org/example?i=1<b>&amp;</b>p=2).
+Check all object <dfn class="term">src</dfn> URLs and replace any ampersands with the entity
+reference "&amp;amp;". More information can be found on the
+<a class="link" href="http://www.w3.org/TR/xhtml1/#C_12" target="_blank">W3C's page</a>.
+</div>
+</li>
+<li class="item">
+<b>viname</b> <i>(required)</i>: 
+      
+      Sets the path to the executable LabVIEW file.
+        </li>
+<li class="item">
+<b>version</b> <i>(required)</i>: 
+      
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">7.0 - Specifies that the version of the LabVIEW file is 7.0.</li>
+            <li class="item">8.0 - Specifies that the version of the LabVIEW file is 8.0.</li>
+            <li class="item">8.2 - Specifies that the version of the LabVIEW file is 8.2.</li>
+          </ul></div>
+        </li>
+<li class="item">
+<b>mime-type</b> <i>(required)</i>: 
+      
+      The MIME type of the LabVIEW file, e.g., "application/x-labview-vi". This requried value tells each
+      visitor's browser what sort of information is contained
+      in the LabVIEW file.
+          A list of common Internet media MIME types can be found
+            <a href="http://www.duke.edu/websrv/file-extensions.html" target="_blank" class="link">here</a>.
+        </li>
+<li class="item">
+<b>for</b> <i>(optional)</i>: 
+      
+      Specifies whether this object should be displayed in the online or PDF version of the content, or be used as the default media object.  
+	  If there is no default media object present, then the <code class="codeline">&lt;media&gt;</code> element will only be displayed for the version(s) specified.
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">default - This element is used for both PDF and online versions unless another, version-specific element is present (default).</li>
+            <li class="item">pdf - This element is used only for the PDF version of the content.</li>
+            <li class="item">online - This element is used only for the online version of the content.</li>
+          </ul></div>
+        </li>
+<li class="item">
+<b>height</b> <i>(optional)</i>: 
+      
+      The height of the LabVIEW file in pixels.
+        </li>
+<li class="item">
+<b>width</b> <i>(optional)</i>: 
+      
+      The width of the LabVIEW file in pixels.
+        </li>
+<li class="item">
+<b>longdesc</b> <i>(optional)</i>: 
+      
+        The URL of a file containing a long description of the LabVIEW file. 
+        Not all readers will be able to see your included media in
+        their browser, either due to blindness, low-vision, or an
+        environment that doesn't support the media. Some media are
+        too complex to describe fully in a few words using the "alt"
+        attribute, however. For media like charts and graphs that are
+        important for understanding the material, use "longdesc" to point
+        to a Web file that contains a full explanation of the media. 
+        </li>
+<li class="item">
+<b>id</b> <i>(optional)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li>
+</ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong></h2>
+<div class="para" id="cnx_eip_help_children">
+<a class="cnxn" href="param">param</a>, <a class="cnxn" href="term">term</a>, <a class="cnxn" href="cite">cite</a>, <a class="cnxn" href="cite-title">cite-title</a>, <a class="cnxn" href="foreign">foreign</a>, <a class="cnxn" href="emphasis">emphasis</a>, <a class="cnxn" href="sub">sub</a>, <a class="cnxn" href="sup">sup</a>, <a class="cnxn" href="code">code</a>, <a class="cnxn" href="preformat">preformat</a>, <a class="cnxn" href="quote">quote</a>, <a class="cnxn" href="note">note</a>, <a class="cnxn" href="list">list</a>, <a class="cnxn" href="audio">audio</a>, <a class="cnxn" href="flash">flash</a>, <a class="cnxn" href="video">video</a>, <a class="cnxn" href="java-applet">java-applet</a>, <a class="cnxn" href="image">image</a>, <a class="cnxn" href="labview">labview</a>, <a class="cnxn" href="download">download</a>, Unicode text</div>
+      <h2 class="para-header">
+<span class="title">Parents</span></h2>
+<div class="para" id="cnx_eip_help_parents">
+<a class="cnxn" href="media">media</a>, <a class="cnxn" href="audio">audio</a>, <a class="cnxn" href="flash">flash</a>, <a class="cnxn" href="video">video</a>, <a class="cnxn" href="java-applet">java-applet</a>, <a class="cnxn" href="image">image</a>, <a class="cnxn" href="labview">labview</a>, <a class="cnxn" href="download">download</a>
+</div>
+
+
+
+
+
+
+
+
+
+
+<div id="download"><h1 id="cnx_eip_help_title">Using the 
+            &lt;download&gt; tag
+          </h1></div>
+      
+      The <code class="codeline">download</code> tag is used to 
+      insert a link to a file download. The file can be located
+      in the module directory itself, or another location
+      on the Web.
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;media id="course-syl" 
+       alt="Business Ethics Course Syllabus"&gt;
+  &lt;download mime-type="application/msword" 
+            src="Business Ethics Spring 2007.doc"/&gt;
+&lt;/media&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <div class="media" id="course-syl">
+            <object>
+              <span class="cnx_label">Media File: </span>
+              <a class="link" href="http://cnx.org/content/m14059/1.7/Business%20Ethics%20Spring%202007.doc">Business Ethics Spring 2007.doc</a>
+            </object>
+          </div>
+        
+      </div>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong></h2>
+<ul class="bullet">
+<li class="item">
+<b>src</b> <i>(required)</i>: 
+      
+      The location of the file. It must be a URL value. If the file is stored
+      alongside the module, the file name itself can be used (e.g. "report.doc").
+        <div class="note">
+<h3 class="note-header"><span class="cnx_label">Note: </span></h3>
+Starting with version 0.6, the CNXML language does not permit URLs that contain
+ampersand (&amp;) characters (i.e., http://cnx.org/example?i=1<b>&amp;</b>p=2).
+Check all object <dfn class="term">src</dfn> URLs and replace any ampersands with the entity
+reference "&amp;amp;". More information can be found on the
+<a class="link" href="http://www.w3.org/TR/xhtml1/#C_12" target="_blank">W3C's page</a>.
+</div>
+        </li>
+<li class="item">
+<b>mime-type</b> <i>(required)</i>: 
+      
+      The MIME type of the file. This requried value tells each
+      visitor's browser what sort of information is contained
+      in the file.
+          A list of common Internet media MIME types can be found
+            <a href="http://www.duke.edu/websrv/file-extensions.html" target="_blank" class="link">here</a>.
+        </li>
+<li class="item">
+<b>for</b> <i>(optional)</i>: 
+      
+      Specifies whether this object should be displayed in the online or PDF version of the content, or be used as the default media object.  
+	  If there is no default object present, then the <code class="codeline">&lt;media&gt;</code> element will only be displayed for the version(s) specified.
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">default - This element is used for both PDF and online versions unless another, version-specific element is present (default).</li>
+            <li class="item">pdf - This element is used only for the PDF version of the content.</li>
+            <li class="item">online - This element is used only for the online version of the content.</li>
+          </ul></div>
+        </li>
+<li class="item">
+<b>longdesc</b> <i>(optional)</i>: 
+      
+      The URL of a file containing a long description of the download. 
+      Not all readers will be able to see your included media in
+      their browser, either due to blindness, low-vision, or an
+      environment that doesn't support the media. Some media are
+      too complex to describe fully in a few words using the "alt"
+      attribute, however. For media like charts and graphs that are
+      important for understanding the material, use "longdesc" to point
+      to a Web file that contains a full explanation of the media. 
+        </li>
+<li class="item">
+<b>id</b> <i>(optional)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li>
+</ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong></h2>
+<div class="para" id="cnx_eip_help_children">
+<a class="cnxn" href="param">param</a>, <a class="cnxn" href="term">term</a>, <a class="cnxn" href="cite">cite</a>, <a class="cnxn" href="cite-title">cite-title</a>, <a class="cnxn" href="foreign">foreign</a>, <a class="cnxn" href="emphasis">emphasis</a>, <a class="cnxn" href="sub">sub</a>, <a class="cnxn" href="sup">sup</a>, <a class="cnxn" href="code">code</a>, <a class="cnxn" href="preformat">preformat</a>, <a class="cnxn" href="quote">quote</a>, <a class="cnxn" href="note">note</a>, <a class="cnxn" href="list">list</a>, <a class="cnxn" href="audio">audio</a>, <a class="cnxn" href="flash">flash</a>, <a class="cnxn" href="video">video</a>, <a class="cnxn" href="java-applet">java-applet</a>, <a class="cnxn" href="image">image</a>, <a class="cnxn" href="labview">labview</a>, <a class="cnxn" href="download">download</a>, Unicode text</div>
+      <h2 class="para-header">
+<span class="title">Parents</span></h2>
+<div class="para" id="cnx_eip_help_parents">
+<a class="cnxn" href="media">media</a>, <a class="cnxn" href="audio">audio</a>, <a class="cnxn" href="flash">flash</a>, <a class="cnxn" href="video">video</a>, <a class="cnxn" href="java-applet">java-applet</a>, <a class="cnxn" href="image">image</a>, <a class="cnxn" href="labview">labview</a>, <a class="cnxn" href="download">download</a>
+</div>
+
+
+
+
+
+
 
 
 
