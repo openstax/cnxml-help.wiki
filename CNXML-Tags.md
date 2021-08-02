@@ -5212,7 +5212,70 @@ reference "&amp;amp;". More information can be found on the
 
 
 
+<div id="cnx_module_header"><h1 id="cnx_eip_help_title">Using the 
+            &lt;param&gt; tag
+          </h1></div>
 
+      <h2 class="para-header"><strong class="name">Description</strong></h2>
+<div class="para" id="cnx_eip_help_description">
+  The <code class="codeline">param</code> tag is used to pass parameters 
+  to the various types of media elements.
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;media id="chromatic-snd" display="block" 
+       alt="A chromatic scale performed on
+       the clarinet by Michael Lawrence"&gt;
+  &lt;audio mime-type="audio/x-wav" 
+         src="chromatic_slurred.wav"&gt;
+    &lt;param name="title" value="Chromatic Scale" /&gt;
+  &lt;/audio&gt;
+&lt;/media&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <div class="media musical example">
+            <span class="cnx_label">Audio File:</span>
+            <i><a class="link" href="http://cnx.org/content/m12660/1.9/chromatic_slurred.wav">Chromatic Scale</a></i>
+          </div>
+        
+      </div>
+      Compare this output to the output of an <a href="audio" class="cnxn">audio</a> tag without a title <code class="codeline">param</code>.
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+</h2>
+<ul class="bullet">
+<li class="item">
+<b>name</b> <i>(required)</i>: 
+      
+    The attribute name of the parameter.
+        </li>
+<li class="item">
+<b>value</b> <i>(required)</i>: 
+      
+    The value for the parameter.
+        </li>
+<li class="item">
+<b>id</b> <i>(optional)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li>
+</ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong><span class="whats-this">(<a href="terminology#cnx_eip_help_define_child_parent_section">what's this?</a>)</span>
+</h2>
+<div class="para" id="cnx_eip_help_children">
+    The <code class="codeline">param</code> tag is an empty tag and does 
+    not contain any children.
+        </div>
+      <h2 class="para-header">
+<span class="title">Parents</span><span class="whats-this">(<a href="terminology#cnx_eip_help_define_child_parent_section">what's this?</a>)</span>
+</h2>
+<div class="para" id="cnx_eip_help_parents">
+<a href="audio">audio</a>, <a href="flash">flash</a>, <a href="video">video</a>, <a href="java-applet">java-applet</a>, <a href="image">image</a>, <a href="labview">labview</a>, <a href="download">download</a>
+</div>
 
 
 
