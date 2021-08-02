@@ -9,6 +9,7 @@
 <tr>
 <td valign="top">
 <ul class="bullet">
+<li class="item"><a href="#content">content</a></li>
 <li class="item"><a href="#para">para</a></li>
 <li class="item"><a href="#section">section</a></li>
 <li class="item"><a href="#code">code</a> (block)</li>
@@ -52,6 +53,59 @@
 </tr>
 </tbody>
 </table>
+
+
+<title>Help on using the &lt;content&gt; 
+	  tag
+	</title>
+
+
+
+<div id="content"><h1 id="cnx_eip_help_title">Using the 
+            &lt;content&gt; tag
+          </h1></div>
+      
+  The <code class="codeline">content</code> tag contains all the content 
+  information in a document module. It separates the content information 
+  from the document metadata. A document may contain only one 
+        <code class="codeline">content</code> tag.
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para"></p>
+<div class="code"><pre class="codeblock"><code>
+&lt;content&gt;
+  &lt;section id="version"&gt;
+    &lt;title&gt;Document History&lt;/title&gt; 
+    &lt;list id="p1"&gt;
+      &lt;item&gt;
+      Release 0.1: Pre-release.
+      &lt;/item&gt;
+    &lt;/list&gt;
+  &lt;/section&gt;
+   .
+   .
+   .
+&lt;/content&gt;
+        </code></pre></div>
+      </div>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong></h2>
+<ul class="bullet"><li class="item">
+<b>id</b> <i>(optional)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li></ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong></h2>
+<div class="para" id="cnx_eip_help_children">
+<a class="cnxn" href="section">section</a>, <a class="cnxn" href="example">example</a>, <a class="cnxn" href="code">code</a> (block display only), <a class="cnxn" href="preformat">preformat</a>, <a class="cnxn" href="quote">quote</a>, <a class="cnxn" href="para">para</a>, <a class="cnxn" href="definition">definition</a>, <a class="cnxn" href="figure">figure</a>, <a class="cnxn" href="note">note</a>, <a class="cnxn" href="media">media</a> (block display only), <a class="cnxn" href="list">list</a>, <a class="cnxn" href="table">table</a>, <a class="cnxn" href="rule">rule</a>, <a class="cnxn" href="equation">equation</a>, <a class="cnxn" href="exercise">exercise</a>
+</div>
+      <h2 class="para-header">
+<span class="title">Parents</span></h2>
+<div class="para" id="cnx_eip_help_parents">document</div>
 
 
 
