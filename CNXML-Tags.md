@@ -1692,13 +1692,11 @@
 </ul>
 </div>
       <h2 class="para-header">
-<strong class="title">Children</strong><span class="whats-this">(<a href="terminology#cnx_eip_help_define_child_parent_section">what's this?</a>)</span>
-</h2>
+<strong class="title">Children</strong></h2>
 <div class="para" id="cnx_eip_help_children">
 <a href="colspec">colspec</a> (zero or more), <a href="spanspec">spanspec</a> (zero or more), <a href="thead">thead</a> (zero or one), <a href="tfoot">tfoot</a> (zero or one), <a href="tbody">tbody</a> (one, required)</div>
       <h2 class="para-header">
-<span class="title">Parents</span><span class="whats-this">(<a href="terminology#cnx_eip_help_define_child_parent_section">what's this?</a>)</span>
-</h2>
+<span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents"><a href="table">table</a></div>
 
 
@@ -1873,15 +1871,13 @@
 </ul>
 </div>
       <h2 class="para-header">
-<strong class="title">Children</strong><span class="whats-this">(<a href="terminology#cnx_eip_help_define_child_parent_section">what's this?</a>)</span>
-</h2>
+<strong class="title">Children</strong></h2>
 <div class="para" id="cnx_eip_help_children">
       The <code class="codeline">colspec</code> tag is an empty tag and 
       does not contain any children.
         </div>
       <h2 class="para-header">
-<span class="title">Parents</span><span class="whats-this">(<a href="terminology#cnx_eip_help_define_child_parent_section">what's this?</a>)</span>
-</h2>
+<span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents">
 <a href="tgroup">tgroup</a>, <a href="thead">thead</a>, <a href="tfoot">tfoot</a>, <a href="entrytbl">entrytbl</a>
 </div>
@@ -2049,15 +2045,13 @@
 </ul>
 </div>
       <h2 class="para-header">
-<strong class="title">Children</strong><span class="whats-this">(<a href="terminology#cnx_eip_help_define_child_parent_section">what's this?</a>)</span>
-</h2>
+<strong class="title">Children</strong></h2>
 <div class="para" id="cnx_eip_help_children">
       The <code class="codeline">spanspec</code> tag is an empty tag and 
       does not contain any children.
         </div>
       <h2 class="para-header">
-<span class="title">Parents</span><span class="whats-this">(<a href="terminology#cnx_eip_help_define_child_parent_section">what's this?</a>)</span>
-</h2>
+<span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents">
 <a href="tgroup">tgroup</a>, <a href="entrytbl">entrytbl</a>
 </div>
@@ -2167,13 +2161,11 @@
 </ul>
 </div>
       <h2 class="para-header">
-<strong class="title">Children</strong><span class="whats-this">(<a href="terminology#cnx_eip_help_define_child_parent_section">what's this?</a>)</span>
-</h2>
+<strong class="title">Children</strong></h2>
 <div class="para" id="cnx_eip_help_children">
 <a href="colspec">colspec</a> (zero or more), <a href="row">row</a> (one or more)</div>
       <h2 class="para-header">
-<span class="title">Parents</span><span class="whats-this">(<a href="terminology#cnx_eip_help_define_child_parent_section">what's this?</a>)</span>
-</h2>
+<span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents">
 <a href="tgroup">tgroup</a>, <a href="entrytbl">entrytbl</a>
 </div>
@@ -2283,13 +2275,11 @@
 </ul>
 </div>
       <h2 class="para-header">
-<strong class="title">Children</strong><span class="whats-this">(<a href="terminology#cnx_eip_help_define_child_parent_section">what's this?</a>)</span>
-</h2>
+<strong class="title">Children</strong></h2>
 <div class="para" id="cnx_eip_help_children">
 <a href="colspec">colspec</a> (zero or more), <a href="row">row</a> (one or more)</div>
       <h2 class="para-header">
-<span class="title">Parents</span><span class="whats-this">(<a href="terminology#cnx_eip_help_define_child_parent_section">what's this?</a>)</span>
-</h2>
+<span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents">
 <a href="tgroup">tgroup</a>, <a href="entrytbl">entrytbl</a>
 </div>
@@ -2383,13 +2373,11 @@
 </ul>
 </div>
       <h2 class="para-header">
-<strong class="title">Children</strong><span class="whats-this">(<a href="terminology#cnx_eip_help_define_child_parent_section">what's this?</a>)</span>
-</h2>
+<strong class="title">Children</strong></h2>
 <div class="para" id="cnx_eip_help_children">
 <a href="row">row</a> (one or more)</div>
       <h2 class="para-header">
-<span class="title">Parents</span><span class="whats-this">(<a href="terminology#cnx_eip_help_define_child_parent_section">what's this?</a>)</span>
-</h2>
+<span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents">
 <a href="tgroup">tgroup</a>, <a href="entrytbl">entrytbl</a>
 </div>
@@ -2511,13 +2499,11 @@
 </ul>
 </div>
       <h2 class="para-header">
-<strong class="title">Children</strong><span class="whats-this">(<a href="terminology#cnx_eip_help_define_child_parent_section">what's this?</a>)</span>
-</h2>
+<strong class="title">Children</strong></h2>
 <div class="para" id="cnx_eip_help_children">
 <a href="entry">entry</a> (one or more), <a href="entrytbl">entrytbl</a> (one or more)</div>
       <h2 class="para-header">
-<span class="title">Parents</span><span class="whats-this">(<a href="terminology#cnx_eip_help_define_child_parent_section">what's this?</a>)</span>
-</h2>
+<span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents">
 <a href="thead">thead</a>, <a href="tfoot">tfoot</a>, <a href="tbody">tbody</a>
 </div>
@@ -2804,13 +2790,11 @@
 </ul>
 </div>
       <h2 class="para-header">
-<strong class="title">Children</strong><span class="whats-this">(<a href="terminology#cnx_eip_help_define_child_parent_section">what's this?</a>)</span>
-</h2>
+<strong class="title">Children</strong></h2>
 <div class="para" id="cnx_eip_help_children">
 <a href="colspec">colspec</a> (zero or more), <a href="spanspec">spanspec</a> (zero or more), <a href="thead">thead</a> (zero or one), <a href="tbody">tbody</a> (one)</div>
       <h2 class="para-header">
-<span class="title">Parents</span><span class="whats-this">(<a href="terminology#cnx_eip_help_define_child_parent_section">what's this?</a>)</span>
-</h2>
+<span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents"><a href="row">row</a></div>
 
 
@@ -4446,8 +4430,7 @@ reference "&amp;amp;". More information can be found on the
 </ul>
 </div>
       <h2 class="para-header">
-<strong class="title">Children</strong><span class="whats-this">(<a href="terminology#cnx_eip_help_define_child_parent_section">what's this?</a>)</span>
-</h2>
+<strong class="title">Children</strong></h2>
 <div class="para" id="cnx_eip_help_children">
 <a href="param">param</a>, <a href="term">term</a>, <a href="cite">cite</a>, <a href="cite-title">cite-title</a>, <a href="foreign">foreign</a>, <a href="emphasis">emphasis</a>, <a href="sub">sub</a>, <a href="sup">sup</a>, <a href="code">code</a>, <a href="preformat">preformat</a>, <a href="quote">quote</a>, <a href="note">note</a>, <a href="list">list</a>, <a href="audio">audio</a>, <a href="flash">flash</a>, <a href="video">video</a>, <a href="java-applet">java-applet</a>, <a href="image">image</a>, <a href="labview">labview</a>, <a href="download">download</a>, Unicode text</div>
       <h2 class="para-header">
