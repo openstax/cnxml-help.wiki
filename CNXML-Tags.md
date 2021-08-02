@@ -3737,6 +3737,166 @@
 
 
 
+<div id="caption"><h1 id="cnx_eip_help_title">Using the 
+            &lt;caption&gt; tag
+          </h1></div>
+      
+      The <code class="codeline">caption</code> tag is only used to provide a 
+      caption for a <a href="figure" class="cnxn">figure</a>, <a href="subfigure" class="cnxn">subfigure</a>, or a 
+        <a href="table" class="cnxn">table</a>.  You can enter a somewhat lengthy 
+        description of the figure with the 
+        <code class="codeline">caption</code> tag. In contrast, using the 
+        <a href="title" class="cnxn">title</a> tag you can enter only a brief title or label 
+        that appears above a figure.
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;figure id="fig1"&gt;
+  &lt;media id="dog-pic" alt="A dog sitting on a bed"&gt;
+    &lt;image mime-type="image/jpeg" src="image1.jpg"/&gt;
+  &lt;/media&gt;
+  &lt;caption&gt;
+    This dog is sitting, unlike some dogs.
+  &lt;/caption&gt;
+&lt;/figure&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <div class="figure" id="fig1">
+            <table border="0" cellpadding="0" cellspacing="0" align="center" width="50%">
+              <caption class="figure-caption" align="bottom">
+<strong class="cnx_label">Figure 1: </strong>
+                This dog is sitting,
+                unlike some dogs.
+              </caption>
+              <tbody>
+<tr><td class="inner-figure"><span class="media" id="dog-picture">
+                <img src="image1.jpg" id="dog-img" alt="A dog sitting on a bed"></span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        
+      </div>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong></h2>
+<ul class="bullet"><li class="item">
+<b>id</b> <i>(optional)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li></ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong></h2>
+<div class="para" id="cnx_eip_help_children">
+<a class="cnxn" href="term">term</a>, <a class="cnxn" href="cite">cite</a>, <a class="cnxn" href="cite-title">cite-title</a>, <a class="cnxn" href="foreign">foreign</a>, <a class="cnxn" href="emphasis">emphasis</a>, <a class="cnxn" href="sub">sub</a>, <a class="cnxn" href="sup">sup</a>, <a class="cnxn" href="code">code</a>, <a class="cnxn" href="preformat">preformat</a>, <a class="cnxn" href="quote">quote</a>, <a class="cnxn" href="note">note</a>, <a class="cnxn" href="list">list</a>, <a class="cnxn" href="media">media</a>, <a class="cnxn" href="footnote">footnote</a>, <a class="cnxn" href="link">link</a>, <a class="cnxn" href="newline">newline</a>, <a class="cnxn" href="space">space</a>, Unicode text</div>
+      <h2 class="para-header">
+<span class="title">Parents</span></h2>
+<div class="para" id="cnx_eip_help_parents">
+<a class="cnxn" href="figure">figure</a>, <a class="cnxn" href="subfigure">subfigure</a>, <a class="cnxn" href="table">table</a>, <a class="cnxn" href="code">code</a>
+</div>
+
+
+
+
+
+
+
+
+
+<div id="subfigure"><h1 id="cnx_eip_help_title">Using the 
+            &lt;subfigure&gt; tag
+          </h1></div>
+      
+  The <code class="codeline">subfigure</code> tag is used when you want 
+  to include multiple figures, tables, or blocks of code within a 
+  single <a href="figure" class="cnxn">figure</a> tag. You should use the 
+        <code class="codeline">subfigure</code> tag only if the subfigures are 
+  related and you want to display them together. The 
+        <code class="codeline">subfigure</code> tag is similar to the 
+        <a href="figure" class="cnxn">figure</a> tag, except that it cannot contain another 
+        <code class="codeline">subfigure</code> tag.
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;figure id="dogs-fig" orient="horizontal"&gt;
+  &lt;title&gt;Some very cute dogs&lt;/title&gt;
+  &lt;subfigure id="dogs-subfig1"&gt;
+    &lt;media id="dog-1"
+           alt="A dog sitting on a bed"&gt;
+      &lt;image mime-type="image/jpeg" 
+             src="image1.jpg" /&gt;
+    &lt;/media&gt;
+  &lt;/subfigure&gt;
+  &lt;subfigure id="dogs-subfig2"&gt;
+    &lt;media id="dog-2"
+           alt="A dog looking on"&gt;
+      &lt;image mime-type="image/jpeg" 
+             src="image2.jpg" /&gt;
+    &lt;/media&gt;
+  &lt;/subfigure&gt;
+&lt;/figure&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <div class="figure" id="dogs-fig"><table cellspacing="0" cellpadding="0" width="50%" border="0" align="center">
+<caption align="bottom" class="figure-caption"><strong class="cnx_label">Figure 1</strong></caption>
+<thead><tr><th class="figure-name"><strong class="title">Some very cute dogs</strong></th></tr></thead>
+<tbody><tr><td class="inner-figure"><table cellspacing="0" cellpadding="0" border="0" class="horizontal-subfigure">
+<tfoot><tr>
+<th class="horizontal-subfigure-caption"><strong class="cnx_label">(a) </strong></th>
+<th class="horizontal-subfigure-caption"><strong class="cnx_label">(b) </strong></th>
+</tr></tfoot>
+<tbody><tr>
+<td class="inner-horizontal-subfigure" id="dogs-subfig1"><span class="media" id="dog-1"><img src="image1.jpg" alt="A dog sitting on a bed"></span></td>
+<td class="inner-horizontal-subfigure" id="dogs-subfig2"><span class="media" id="dog-2"><img src="image2.jpg" alt="A dog looking on"></span></td>
+</tr></tbody>
+</table></td></tr></tbody>
+</table></div>
+        
+      </div>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong></h2>
+<ul class="bullet">
+<li class="item">
+<b>type</b> <i>(optional)</i>: 
+      
+          Defines the type of subfigure in order to give specialized control over numbering.
+          Subfigures of the same type are numbered in series (i.e., Figure 1(a), Figure 1(b)...).
+          Type can be used in conjunction with <a href="label" class="cnxn">label</a> so that subfigures of each
+          user-defined type appear with their own label. Type can be any user-defined value 
+          that reflects the purpose of the subfigure.
+        </li>
+<li class="item">
+<b>id</b> <i>(required)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li>
+</ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong></h2>
+<div class="para" id="cnx_eip_help_children">
+          First, <code class="codeline">subfigure</code> may contain an optional 
+          <a href="label" class="cnxn">label</a> tag, followed by an optional <a href="title" class="cnxn">title</a> tag.
+        Next, it must contain:
+          <ul>
+            <li> One <a href="media" class="cnxn">media</a> tag, - OR -</li>
+            <li> One <a href="table" class="cnxn">table</a> tag, - OR - </li>
+            <li> One <a href="code" class="cnxn">code</a> tag.   </li>
+          </ul>
+        Finally, <code class="codeline">figure</code> may contain an 
+        optional <a href="caption" class="cnxn">caption</a> tag.
+        </div>
+      <h2 class="para-header">
+<span class="title">Parents</span></h2>
+<div class="para" id="cnx_eip_help_parents"><a class="cnxn" href="figure">figure</a></div>
+
+
+
 
 
 
