@@ -27,6 +27,7 @@
 <td valign="top">
 <ul class="bullet">
 <li class="item"><a href="#rule">rule</a></li>
+<li class="item"><a href="#statement">statement</a></li>
 <li class="item"><a href="#definition">definition</a></li>
 <li class="item"><a href="#meaning">meaning</a></li>
 <li class="item"><a href="#quote">quote</a> (block)</li>
@@ -1554,6 +1555,74 @@
 <a href="#content">content</a>, <a href="#section">section</a>, <a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#quote">quote</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#example">example</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#statement">statement</a>, <a href="#proof">proof</a>, <a href="#entry">entry</a>
 </div>
 
+
+<title>Help on using the &lt;statement&gt; 
+	  tag
+	</title>
+
+
+
+<div id="statement"><h1 id="cnx_eip_help_title">Using the 
+            &lt;statement&gt; tag
+          </h1></div>
+      
+  The <code class="codeline">statement</code> tag is used inside the 
+        <a href="rule" class="cnxn">rule</a> tag to write a definition or description of 
+  the rule in which it is placed.
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;rule type='theorem' id='pythag-rule'&gt;
+  &lt;title&gt;Pythagorean Theorem&lt;/title&gt;
+  &lt;statement id='pythag-statement'&gt;
+    &lt;para id='pythag-para1'&gt;
+      On a right triangle, the sum of the squares of 
+      the sides equals the square of the hypotenuse.
+    &lt;/para&gt;
+  &lt;/statement&gt;
+&lt;/rule&gt; 
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <div class="rule" id="pythag-rule">
+<h3 class="rule-header">
+              <span class="cnx_label">Theorem 1: </span>
+              <strong class="title">Pythagorean Theorem</strong>
+</h3>
+            <div class="statement" id="pythag-statement"><p class="para" id="pythag-para1">
+      On a right triangle, the sum of the 
+      squares of the sides equals the square 
+      of the hypotenuse.
+              </p></div>
+</div>
+        
+      </div>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong></h2>
+<ul class="bullet">
+<li class="item">
+<b>type</b> <i>(optional)</i>: 
+      
+          Defines the type of statement.
+          Type can be any user-defined value that reflects the purpose of the statement.
+        </li>
+<li class="item">
+<b>id</b> <i>(required)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li>
+</ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong></h2>
+<div class="para" id="cnx_eip_help_children">
+<a class="cnxn" href="label">label</a> (one, optional), <a class="cnxn" href="title">title</a> (one, optional), <a class="cnxn" href="section">section</a>, <a class="cnxn" href="definition">definition</a>, <a class="cnxn" href="example">example</a>, <a class="cnxn" href="figure">figure</a>, <a class="cnxn" href="code">code</a>, <a class="cnxn" href="preformat">preformat</a>, <a class="cnxn" href="quote">quote</a>, <a class="cnxn" href="note">note</a>, <a class="cnxn" href="media">media</a>, <a class="cnxn" href="list">list</a>, <a class="cnxn" href="table">table</a>, <a class="cnxn" href="rule">rule</a>, <a class="cnxn" href="equation">equation</a>, <a class="cnxn" href="exercise">exercise</a>, <a class="cnxn" href="para">para</a>
+</div>
+      <h2 class="para-header">
+<span class="title">Parents</span></h2>
+<div class="para" id="cnx_eip_help_parents"><a class="cnxn" href="rule">rule</a></div>
 
 
 
