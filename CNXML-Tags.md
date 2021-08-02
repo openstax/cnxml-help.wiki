@@ -28,6 +28,7 @@
 <ul class="bullet">
 <li class="item"><a href="#rule">rule</a></li>
 <li class="item"><a href="#definition">definition</a></li>
+<li class="item"><a href="#meaning">meaning</a></li>
 <li class="item"><a href="#quote">quote</a> (block)</li>
 <li class="item"><a href="#figure">figure</a></li>
 <li class="item"><a href="#preformat">preformat</a> (block)</li>
@@ -1661,6 +1662,92 @@
 
 
 
+<title>Help on using the &lt;meaning&gt; 
+	  tag
+	</title>
+
+
+
+<div id="meaning"><h1 id="cnx_eip_help_title">Using the 
+            &lt;meaning&gt; tag
+          </h1></div>
+      
+  The <code class="codeline">meaning</code> tag is used to give the 
+  meaning of the <a href="term" class="cnxn">term</a> being defined in a 
+        <a href="definition" class="cnxn">definition</a> tag. Each term can have multiple 
+  definitions and therefore multiple 
+        <code class="codeline">meaning</code> tags.
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;definition id='quardef'&gt;
+  &lt;term&gt;quarter&lt;/term&gt;
+  &lt;meaning id="meaning-part"&gt;
+    One fourth of something.
+  &lt;/meaning&gt;
+  &lt;example id='defex1'&gt;
+    &lt;para id='parex1'&gt;
+      "He cut the pie into quarters and 
+      gave all four people a piece."
+    &lt;/para&gt;
+  &lt;/example&gt;
+  &lt;meaning id="meaning-money"&gt;
+    25 cents, a quarter of a dollar.
+  &lt;/meaning&gt;
+  &lt;seealso&gt;
+    &lt;term&gt;dollar&lt;/term&gt;
+    &lt;term&gt;penny&lt;/term&gt;
+  &lt;/seealso&gt;
+&lt;/definition&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <dl class="definition" id="quardef">
+<dt>
+<span class="cnx_label">Definition 1: </span><dfn class="term">quarter</dfn>
+</dt>
+<dd>
+<div class="meaning" id="meaning-part">
+<span class="cnx_label">1. 
+        </span>
+    One fourth of something.
+  </div>
+<div class="example" id="defex1">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+<p class="para" id="parex1">
+      "He cut the pie into quarters and gave 
+      all four people a piece."
+    </p>
+</div>
+</dd>
+<dd><div class="meaning" id="meaning-money">
+<span class="cnx_label">2. 
+        </span>
+    25 cents, a quarter of a dollar.
+  </div></dd>
+<dd class="seealso">
+<span class="cnx_label">See Also: </span><dfn class="term">dollar</dfn>, <dfn class="term">penny</dfn>
+</dd>
+</dl>
+        
+      </div>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong></h2>
+<ul class="bullet"><li class="item">
+<b>id</b> <i>(required)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li></ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong></h2>
+<div class="para" id="cnx_eip_help_children">
+<a class="cnxn" href="title">title</a> (one, optional), <a class="cnxn" href="para">para</a>, <a class="cnxn" href="cite">cite</a>, <a class="cnxn" href="cite-title">cite-title</a>, <a class="cnxn" href="foreign">foreign</a>, <a class="cnxn" href="emphasis">emphasis</a>, <a class="cnxn" href="sub">sub</a>, <a class="cnxn" href="sup">sup</a>, <a class="cnxn" href="code">code</a>, <a class="cnxn" href="preformat">preformat</a>, <a class="cnxn" href="quote">quote</a>, <a class="cnxn" href="note">note</a>, <a class="cnxn" href="list">list</a>, <a class="cnxn" href="media">media</a>, <a class="cnxn" href="footnote">footnote</a>, <a class="cnxn" href="link">link</a>, <a class="cnxn" href="newline">newline</a>, <a class="cnxn" href="space">space</a>, <a class="cnxn" href="definition">definition</a>, <a class="cnxn" href="example">example</a>, <a class="cnxn" href="figure">figure</a>, <a class="cnxn" href="table">table</a>, <a class="cnxn" href="rule">rule</a>, <a class="cnxn" href="equation">equation</a>, <a class="cnxn" href="exercise">exercise</a>, <a class="cnxn" href="term">term</a>, Unicode text</div>
+      <h2 class="para-header">
+<span class="title">Parents</span></h2>
+<div class="para" id="cnx_eip_help_parents"><a class="cnxn" href="definition">definition</a></div>
 
 
 
