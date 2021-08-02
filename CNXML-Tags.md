@@ -3626,6 +3626,83 @@
 
 
 
+<div id="seealso"><h1 id="cnx_eip_help_title">Using the 
+            &lt;seealso&gt; tag
+          </h1></div>
+      
+  The <code class="codeline">seealso</code> tag is used to list related terms 
+  that you believe are beneficial to the reader of the document.
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+               <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;definition id='quarter-def'&gt;
+  &lt;term&gt;quarter&lt;/term&gt;
+  &lt;meaning id="meaning-money"&gt;
+    25 cents; a quarter of a dollar.
+  &lt;/meaning&gt;
+  &lt;seealso&gt;
+    &lt;term&gt;dollar&lt;/term&gt;
+    &lt;term&gt;penny&lt;/term&gt;
+  &lt;/seealso&gt;
+&lt;/definition&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <dl class="definition" id="quarter-def">
+<dt>
+<span class="cnx_label">Definition 1: </span><dfn class="term">quarter</dfn>
+</dt>
+            <dd><div class="meaning" id="meaning-money">
+    25 cents; a quarter of a dollar.
+  </div></dd>
+<dd class="seealso">
+<span class="cnx_label">See Also: </span><dfn class="term">dollar</dfn>, <dfn class="term">penny</dfn>
+</dd>
+</dl>
+        
+      </div>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong></h2>
+<ul class="bullet">
+<li class="item">
+<b>type</b> <i>(optional)</i>: 
+      
+          The type of "see also" item referenced.  Type can be any user-defined value
+          that reflects the purpose of the element.
+        </li>
+<li class="item">
+<b>id</b> <i>(optional)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li>
+</ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong></h2>
+<div class="para" id="cnx_eip_help_children">
+<a class="cnxn" href="label">label</a> (one, optional), <a class="cnxn" href="term">term</a> (one or more)</div>
+      <h2 class="para-header">
+<span class="title">Parents</span></h2>
+<div class="para" id="cnx_eip_help_parents">
+<a class="cnxn" href="definition">definition</a> (only one seealso tag may appear inside a definition tag)</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 <div id="quote(block)"><h1 id="cnx_eip_help_title">Using the 
             &lt;quote&gt; tag
           </h1></div>
