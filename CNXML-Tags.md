@@ -58,6 +58,7 @@
 <li class="item"><a href="#cite-title">cite-title</a></li>
 <li class="item"><a href="#term">term</a></li>
 <li class="item"><a href="#title">title</a></li>
+<li class="item"><a href="#label">label</a></li>
 <li class="item"><a href="#footnote">footnote</a></li>
 </ul>
 </td>
@@ -3900,6 +3901,93 @@ is a classic novel.
 <div class="para" id="cnx_eip_help_parents">
 <a href="#section">section</a>, <a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#quote">quote</a>, <a href="#footnote">footnote</a>, <a href="#equation">equation</a>, <a href="#note">note</a>, <a href="#list">list</a>, <a href="#code">code</a>, <a href="#figure">figure</a>, <a href="#subfigure">subfigure</a>, <a href="#example">example</a>, <a href="#exercise">exercise</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#rule">rule</a>, <a href="#statement">statement</a>, <a href="#proof">proof</a>, <a href="#table">table</a>
 </div>
+
+
+
+
+
+
+
+
+
+<div id="label"><h1 id="cnx_eip_help_title">Using the 
+            &lt;label&gt; tag
+          </h1></div>
+      
+      The <code class="codeline">label</code> tag is used to override the default label for CNXML elements that use
+      labels, such as <a href="figure" class="cnxn">figure</a> and <a href="example" class="cnxn">example</a>.  This can be particularly helpful
+      when translating content to other languages. The <code class="codeline">label</code> tag does not affect
+      numbering; numbering is controlled by the parent tag's "type" attribute.
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;figure id="fig1"&gt;
+  &lt;label&gt;Figura&lt;/label&gt;
+  &lt;media id="dogpic" alt="Perro sentado en la cama"&gt;
+    &lt;image mime-type="image/jpeg" src="image1.jpg" /&gt;
+  &lt;/media&gt;
+  &lt;caption&gt;Este es mi perro Benny
+    haciendo lo que hace mejor.&lt;/caption&gt;
+&lt;/figure&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+<div class="figure" id="fig1"><table border="0" cellpadding="0" cellspacing="0" align="center" width="50%">
+<caption class="figure-caption" align="bottom">
+<strong class="cnx_label">Figura 1: </strong>Este es mi perro Benny
+    haciendo lo que hace mejor.</caption>
+<tbody><tr><td class="inner-figure"><span class="media" id="dogpic"><img src="image1.jpg" alt="Un perro sentado en una cama"></span></td></tr></tbody>
+</table></div>
+        
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;exercise id="science-exercise"&gt;
+  &lt;label&gt;Short Answer&lt;/label&gt;
+  &lt;problem id="se-problem"&gt;
+    &lt;para id="se-question"&gt;
+      In your opinion, what is the single 
+      greatest scientific accomplishment 
+      of the 20th century?  Why?
+    &lt;/para&gt;
+  &lt;/problem&gt;
+&lt;/exercise&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+<div class="exercise" id="science-exercise">
+<h3 class="exercise-header"><span class="cnx_label">Short Answer 1</span></h3>
+<div class="problem" id="se-problem">
+    <p class="para" id="se-question">
+      In your opinion, what is the single greatest scientific 
+      accomplishment of the 20th century?  Why?
+    </p>
+  </div>
+</div>
+        
+      </div>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong></h2>
+<ul class="bullet"><li class="item">
+<b>id</b> <i>(optional)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li></ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong></h2>
+<div class="para" id="cnx_eip_help_children">
+<a class="cnxn" href="term">term</a>, <a class="cnxn" href="cite">cite</a>, <a class="cnxn" href="cite-title">cite-title</a>, <a class="cnxn" href="foreign">foreign</a>, <a class="cnxn" href="emphasis">emphasis</a>, <a class="cnxn" href="sub">sub</a>, <a class="cnxn" href="sup">sup</a>, <a class="cnxn" href="code">code</a>, <a class="cnxn" href="preformat">preformat</a>, <a class="cnxn" href="quote">quote</a>, <a class="cnxn" href="note">note</a>, <a class="cnxn" href="list">list</a>, <a class="cnxn" href="media">media</a>, <a class="cnxn" href="footnote">footnote</a>, <a class="cnxn" href="link">link</a>, <a class="cnxn" href="newline">newline</a>, <a class="cnxn" href="space">space</a>, Unicode text</div>
+      <h2 class="para-header">
+<span class="title">Parents</span></h2>
+<div class="para" id="cnx_eip_help_parents">
+<a class="cnxn" href="section">section</a>, <a class="cnxn" href="quote">quote</a>, <a class="cnxn" href="equation">equation</a>, <a class="cnxn" href="note">note</a>, <a class="cnxn" href="list">list</a>, <a class="cnxn" href="item">item</a>, <a class="cnxn" href="code">code</a>, <a class="cnxn" href="figure">figure</a>, <a class="cnxn" href="subfigure">subfigure</a>, <a class="cnxn" href="example">example</a>, <a class="cnxn" href="exercise">exercise</a>, <a class="cnxn" href="problem">problem</a>, <a class="cnxn" href="solution">solution</a>, <a class="cnxn" href="commentary">commentary</a>, <a class="cnxn" href="definition">definition</a>, <a class="cnxn" href="seealso">seealso</a>, <a class="cnxn" href="rule">rule</a>, <a class="cnxn" href="statement">statement</a>, <a class="cnxn" href="proof">proof</a>, <a class="cnxn" href="table">table</a>
+</div>
+
+
 
 
 
