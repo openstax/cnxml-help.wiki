@@ -185,7 +185,7 @@
       <h2 class="para-header">
 <strong class="title">Children</strong></h2>
 <div class="para" id="cnx_eip_help_children">
-<a class="cnxn" href="section">section</a>, <a class="cnxn" href="example">example</a>, <a class="cnxn" href="code">code</a> (block display only), <a class="cnxn" href="preformat">preformat</a>, <a class="cnxn" href="quote">quote</a>, <a class="cnxn" href="para">para</a>, <a class="cnxn" href="definition">definition</a>, <a class="cnxn" href="figure">figure</a>, <a class="cnxn" href="note">note</a>, <a class="cnxn" href="media">media</a> (block display only), <a class="cnxn" href="list">list</a>, <a class="cnxn" href="table">table</a>, <a class="cnxn" href="rule">rule</a>, <a class="cnxn" href="equation">equation</a>, <a class="cnxn" href="exercise">exercise</a>
+<a  href="section">section</a>, <a  href="example">example</a>, <a  href="code">code</a> (block display only), <a  href="preformat">preformat</a>, <a  href="quote">quote</a>, <a  href="para">para</a>, <a  href="definition">definition</a>, <a  href="figure">figure</a>, <a  href="note">note</a>, <a  href="media">media</a> (block display only), <a  href="list">list</a>, <a  href="table">table</a>, <a  href="rule">rule</a>, <a  href="equation">equation</a>, <a  href="exercise">exercise</a>
 </div>
       <h2 class="para-header">
 <span class="title">Parents</span></h2>
@@ -619,7 +619,7 @@
           </h1></div>
       
     The <code class="codeline">item</code> tag is used to specify an item 
-    of a list. It appears only as the child of <a href="list" class="cnxn">list</a> 
+    of a list. It appears only as the child of <a href="list" >list</a> 
     tags.
       </div>
       <div class="example" id="cnx_eip_help_example">
@@ -660,10 +660,10 @@
       <h2 class="para-header">
 <strong class="title">Children</strong></h2>
 <div class="para" id="cnx_eip_help_children">
-<a class="cnxn" href="label">label</a> (one, optional), <a class="cnxn" href="para">para</a>, <a class="cnxn" href="term">term</a>, <a class="cnxn" href="cite">cite</a>, <a class="cnxn" href="cite-title">cite-title</a>, <a class="cnxn" href="foreign">foreign</a>, <a class="cnxn" href="emphasis">emphasis</a>, <a class="cnxn" href="sub">sub</a>, <a class="cnxn" href="sup">sup</a>, <a class="cnxn" href="code">code</a>, <a class="cnxn" href="preformat">preformat</a>, <a class="cnxn" href="quote">quote</a>, <a class="cnxn" href="note">note</a>, <a class="cnxn" href="list">list</a>, <a class="cnxn" href="media">media</a>, <a class="cnxn" href="footnote">footnote</a>, <a class="cnxn" href="link">link</a>, <a class="cnxn" href="newline">newline</a>, <a class="cnxn" href="space">space</a>, <a class="cnxn" href="definition">definition</a>, <a class="cnxn" href="example">example</a>, <a class="cnxn" href="figure">figure</a>, <a class="cnxn" href="table">table</a>, <a class="cnxn" href="rule">rule</a>, <a class="cnxn" href="equation">equation</a>, <a class="cnxn" href="exercise">exercise</a>, Unicode text</div>
+<a  href="label">label</a> (one, optional), <a  href="para">para</a>, <a  href="term">term</a>, <a  href="cite">cite</a>, <a  href="cite-title">cite-title</a>, <a  href="foreign">foreign</a>, <a  href="emphasis">emphasis</a>, <a  href="sub">sub</a>, <a  href="sup">sup</a>, <a  href="code">code</a>, <a  href="preformat">preformat</a>, <a  href="quote">quote</a>, <a  href="note">note</a>, <a  href="list">list</a>, <a  href="media">media</a>, <a  href="footnote">footnote</a>, <a  href="link">link</a>, <a  href="newline">newline</a>, <a  href="space">space</a>, <a  href="definition">definition</a>, <a  href="example">example</a>, <a  href="figure">figure</a>, <a  href="table">table</a>, <a  href="rule">rule</a>, <a  href="equation">equation</a>, <a  href="exercise">exercise</a>, Unicode text</div>
       <h2 class="para-header">
 <span class="title">Parents</span></h2>
-<div class="para" id="cnx_eip_help_parents"><a class="cnxn" href="list">list</a></div>
+<div class="para" id="cnx_eip_help_parents"><a  href="list">list</a></div>
 
 
 
@@ -1015,8 +1015,8 @@
   The <code class="codeline">problem</code> tag is used to present a 
   question or task to the reader. The 
         <code class="codeline">problem</code> and optional 
-        <a href="solution" class="cnxn">solution</a> tags appear inside the 
-        <a href="exercise" class="cnxn">exercise</a> tag to present a question or task and an 
+        <a href="solution" >solution</a> tags appear inside the 
+        <a href="exercise" >exercise</a> tag to present a question or task and an 
   answer, respectively, to the reader. 
       </div>
       <div class="example" id="cnx_eip_help_example">
@@ -1086,11 +1086,11 @@
       <h2 class="para-header">
 <strong class="title">Children</strong></h2>
 <div class="para" id="cnx_eip_help_children">
-<a class="cnxn" href="label">label</a> (one, optional), <a class="cnxn" href="title">title</a> (one, optional), <a class="cnxn" href="section">section</a>, <a class="cnxn" href="definition">definition</a>, <a class="cnxn" href="example">example</a>, <a class="cnxn" href="figure">figure</a>, <a class="cnxn" href="code">code</a>, <a class="cnxn" href="preformat">preformat</a>, <a class="cnxn" href="quote">quote</a>, <a class="cnxn" href="note">note</a>, <a class="cnxn" href="media">media</a>, <a class="cnxn" href="list">list</a>, <a class="cnxn" href="table">table</a>, <a class="cnxn" href="rule">rule</a>, <a class="cnxn" href="equation">equation</a>, <a class="cnxn" href="exercise">exercise</a>, <a class="cnxn" href="para">para</a>
+<a  href="label">label</a> (one, optional), <a  href="title">title</a> (one, optional), <a  href="section">section</a>, <a  href="definition">definition</a>, <a  href="example">example</a>, <a  href="figure">figure</a>, <a  href="code">code</a>, <a  href="preformat">preformat</a>, <a  href="quote">quote</a>, <a  href="note">note</a>, <a  href="media">media</a>, <a  href="list">list</a>, <a  href="table">table</a>, <a  href="rule">rule</a>, <a  href="equation">equation</a>, <a  href="exercise">exercise</a>, <a  href="para">para</a>
 </div>
       <h2 class="para-header">
 <span class="title">Parents</span></h2>
-<div class="para" id="cnx_eip_help_parents"><a class="cnxn" href="exercise">exercise</a></div>
+<div class="para" id="cnx_eip_help_parents"><a  href="exercise">exercise</a></div>
 
 
 
@@ -1106,8 +1106,8 @@
       
   The <code class="codeline">solution</code> tag is used to reveal the 
   answer to a question presented to the reader. The 
-        <a href="problem" class="cnxn">problem</a> and optional 
-        <code class="codeline">solution</code> tags appear inside the <a href="exercise" class="cnxn">exercise</a> 
+        <a href="problem" >problem</a> and optional 
+        <code class="codeline">solution</code> tags appear inside the <a href="exercise" >exercise</a> 
   tag to present a question or task and an answer, respectively, 
   to the reader. 
       </div>
@@ -1167,14 +1167,14 @@
       
           Determines where the solution will be placed relative to other content in the PDF version of the document.  Setting the 
           "print-placement" value on <code class="codeline">solution</code> can be useful for overriding the value of "print-placement" set 
-          in <a href="exercise" class="cnxn">exercise</a> if the exercise has more than one <code class="codeline">solution</code>.
+          in <a href="exercise" >exercise</a> if the exercise has more than one <code class="codeline">solution</code>.
           <div><i>Possible values:</i></div>
 <div class="list"><ul class="bullet">
             <li class="item">end - When viewing the PDF version of the content, the exercise will
               be moved to the end of the chapter (default, except for an <code class="codeline">exercise</code> contained in an   
-              <a href="example" class="cnxn">example</a>).</li>
+              <a href="example" >example</a>).</li>
             <li class="item">here - The exercise will be displayed inline with the rest of the text (default for an exercise 
-              contained in an <a href="example" class="cnxn">example</a>).</li>
+              contained in an <a href="example" >example</a>).</li>
           </ul></div>
         </li>
 <li class="item">
@@ -1193,11 +1193,11 @@
       <h2 class="para-header">
 <strong class="title">Children</strong></h2>
 <div class="para" id="cnx_eip_help_children">
-<a class="cnxn" href="label">label</a> (one, optional), <a class="cnxn" href="title">title</a> (one, optional), <a class="cnxn" href="section">section</a>, <a class="cnxn" href="definition">definition</a>, <a class="cnxn" href="example">example</a>, <a class="cnxn" href="figure">figure</a>, <a class="cnxn" href="code">code</a>, <a class="cnxn" href="preformat">preformat</a>, <a class="cnxn" href="quote">quote</a>, <a class="cnxn" href="note">note</a>, <a class="cnxn" href="media">media</a>, <a class="cnxn" href="list">list</a>, <a class="cnxn" href="table">table</a>, <a class="cnxn" href="rule">rule</a>, <a class="cnxn" href="equation">equation</a>, <a class="cnxn" href="exercise">exercise</a>, <a class="cnxn" href="para">para</a>
+<a  href="label">label</a> (one, optional), <a  href="title">title</a> (one, optional), <a  href="section">section</a>, <a  href="definition">definition</a>, <a  href="example">example</a>, <a  href="figure">figure</a>, <a  href="code">code</a>, <a  href="preformat">preformat</a>, <a  href="quote">quote</a>, <a  href="note">note</a>, <a  href="media">media</a>, <a  href="list">list</a>, <a  href="table">table</a>, <a  href="rule">rule</a>, <a  href="equation">equation</a>, <a  href="exercise">exercise</a>, <a  href="para">para</a>
 </div>
       <h2 class="para-header">
 <span class="title">Parents</span></h2>
-<div class="para" id="cnx_eip_help_parents"><a class="cnxn" href="exercise">exercise</a></div>
+<div class="para" id="cnx_eip_help_parents"><a  href="exercise">exercise</a></div>
 
 
 
@@ -1300,10 +1300,10 @@
       <h2 class="para-header">
 <strong class="title">Children</strong></h2>
 <div class="para" id="cnx_eip_help_children">
-<a class="cnxn" href="label">label</a> (one, optional), <a class="cnxn" href="title">title</a> (one, optional), <a class="cnxn" href="para">para</a>, <a class="cnxn" href="term">term</a>, <a class="cnxn" href="cite-title">cite-title</a>, <a class="cnxn" href="cite">cite</a>, <a class="cnxn" href="foreign">foreign</a>, <a class="cnxn" href="emphasis">emphasis</a>, <a class="cnxn" href="sub">sub</a>, <a class="cnxn" href="sup">sup</a>, <a class="cnxn" href="code">code</a>, <a class="cnxn" href="preformat">preformat</a>, <a class="cnxn" href="quote">quote</a>, <a class="cnxn" href="note">note</a>, <a class="cnxn" href="list">list</a>, <a class="cnxn" href="media">media</a>, <a class="cnxn" href="footnote">footnote</a>, <a class="cnxn" href="newline">newline</a>, <a class="cnxn" href="link">link</a>, <a class="cnxn" href="space">space</a>, <a class="cnxn" href="definition">definition</a>, <a class="cnxn" href="example">example</a>, <a class="cnxn" href="figure">figure</a>, <a class="cnxn" href="table">table</a>, <a class="cnxn" href="rule">rule</a>, <a class="cnxn" href="equation">equation</a>, <a class="cnxn" href="exercise">exercise</a>, Unicode text</div>
+<a  href="label">label</a> (one, optional), <a  href="title">title</a> (one, optional), <a  href="para">para</a>, <a  href="term">term</a>, <a  href="cite-title">cite-title</a>, <a  href="cite">cite</a>, <a  href="foreign">foreign</a>, <a  href="emphasis">emphasis</a>, <a  href="sub">sub</a>, <a  href="sup">sup</a>, <a  href="code">code</a>, <a  href="preformat">preformat</a>, <a  href="quote">quote</a>, <a  href="note">note</a>, <a  href="list">list</a>, <a  href="media">media</a>, <a  href="footnote">footnote</a>, <a  href="newline">newline</a>, <a  href="link">link</a>, <a  href="space">space</a>, <a  href="definition">definition</a>, <a  href="example">example</a>, <a  href="figure">figure</a>, <a  href="table">table</a>, <a  href="rule">rule</a>, <a  href="equation">equation</a>, <a  href="exercise">exercise</a>, Unicode text</div>
       <h2 class="para-header">
 <span class="title">Parents</span></h2>
-<div class="para" id="cnx_eip_help_parents"><a class="cnxn" href="exercise">exercise</a></div>
+<div class="para" id="cnx_eip_help_parents"><a  href="exercise">exercise</a></div>
 
 
 
@@ -2866,7 +2866,7 @@
           </h1></div>
       
   The <code class="codeline">entry</code> tag identifies a table cell in a 
-        <a href="row" class="cnxn">row</a>.
+        <a href="row" >row</a>.
       </div>
       <div class="example" id="cnx_eip_help_example">
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
@@ -2987,53 +2987,53 @@
 <li class="item">
 <b>colname</b> <i>(optional)</i>: 
       
-    Name referring to the "colname" attribute in the corresponding <a href="colspec" class="cnxn">colspec</a> for the <code class="codeline">entry</code>'s column.
+    Name referring to the "colname" attribute in the corresponding <a href="colspec" >colspec</a> for the <code class="codeline">entry</code>'s column.
         </li>
 <li class="item">
 <b>spanname</b> <i>(optional)</i>: 
       
-    Name of horizontal spanning of columns.  Must correspond to the value of a "spanname" attribute in the <a href="spanspec" class="cnxn">spanspec</a> of an 
-    ancestor <a href="entrytbl" class="cnxn">entrytbl</a> or <a href="tgroup" class="cnxn">tgroup</a>.
+    Name of horizontal spanning of columns.  Must correspond to the value of a "spanname" attribute in the <a href="spanspec" >spanspec</a> of an 
+    ancestor <a href="entrytbl" >entrytbl</a> or <a href="tgroup" >tgroup</a>.
         </li>
 <li class="item">
 <b>namest</b> <i>(optional)</i>: 
       
     Name of the furthest left column in a horizontal spanning of columns.  Must correspond to the value of a "colname" attribute in 
-    the <a href="colspec" class="cnxn">colspec</a> of an ancestor <a href="entrytbl" class="cnxn">entrytbl</a> or <a href="tgroup" class="cnxn">tgroup</a>.
+    the <a href="colspec" >colspec</a> of an ancestor <a href="entrytbl" >entrytbl</a> or <a href="tgroup" >tgroup</a>.
         </li>
 <li class="item">
 <b>nameend</b> <i>(optional)</i>: 
       
     Name of the furthest right column in a horizontal spanning of columns.  Must correspond to the value of a "colname" attribute in 
-    the <a href="colspec" class="cnxn">colspec</a> of an ancestor <a href="entrytbl" class="cnxn">entrytbl</a> or <a href="tgroup" class="cnxn">tgroup</a>.
+    the <a href="colspec" >colspec</a> of an ancestor <a href="entrytbl" >entrytbl</a> or <a href="tgroup" >tgroup</a>.
         </li>
 <li class="item">
 <b>colsep</b> <i>(optional)</i>: 
       
-    Sets whether the internal column rulings are displayed or not (ignored for the rightmost column of a <a href="table" class="cnxn">table</a>, where the 
-    "frame" value applies, and for the rightmost column of an <a href="entrytbl" class="cnxn">entrytbl</a>, where the <a href="entrytbl" class="cnxn">entrytbl</a>'s 
+    Sets whether the internal column rulings are displayed or not (ignored for the rightmost column of a <a href="table" >table</a>, where the 
+    "frame" value applies, and for the rightmost column of an <a href="entrytbl" >entrytbl</a>, where the <a href="entrytbl" >entrytbl</a>'s 
     "colsep" value applies).
           <div><i>Possible values:</i></div>
 <div class="list"><ul class="bullet">
             <li class="item">0 - Do not display column rulings.</li>
             <li class="item">any positive integer - Display column rulings.</li>
           </ul></div>
-    Default is implied from the nearest ancestor with a declared or implied "colsep" value (<a href="spanspec" class="cnxn">spanspec</a> specified by the 
-    "spanname" attribute, <a href="colspec" class="cnxn">colspec</a>, <a href="entrytbl" class="cnxn">entrytbl</a>, or <a href="tgroup" class="cnxn">tgroup</a>).
+    Default is implied from the nearest ancestor with a declared or implied "colsep" value (<a href="spanspec" >spanspec</a> specified by the 
+    "spanname" attribute, <a href="colspec" >colspec</a>, <a href="entrytbl" >entrytbl</a>, or <a href="tgroup" >tgroup</a>).
         </li>
 <li class="item">
 <b>rowsep</b> <i>(optional)</i>: 
       
-    Sets whether the internal row rulings are displayed or not (ignored for the last <a href="row" class="cnxn">row</a> of the <a href="table" class="cnxn">table</a>, where 
-    the "frame" value applies, and for the last <a href="row" class="cnxn">row</a> of an <a href="entrytbl" class="cnxn">entrytbl</a>, where the <a href="entrytbl" class="cnxn">entrytbl</a>'s 
+    Sets whether the internal row rulings are displayed or not (ignored for the last <a href="row" >row</a> of the <a href="table" >table</a>, where 
+    the "frame" value applies, and for the last <a href="row" >row</a> of an <a href="entrytbl" >entrytbl</a>, where the <a href="entrytbl" >entrytbl</a>'s 
     "rowsep" value applies).
           <div><i>Possible values:</i></div>
 <div class="list"><ul class="bullet">
             <li class="item">0 - Do not display row rulings.</li>
             <li class="item">any positive integer - Display row rulings.</li>
           </ul></div>
-    Default is implied from the nearest ancestor with a declared or implied "rowsep" value (<a href="row" class="cnxn">row</a>, <a href="spanspec" class="cnxn">spanspec</a> 
-    specified by the "spanname" attribute, <a href="colspec" class="cnxn">colspec</a>, <a href="entrytbl" class="cnxn">entrytbl</a>, or <a href="tgroup" class="cnxn">tgroup</a>).
+    Default is implied from the nearest ancestor with a declared or implied "rowsep" value (<a href="row" >row</a>, <a href="spanspec" >spanspec</a> 
+    specified by the "spanname" attribute, <a href="colspec" >colspec</a>, <a href="entrytbl" >entrytbl</a>, or <a href="tgroup" >tgroup</a>).
         </li>
 <li class="item">
 <b>align</b> <i>(optional)</i>: 
@@ -3047,35 +3047,35 @@
             <li class="item">justify - Right and left aligned.</li>
             <li class="item">char - Aligns to the leftmost occurrence of the value of the char attribute.</li>
           </ul></div>
-    Default is implied from the nearest ancestor with a declared or implied "align" value (<a href="spanspec" class="cnxn">spanspec</a> specified by the 
-    "spanname" attribute, <a href="colspec" class="cnxn">colspec</a>, <a href="entrytbl" class="cnxn">entrytbl</a>, or <a href="tgroup" class="cnxn">tgroup</a>).
+    Default is implied from the nearest ancestor with a declared or implied "align" value (<a href="spanspec" >spanspec</a> specified by the 
+    "spanname" attribute, <a href="colspec" >colspec</a>, <a href="entrytbl" >entrytbl</a>, or <a href="tgroup" >tgroup</a>).
         </li>
 <li class="item">
 <b>char</b> <i>(optional)</i>: 
       
     The character used in the align attribute.  
-    Default is implied from the nearest ancestor with a declared or implied "char" value (<a href="spanspec" class="cnxn">spanspec</a> specified by the 
-    "spanname" attribute, <a href="colspec" class="cnxn">colspec</a>, <a href="entrytbl" class="cnxn">entrytbl</a>, or <a href="tgroup" class="cnxn">tgroup</a>).
+    Default is implied from the nearest ancestor with a declared or implied "char" value (<a href="spanspec" >spanspec</a> specified by the 
+    "spanname" attribute, <a href="colspec" >colspec</a>, <a href="entrytbl" >entrytbl</a>, or <a href="tgroup" >tgroup</a>).
         </li>
 <li class="item">
 <b>charoff</b> <i>(optional)</i>: 
       
     The pertcentage of the column width to the left of the char 
     used in the align attribute.  
-    Default is implied from the nearest ancestor with a declared or implied "charoff" value (<a href="spanspec" class="cnxn">spanspec</a> specified by the 
-    "spanname" attribute, <a href="colspec" class="cnxn">colspec</a>, <a href="entrytbl" class="cnxn">entrytbl</a>, or <a href="tgroup" class="cnxn">tgroup</a>).
+    Default is implied from the nearest ancestor with a declared or implied "charoff" value (<a href="spanspec" >spanspec</a> specified by the 
+    "spanname" attribute, <a href="colspec" >colspec</a>, <a href="entrytbl" >entrytbl</a>, or <a href="tgroup" >tgroup</a>).
         </li>
 <li class="item">
 <b>valign</b> <i>(optional)</i>: 
       
-          Vertical position of the text within the <a href="entry" class="cnxn">entry</a>.
+          Vertical position of the text within the <a href="entry" >entry</a>.
           <div><i>Possible values:</i></div>
 <div class="list"><ul class="bullet">
             <li class="item">top</li>
             <li class="item">middle</li>
             <li class="item">bottom</li>
           </ul></div>
-    Default is implied from the nearest ancestor with a declared or implied "valign" value (<a href="row" class="cnxn">row</a>).
+    Default is implied from the nearest ancestor with a declared or implied "valign" value (<a href="row" >row</a>).
         </li>
 <li class="item">
 <b>id</b> <i>(optional)</i>: 
@@ -3087,10 +3087,10 @@
       <h2 class="para-header">
 <strong class="title">Children</strong></h2>
 <div class="para" id="cnx_eip_help_children">
-<a class="cnxn" href="para">para</a>, <a class="cnxn" href="term">term</a>, <a class="cnxn" href="cite-title">cite-title</a>, <a class="cnxn" href="cite">cite</a>, <a class="cnxn" href="foreign">foreign</a>, <a class="cnxn" href="emphasis">emphasis</a>, <a class="cnxn" href="sub">sub</a>, <a class="cnxn" href="sup">sup</a>, <a class="cnxn" href="code">code</a>, <a class="cnxn" href="preformat">preformat</a>, <a class="cnxn" href="quote">quote</a>, <a class="cnxn" href="note">note</a>, <a class="cnxn" href="list">list</a>, <a class="cnxn" href="media">media</a>, <a class="cnxn" href="footnote">footnote</a>, <a class="cnxn" href="link">link</a>, <a class="cnxn" href="newline">newline</a>, <a class="cnxn" href="space">space</a>, <a class="cnxn" href="definition">definition</a>, <a class="cnxn" href="example">example</a>, <a class="cnxn" href="figure">figure</a>, <a class="cnxn" href="table">table</a>, <a class="cnxn" href="rule">rule</a>, <a class="cnxn" href="equation">equation</a>, <a class="cnxn" href="exercise">exercise</a>, Unicode text</div>
+<a  href="para">para</a>, <a  href="term">term</a>, <a  href="cite-title">cite-title</a>, <a  href="cite">cite</a>, <a  href="foreign">foreign</a>, <a  href="emphasis">emphasis</a>, <a  href="sub">sub</a>, <a  href="sup">sup</a>, <a  href="code">code</a>, <a  href="preformat">preformat</a>, <a  href="quote">quote</a>, <a  href="note">note</a>, <a  href="list">list</a>, <a  href="media">media</a>, <a  href="footnote">footnote</a>, <a  href="link">link</a>, <a  href="newline">newline</a>, <a  href="space">space</a>, <a  href="definition">definition</a>, <a  href="example">example</a>, <a  href="figure">figure</a>, <a  href="table">table</a>, <a  href="rule">rule</a>, <a  href="equation">equation</a>, <a  href="exercise">exercise</a>, Unicode text</div>
       <h2 class="para-header">
 <span class="title">Parents</span></h2>
-<div class="para" id="cnx_eip_help_parents"><a class="cnxn" href="row">row</a></div>
+<div class="para" id="cnx_eip_help_parents"><a  href="row">row</a></div>
 
 
 
@@ -3207,7 +3207,7 @@
           </h1></div>
       
   The <code class="codeline">statement</code> tag is used inside the 
-        <a href="rule" class="cnxn">rule</a> tag to write a definition or description of 
+        <a href="rule" >rule</a> tag to write a definition or description of 
   the rule in which it is placed.
       </div>
       <div class="example" id="cnx_eip_help_example">
@@ -3258,11 +3258,11 @@
       <h2 class="para-header">
 <strong class="title">Children</strong></h2>
 <div class="para" id="cnx_eip_help_children">
-<a class="cnxn" href="label">label</a> (one, optional), <a class="cnxn" href="title">title</a> (one, optional), <a class="cnxn" href="section">section</a>, <a class="cnxn" href="definition">definition</a>, <a class="cnxn" href="example">example</a>, <a class="cnxn" href="figure">figure</a>, <a class="cnxn" href="code">code</a>, <a class="cnxn" href="preformat">preformat</a>, <a class="cnxn" href="quote">quote</a>, <a class="cnxn" href="note">note</a>, <a class="cnxn" href="media">media</a>, <a class="cnxn" href="list">list</a>, <a class="cnxn" href="table">table</a>, <a class="cnxn" href="rule">rule</a>, <a class="cnxn" href="equation">equation</a>, <a class="cnxn" href="exercise">exercise</a>, <a class="cnxn" href="para">para</a>
+<a  href="label">label</a> (one, optional), <a  href="title">title</a> (one, optional), <a  href="section">section</a>, <a  href="definition">definition</a>, <a  href="example">example</a>, <a  href="figure">figure</a>, <a  href="code">code</a>, <a  href="preformat">preformat</a>, <a  href="quote">quote</a>, <a  href="note">note</a>, <a  href="media">media</a>, <a  href="list">list</a>, <a  href="table">table</a>, <a  href="rule">rule</a>, <a  href="equation">equation</a>, <a  href="exercise">exercise</a>, <a  href="para">para</a>
 </div>
       <h2 class="para-header">
 <span class="title">Parents</span></h2>
-<div class="para" id="cnx_eip_help_parents"><a class="cnxn" href="rule">rule</a></div>
+<div class="para" id="cnx_eip_help_parents"><a  href="rule">rule</a></div>
 
 
 
@@ -3274,9 +3274,9 @@
       <h2 class="para-header"><strong class="name">Description</strong></h2>
 <div class="para" id="cnx_eip_help_description">
   The <code class="codeline">proof</code> tag is used to present the 
-  proof or explanation of a <a href="rule" class="cnxn">rule</a>.  The 
-        <a href="statement" class="cnxn">statement</a> and <code class="codeline">proof</code> tags 
-  appear inside the <a href="rule" class="cnxn">rule</a> tag to state a rule and to 
+  proof or explanation of a <a href="rule" >rule</a>.  The 
+        <a href="statement" >statement</a> and <code class="codeline">proof</code> tags 
+  appear inside the <a href="rule" >rule</a> tag to state a rule and to 
   present the proof of the rule.
       </div>
       <div class="example" id="cnx_eip_help_example">
@@ -3343,12 +3343,12 @@
 <strong class="title">Children</strong>
 </h2>
 <div class="para" id="cnx_eip_help_children">
-<a class="cnxn" href="label">label</a> (one, optional), <a class="cnxn" href="title">title</a> (one, optional), <a class="cnxn" href="section">section</a>, <a class="cnxn" href="definition">definition</a>, <a class="cnxn" href="example">example</a>, <a class="cnxn" href="figure">figure</a>, <a class="cnxn" href="code">code</a>, <a class="cnxn" href="preformat">preformat</a>, <a class="cnxn" href="quote">quote</a>, <a class="cnxn" href="note">note</a>, <a class="cnxn" href="media">media</a>, <a class="cnxn" href="list">list</a>, <a class="cnxn" href="table">table</a>, <a class="cnxn" href="rule">rule</a>, <a class="cnxn" href="equation">equation</a>, <a class="cnxn" href="exercise">exercise</a>, <a class="cnxn" href="para">para</a>
+<a  href="label">label</a> (one, optional), <a  href="title">title</a> (one, optional), <a  href="section">section</a>, <a  href="definition">definition</a>, <a  href="example">example</a>, <a  href="figure">figure</a>, <a  href="code">code</a>, <a  href="preformat">preformat</a>, <a  href="quote">quote</a>, <a  href="note">note</a>, <a  href="media">media</a>, <a  href="list">list</a>, <a  href="table">table</a>, <a  href="rule">rule</a>, <a  href="equation">equation</a>, <a  href="exercise">exercise</a>, <a  href="para">para</a>
 </div>
       <h2 class="para-header">
 <span class="title">Parents</span>
 </h2>
-<div class="para" id="cnx_eip_help_parents"><a class="cnxn" href="rule">rule</a></div>
+<div class="para" id="cnx_eip_help_parents"><a  href="rule">rule</a></div>
 
 
 
@@ -3465,8 +3465,8 @@
           </h1></div>
       
   The <code class="codeline">meaning</code> tag is used to give the 
-  meaning of the <a href="term" class="cnxn">term</a> being defined in a 
-        <a href="definition" class="cnxn">definition</a> tag. Each term can have multiple 
+  meaning of the <a href="term" >term</a> being defined in a 
+        <a href="definition" >definition</a> tag. Each term can have multiple 
   definitions and therefore multiple 
         <code class="codeline">meaning</code> tags.
       </div>
@@ -3536,10 +3536,10 @@
       <h2 class="para-header">
 <strong class="title">Children</strong></h2>
 <div class="para" id="cnx_eip_help_children">
-<a class="cnxn" href="title">title</a> (one, optional), <a class="cnxn" href="para">para</a>, <a class="cnxn" href="cite">cite</a>, <a class="cnxn" href="cite-title">cite-title</a>, <a class="cnxn" href="foreign">foreign</a>, <a class="cnxn" href="emphasis">emphasis</a>, <a class="cnxn" href="sub">sub</a>, <a class="cnxn" href="sup">sup</a>, <a class="cnxn" href="code">code</a>, <a class="cnxn" href="preformat">preformat</a>, <a class="cnxn" href="quote">quote</a>, <a class="cnxn" href="note">note</a>, <a class="cnxn" href="list">list</a>, <a class="cnxn" href="media">media</a>, <a class="cnxn" href="footnote">footnote</a>, <a class="cnxn" href="link">link</a>, <a class="cnxn" href="newline">newline</a>, <a class="cnxn" href="space">space</a>, <a class="cnxn" href="definition">definition</a>, <a class="cnxn" href="example">example</a>, <a class="cnxn" href="figure">figure</a>, <a class="cnxn" href="table">table</a>, <a class="cnxn" href="rule">rule</a>, <a class="cnxn" href="equation">equation</a>, <a class="cnxn" href="exercise">exercise</a>, <a class="cnxn" href="term">term</a>, Unicode text</div>
+<a  href="title">title</a> (one, optional), <a  href="para">para</a>, <a  href="cite">cite</a>, <a  href="cite-title">cite-title</a>, <a  href="foreign">foreign</a>, <a  href="emphasis">emphasis</a>, <a  href="sub">sub</a>, <a  href="sup">sup</a>, <a  href="code">code</a>, <a  href="preformat">preformat</a>, <a  href="quote">quote</a>, <a  href="note">note</a>, <a  href="list">list</a>, <a  href="media">media</a>, <a  href="footnote">footnote</a>, <a  href="link">link</a>, <a  href="newline">newline</a>, <a  href="space">space</a>, <a  href="definition">definition</a>, <a  href="example">example</a>, <a  href="figure">figure</a>, <a  href="table">table</a>, <a  href="rule">rule</a>, <a  href="equation">equation</a>, <a  href="exercise">exercise</a>, <a  href="term">term</a>, Unicode text</div>
       <h2 class="para-header">
 <span class="title">Parents</span></h2>
-<div class="para" id="cnx_eip_help_parents"><a class="cnxn" href="definition">definition</a></div>
+<div class="para" id="cnx_eip_help_parents"><a  href="definition">definition</a></div>
 
 
 
@@ -3612,7 +3612,7 @@
       <h2 class="para-header">
 <strong class="title">Children</strong></h2>
 <div class="para" id="cnx_eip_help_children">
-<a class="cnxn" href="definition">definition</a> (one or more)</div>
+<a  href="definition">definition</a> (one or more)</div>
       <h2 class="para-header">
 <span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents">document</div>
@@ -3682,11 +3682,11 @@
       <h2 class="para-header">
 <strong class="title">Children</strong></h2>
 <div class="para" id="cnx_eip_help_children">
-<a class="cnxn" href="label">label</a> (one, optional), <a class="cnxn" href="term">term</a> (one or more)</div>
+<a  href="label">label</a> (one, optional), <a  href="term">term</a> (one or more)</div>
       <h2 class="para-header">
 <span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents">
-<a class="cnxn" href="definition">definition</a> (only one seealso tag may appear inside a definition tag)</div>
+<a  href="definition">definition</a> (only one seealso tag may appear inside a definition tag)</div>
 
 
 
@@ -3941,11 +3941,11 @@
           </h1></div>
       
       The <code class="codeline">caption</code> tag is only used to provide a 
-      caption for a <a href="figure" class="cnxn">figure</a>, <a href="subfigure" class="cnxn">subfigure</a>, or a 
-        <a href="table" class="cnxn">table</a>.  You can enter a somewhat lengthy 
+      caption for a <a href="figure" >figure</a>, <a href="subfigure" >subfigure</a>, or a 
+        <a href="table" >table</a>.  You can enter a somewhat lengthy 
         description of the figure with the 
         <code class="codeline">caption</code> tag. In contrast, using the 
-        <a href="title" class="cnxn">title</a> tag you can enter only a brief title or label 
+        <a href="title" >title</a> tag you can enter only a brief title or label 
         that appears above a figure.
       </div>
       <div class="example" id="cnx_eip_help_example">
@@ -3989,11 +3989,11 @@
       <h2 class="para-header">
 <strong class="title">Children</strong></h2>
 <div class="para" id="cnx_eip_help_children">
-<a class="cnxn" href="term">term</a>, <a class="cnxn" href="cite">cite</a>, <a class="cnxn" href="cite-title">cite-title</a>, <a class="cnxn" href="foreign">foreign</a>, <a class="cnxn" href="emphasis">emphasis</a>, <a class="cnxn" href="sub">sub</a>, <a class="cnxn" href="sup">sup</a>, <a class="cnxn" href="code">code</a>, <a class="cnxn" href="preformat">preformat</a>, <a class="cnxn" href="quote">quote</a>, <a class="cnxn" href="note">note</a>, <a class="cnxn" href="list">list</a>, <a class="cnxn" href="media">media</a>, <a class="cnxn" href="footnote">footnote</a>, <a class="cnxn" href="link">link</a>, <a class="cnxn" href="newline">newline</a>, <a class="cnxn" href="space">space</a>, Unicode text</div>
+<a  href="term">term</a>, <a  href="cite">cite</a>, <a  href="cite-title">cite-title</a>, <a  href="foreign">foreign</a>, <a  href="emphasis">emphasis</a>, <a  href="sub">sub</a>, <a  href="sup">sup</a>, <a  href="code">code</a>, <a  href="preformat">preformat</a>, <a  href="quote">quote</a>, <a  href="note">note</a>, <a  href="list">list</a>, <a  href="media">media</a>, <a  href="footnote">footnote</a>, <a  href="link">link</a>, <a  href="newline">newline</a>, <a  href="space">space</a>, Unicode text</div>
       <h2 class="para-header">
 <span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents">
-<a class="cnxn" href="figure">figure</a>, <a class="cnxn" href="subfigure">subfigure</a>, <a class="cnxn" href="table">table</a>, <a class="cnxn" href="code">code</a>
+<a  href="figure">figure</a>, <a  href="subfigure">subfigure</a>, <a  href="table">table</a>, <a  href="code">code</a>
 </div>
 
 
@@ -4010,11 +4010,11 @@
       
   The <code class="codeline">subfigure</code> tag is used when you want 
   to include multiple figures, tables, or blocks of code within a 
-  single <a href="figure" class="cnxn">figure</a> tag. You should use the 
+  single <a href="figure" >figure</a> tag. You should use the 
         <code class="codeline">subfigure</code> tag only if the subfigures are 
   related and you want to display them together. The 
         <code class="codeline">subfigure</code> tag is similar to the 
-        <a href="figure" class="cnxn">figure</a> tag, except that it cannot contain another 
+        <a href="figure" >figure</a> tag, except that it cannot contain another 
         <code class="codeline">subfigure</code> tag.
       </div>
       <div class="example" id="cnx_eip_help_example">
@@ -4065,7 +4065,7 @@
       
           Defines the type of subfigure in order to give specialized control over numbering.
           Subfigures of the same type are numbered in series (i.e., Figure 1(a), Figure 1(b)...).
-          Type can be used in conjunction with <a href="label" class="cnxn">label</a> so that subfigures of each
+          Type can be used in conjunction with <a href="label" >label</a> so that subfigures of each
           user-defined type appear with their own label. Type can be any user-defined value 
           that reflects the purpose of the subfigure.
         </li>
@@ -4080,19 +4080,19 @@
 <strong class="title">Children</strong></h2>
 <div class="para" id="cnx_eip_help_children">
           First, <code class="codeline">subfigure</code> may contain an optional 
-          <a href="label" class="cnxn">label</a> tag, followed by an optional <a href="title" class="cnxn">title</a> tag.
+          <a href="label" >label</a> tag, followed by an optional <a href="title" >title</a> tag.
         Next, it must contain:
           <ul>
-            <li> One <a href="media" class="cnxn">media</a> tag, - OR -</li>
-            <li> One <a href="table" class="cnxn">table</a> tag, - OR - </li>
-            <li> One <a href="code" class="cnxn">code</a> tag.   </li>
+            <li> One <a href="media" >media</a> tag, - OR -</li>
+            <li> One <a href="table" >table</a> tag, - OR - </li>
+            <li> One <a href="code" >code</a> tag.   </li>
           </ul>
         Finally, <code class="codeline">figure</code> may contain an 
-        optional <a href="caption" class="cnxn">caption</a> tag.
+        optional <a href="caption" >caption</a> tag.
         </div>
       <h2 class="para-header">
 <span class="title">Parents</span></h2>
-<div class="para" id="cnx_eip_help_parents"><a class="cnxn" href="figure">figure</a></div>
+<div class="para" id="cnx_eip_help_parents"><a  href="figure">figure</a></div>
 
 
 
@@ -4302,7 +4302,7 @@ Roses are red
       <h2 class="para-header">
 <span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents">
-<a class="cnxn" href="preformat">preformat</a>, <a class="cnxn" href="para">para</a>, <a class="cnxn" href="title">title</a>, <a class="cnxn" href="label">label</a>, <a class="cnxn" href="cite">cite</a>, <a class="cnxn" href="cite-title">cite-title</a>, <a class="cnxn" href="link">link</a>, <a class="cnxn" href="emphasis">emphasis</a>, <a class="cnxn" href="term">term</a>, <a class="cnxn" href="sub">sub</a>, <a class="cnxn" href="sup">sup</a>, <a class="cnxn" href="quote">quote</a>, <a class="cnxn" href="foreign">foreign</a>, <a class="cnxn" href="footnote">footnote</a>, <a class="cnxn" href="note">note</a>, <a class="cnxn" href="item">item</a>, <a class="cnxn" href="code">code</a>, <a class="cnxn" href="caption">caption</a>, <a class="cnxn" href="commentary">commentary</a>, <a class="cnxn" href="meaning">meaning</a>, <a class="cnxn" href="entry">entry</a>
+<a  href="preformat">preformat</a>, <a  href="para">para</a>, <a  href="title">title</a>, <a  href="label">label</a>, <a  href="cite">cite</a>, <a  href="cite-title">cite-title</a>, <a  href="link">link</a>, <a  href="emphasis">emphasis</a>, <a  href="term">term</a>, <a  href="sub">sub</a>, <a  href="sup">sup</a>, <a  href="quote">quote</a>, <a  href="foreign">foreign</a>, <a  href="footnote">footnote</a>, <a  href="note">note</a>, <a  href="item">item</a>, <a  href="code">code</a>, <a  href="caption">caption</a>, <a  href="commentary">commentary</a>, <a  href="meaning">meaning</a>, <a  href="entry">entry</a>
 </div>
 
 
@@ -4321,7 +4321,7 @@ Roses are red
             &lt;space&gt; tag
           </h1></div>
       
-      The <code class="codeline">space</code> tag is used to create inline space within other elements, such as <a href="para" class="cnxn">para</a>.
+      The <code class="codeline">space</code> tag is used to create inline space within other elements, such as <a href="para" >para</a>.
       </div>
       <div class="example" id="cnx_eip_help_example">
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
@@ -4412,7 +4412,7 @@ Roses are red
       <h2 class="para-header">
 <span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents">
-<a class="cnxn" href="preformat">preformat</a>, <a class="cnxn" href="para">para</a>, <a class="cnxn" href="title">title</a>, <a class="cnxn" href="label">label</a>, <a class="cnxn" href="cite">cite</a>, <a class="cnxn" href="cite-title">cite-title</a>, <a class="cnxn" href="link">link</a>, <a class="cnxn" href="emphasis">emphasis</a>, <a class="cnxn" href="term">term</a>, <a class="cnxn" href="sub">sub</a>, <a class="cnxn" href="sup">sup</a>, <a class="cnxn" href="quote">quote</a>, <a class="cnxn" href="foreign">foreign</a>, <a class="cnxn" href="footnote">footnote</a>, <a class="cnxn" href="note">note</a>, <a class="cnxn" href="item">item</a>, <a class="cnxn" href="code">code</a>, <a class="cnxn" href="caption">caption</a>, <a class="cnxn" href="commentary">commentary</a>, <a class="cnxn" href="meaning">meaning</a>, <a class="cnxn" href="entry">entry</a>
+<a  href="preformat">preformat</a>, <a  href="para">para</a>, <a  href="title">title</a>, <a  href="label">label</a>, <a  href="cite">cite</a>, <a  href="cite-title">cite-title</a>, <a  href="link">link</a>, <a  href="emphasis">emphasis</a>, <a  href="term">term</a>, <a  href="sub">sub</a>, <a  href="sup">sup</a>, <a  href="quote">quote</a>, <a  href="foreign">foreign</a>, <a  href="footnote">footnote</a>, <a  href="note">note</a>, <a  href="item">item</a>, <a  href="code">code</a>, <a  href="caption">caption</a>, <a  href="commentary">commentary</a>, <a  href="meaning">meaning</a>, <a  href="entry">entry</a>
 </div>
 
 
@@ -4779,11 +4779,11 @@ reference "&amp;amp;". More information can be found on the
       <h2 class="para-header">
 <strong class="title">Children</strong></h2>
 <div class="para" id="cnx_eip_help_children">
-<a class="cnxn" href="param">param</a>, <a class="cnxn" href="term">term</a>, <a class="cnxn" href="cite">cite</a>, <a class="cnxn" href="cite-title">cite-title</a>, <a class="cnxn" href="foreign">foreign</a>, <a class="cnxn" href="emphasis">emphasis</a>, <a class="cnxn" href="sub">sub</a>, <a class="cnxn" href="sup">sup</a>, <a class="cnxn" href="code">code</a>, <a class="cnxn" href="preformat">preformat</a>, <a class="cnxn" href="quote">quote</a>, <a class="cnxn" href="note">note</a>, <a class="cnxn" href="list">list</a>, <a class="cnxn" href="audio">audio</a>, <a class="cnxn" href="flash">flash</a>, <a class="cnxn" href="video">video</a>, <a class="cnxn" href="java-applet">java-applet</a>, <a class="cnxn" href="image">image</a>, <a class="cnxn" href="labview">labview</a>, <a class="cnxn" href="download">download</a>, Unicode text</div>
+<a  href="param">param</a>, <a  href="term">term</a>, <a  href="cite">cite</a>, <a  href="cite-title">cite-title</a>, <a  href="foreign">foreign</a>, <a  href="emphasis">emphasis</a>, <a  href="sub">sub</a>, <a  href="sup">sup</a>, <a  href="code">code</a>, <a  href="preformat">preformat</a>, <a  href="quote">quote</a>, <a  href="note">note</a>, <a  href="list">list</a>, <a  href="audio">audio</a>, <a  href="flash">flash</a>, <a  href="video">video</a>, <a  href="java-applet">java-applet</a>, <a  href="image">image</a>, <a  href="labview">labview</a>, <a  href="download">download</a>, Unicode text</div>
       <h2 class="para-header">
 <span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents">
-<a class="cnxn" href="media">media</a>, <a class="cnxn" href="audio">audio</a>, <a class="cnxn" href="flash">flash</a>, <a class="cnxn" href="video">video</a>, <a class="cnxn" href="java-applet">java-applet</a>, <a class="cnxn" href="image">image</a>, <a class="cnxn" href="labview">labview</a>, <a class="cnxn" href="download">download</a>
+<a  href="media">media</a>, <a  href="audio">audio</a>, <a  href="flash">flash</a>, <a  href="video">video</a>, <a  href="java-applet">java-applet</a>, <a  href="image">image</a>, <a  href="labview">labview</a>, <a  href="download">download</a>
 </div>
 
 
@@ -4936,11 +4936,11 @@ reference "&amp;amp;". More information can be found on the
       <h2 class="para-header">
 <strong class="title">Children</strong></h2>
 <div class="para" id="cnx_eip_help_children">
-<a class="cnxn" href="param">param</a>, <a class="cnxn" href="term">term</a>, <a class="cnxn" href="cite">cite</a>, <a class="cnxn" href="cite-title">cite-title</a>, <a class="cnxn" href="foreign">foreign</a>, <a class="cnxn" href="emphasis">emphasis</a>, <a class="cnxn" href="sub">sub</a>, <a class="cnxn" href="sup">sup</a>, <a class="cnxn" href="code">code</a>, <a class="cnxn" href="preformat">preformat</a>, <a class="cnxn" href="quote">quote</a>, <a class="cnxn" href="note">note</a>, <a class="cnxn" href="list">list</a>, <a class="cnxn" href="audio">audio</a>, <a class="cnxn" href="flash">flash</a>, <a class="cnxn" href="video">video</a>, <a class="cnxn" href="java-applet">java-applet</a>, <a class="cnxn" href="image">image</a>, <a class="cnxn" href="labview">labview</a>, <a class="cnxn" href="download">download</a>, Unicode text</div>
+<a  href="param">param</a>, <a  href="term">term</a>, <a  href="cite">cite</a>, <a  href="cite-title">cite-title</a>, <a  href="foreign">foreign</a>, <a  href="emphasis">emphasis</a>, <a  href="sub">sub</a>, <a  href="sup">sup</a>, <a  href="code">code</a>, <a  href="preformat">preformat</a>, <a  href="quote">quote</a>, <a  href="note">note</a>, <a  href="list">list</a>, <a  href="audio">audio</a>, <a  href="flash">flash</a>, <a  href="video">video</a>, <a  href="java-applet">java-applet</a>, <a  href="image">image</a>, <a  href="labview">labview</a>, <a  href="download">download</a>, Unicode text</div>
       <h2 class="para-header">
 <span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents">
-<a class="cnxn" href="media">media</a>, <a class="cnxn" href="audio">audio</a>, <a class="cnxn" href="flash">flash</a>, <a class="cnxn" href="video">video</a>, <a class="cnxn" href="java-applet">java-applet</a>, <a class="cnxn" href="image">image</a>, <a class="cnxn" href="labview">labview</a>, <a class="cnxn" href="download">download</a>
+<a  href="media">media</a>, <a  href="audio">audio</a>, <a  href="flash">flash</a>, <a  href="video">video</a>, <a  href="java-applet">java-applet</a>, <a  href="image">image</a>, <a  href="labview">labview</a>, <a  href="download">download</a>
 </div>
 
 
@@ -5073,11 +5073,11 @@ reference "&amp;amp;". More information can be found on the
       <h2 class="para-header">
 <strong class="title">Children</strong></h2>
 <div class="para" id="cnx_eip_help_children">
-<a class="cnxn" href="param">param</a>, <a class="cnxn" href="term">term</a>, <a class="cnxn" href="cite">cite</a>, <a class="cnxn" href="cite-title">cite-title</a>, <a class="cnxn" href="foreign">foreign</a>, <a class="cnxn" href="emphasis">emphasis</a>, <a class="cnxn" href="sub">sub</a>, <a class="cnxn" href="sup">sup</a>, <a class="cnxn" href="code">code</a>, <a class="cnxn" href="preformat">preformat</a>, <a class="cnxn" href="quote">quote</a>, <a class="cnxn" href="note">note</a>, <a class="cnxn" href="list">list</a>, <a class="cnxn" href="audio">audio</a>, <a class="cnxn" href="flash">flash</a>, <a class="cnxn" href="video">video</a>, <a class="cnxn" href="java-applet">java-applet</a>, <a class="cnxn" href="image">image</a>, <a class="cnxn" href="labview">labview</a>, <a class="cnxn" href="download">download</a>, Unicode text</div>
+<a  href="param">param</a>, <a  href="term">term</a>, <a  href="cite">cite</a>, <a  href="cite-title">cite-title</a>, <a  href="foreign">foreign</a>, <a  href="emphasis">emphasis</a>, <a  href="sub">sub</a>, <a  href="sup">sup</a>, <a  href="code">code</a>, <a  href="preformat">preformat</a>, <a  href="quote">quote</a>, <a  href="note">note</a>, <a  href="list">list</a>, <a  href="audio">audio</a>, <a  href="flash">flash</a>, <a  href="video">video</a>, <a  href="java-applet">java-applet</a>, <a  href="image">image</a>, <a  href="labview">labview</a>, <a  href="download">download</a>, Unicode text</div>
       <h2 class="para-header">
 <span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents">
-<a class="cnxn" href="media">media</a>, <a class="cnxn" href="audio">audio</a>, <a class="cnxn" href="flash">flash</a>, <a class="cnxn" href="video">video</a>, <a class="cnxn" href="java-applet">java-applet</a>, <a class="cnxn" href="image">image</a>, <a class="cnxn" href="labview">labview</a>, <a class="cnxn" href="download">download</a>
+<a  href="media">media</a>, <a  href="audio">audio</a>, <a  href="flash">flash</a>, <a  href="video">video</a>, <a  href="java-applet">java-applet</a>, <a  href="image">image</a>, <a  href="labview">labview</a>, <a  href="download">download</a>
 </div>
 
 
@@ -5112,7 +5112,7 @@ reference "&amp;amp;". More information can be found on the
           <div class="media labview example">
 <span class="cnx_label">LabVIEW Example:
             </span>
-       (<a class="cnxn" href="http://cnx.org/content/m11601/1.24/common_distributions.viinfo">run</a>) (<a class="cnxn" href="http://cnx.org/content/m11601/1.24/Common_Distributions.vi">source</a>)
+       (<a  href="http://cnx.org/content/m11601/1.24/common_distributions.viinfo">run</a>) (<a  href="http://cnx.org/content/m11601/1.24/Common_Distributions.vi">source</a>)
           </div>
         
       </div>
@@ -5202,11 +5202,11 @@ reference "&amp;amp;". More information can be found on the
       <h2 class="para-header">
 <strong class="title">Children</strong></h2>
 <div class="para" id="cnx_eip_help_children">
-<a class="cnxn" href="param">param</a>, <a class="cnxn" href="term">term</a>, <a class="cnxn" href="cite">cite</a>, <a class="cnxn" href="cite-title">cite-title</a>, <a class="cnxn" href="foreign">foreign</a>, <a class="cnxn" href="emphasis">emphasis</a>, <a class="cnxn" href="sub">sub</a>, <a class="cnxn" href="sup">sup</a>, <a class="cnxn" href="code">code</a>, <a class="cnxn" href="preformat">preformat</a>, <a class="cnxn" href="quote">quote</a>, <a class="cnxn" href="note">note</a>, <a class="cnxn" href="list">list</a>, <a class="cnxn" href="audio">audio</a>, <a class="cnxn" href="flash">flash</a>, <a class="cnxn" href="video">video</a>, <a class="cnxn" href="java-applet">java-applet</a>, <a class="cnxn" href="image">image</a>, <a class="cnxn" href="labview">labview</a>, <a class="cnxn" href="download">download</a>, Unicode text</div>
+<a  href="param">param</a>, <a  href="term">term</a>, <a  href="cite">cite</a>, <a  href="cite-title">cite-title</a>, <a  href="foreign">foreign</a>, <a  href="emphasis">emphasis</a>, <a  href="sub">sub</a>, <a  href="sup">sup</a>, <a  href="code">code</a>, <a  href="preformat">preformat</a>, <a  href="quote">quote</a>, <a  href="note">note</a>, <a  href="list">list</a>, <a  href="audio">audio</a>, <a  href="flash">flash</a>, <a  href="video">video</a>, <a  href="java-applet">java-applet</a>, <a  href="image">image</a>, <a  href="labview">labview</a>, <a  href="download">download</a>, Unicode text</div>
       <h2 class="para-header">
 <span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents">
-<a class="cnxn" href="media">media</a>, <a class="cnxn" href="audio">audio</a>, <a class="cnxn" href="flash">flash</a>, <a class="cnxn" href="video">video</a>, <a class="cnxn" href="java-applet">java-applet</a>, <a class="cnxn" href="image">image</a>, <a class="cnxn" href="labview">labview</a>, <a class="cnxn" href="download">download</a>
+<a  href="media">media</a>, <a  href="audio">audio</a>, <a  href="flash">flash</a>, <a  href="video">video</a>, <a  href="java-applet">java-applet</a>, <a  href="image">image</a>, <a  href="labview">labview</a>, <a  href="download">download</a>
 </div>
 
 
@@ -5241,7 +5241,7 @@ reference "&amp;amp;". More information can be found on the
           </div>
         
       </div>
-      Compare this output to the output of an <a href="audio" class="cnxn">audio</a> tag without a title <code class="codeline">param</code>.
+      Compare this output to the output of an <a href="audio" >audio</a> tag without a title <code class="codeline">param</code>.
       <div id="cnx_eip_help_attributes_list" class="list">
 <h2 class="list-header">
 </h2>
@@ -5264,14 +5264,14 @@ reference "&amp;amp;". More information can be found on the
 </ul>
 </div>
       <h2 class="para-header">
-<strong class="title">Children</strong><span class="whats-this">(<a href="terminology#cnx_eip_help_define_child_parent_section">what's this?</a>)</span>
+
 </h2>
 <div class="para" id="cnx_eip_help_children">
     The <code class="codeline">param</code> tag is an empty tag and does 
     not contain any children.
         </div>
       <h2 class="para-header">
-<span class="title">Parents</span><span class="whats-this">(<a href="terminology#cnx_eip_help_define_child_parent_section">what's this?</a>)</span>
+
 </h2>
 <div class="para" id="cnx_eip_help_parents">
 <a href="audio">audio</a>, <a href="flash">flash</a>, <a href="video">video</a>, <a href="java-applet">java-applet</a>, <a href="image">image</a>, <a href="labview">labview</a>, <a href="download">download</a>
@@ -5370,11 +5370,11 @@ reference "&amp;amp;". More information can be found on the
       <h2 class="para-header">
 <strong class="title">Children</strong></h2>
 <div class="para" id="cnx_eip_help_children">
-<a class="cnxn" href="param">param</a>, <a class="cnxn" href="term">term</a>, <a class="cnxn" href="cite">cite</a>, <a class="cnxn" href="cite-title">cite-title</a>, <a class="cnxn" href="foreign">foreign</a>, <a class="cnxn" href="emphasis">emphasis</a>, <a class="cnxn" href="sub">sub</a>, <a class="cnxn" href="sup">sup</a>, <a class="cnxn" href="code">code</a>, <a class="cnxn" href="preformat">preformat</a>, <a class="cnxn" href="quote">quote</a>, <a class="cnxn" href="note">note</a>, <a class="cnxn" href="list">list</a>, <a class="cnxn" href="audio">audio</a>, <a class="cnxn" href="flash">flash</a>, <a class="cnxn" href="video">video</a>, <a class="cnxn" href="java-applet">java-applet</a>, <a class="cnxn" href="image">image</a>, <a class="cnxn" href="labview">labview</a>, <a class="cnxn" href="download">download</a>, Unicode text</div>
+<a  href="param">param</a>, <a  href="term">term</a>, <a  href="cite">cite</a>, <a  href="cite-title">cite-title</a>, <a  href="foreign">foreign</a>, <a  href="emphasis">emphasis</a>, <a  href="sub">sub</a>, <a  href="sup">sup</a>, <a  href="code">code</a>, <a  href="preformat">preformat</a>, <a  href="quote">quote</a>, <a  href="note">note</a>, <a  href="list">list</a>, <a  href="audio">audio</a>, <a  href="flash">flash</a>, <a  href="video">video</a>, <a  href="java-applet">java-applet</a>, <a  href="image">image</a>, <a  href="labview">labview</a>, <a  href="download">download</a>, Unicode text</div>
       <h2 class="para-header">
 <span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents">
-<a class="cnxn" href="media">media</a>, <a class="cnxn" href="audio">audio</a>, <a class="cnxn" href="flash">flash</a>, <a class="cnxn" href="video">video</a>, <a class="cnxn" href="java-applet">java-applet</a>, <a class="cnxn" href="image">image</a>, <a class="cnxn" href="labview">labview</a>, <a class="cnxn" href="download">download</a>
+<a  href="media">media</a>, <a  href="audio">audio</a>, <a  href="flash">flash</a>, <a  href="video">video</a>, <a  href="java-applet">java-applet</a>, <a  href="image">image</a>, <a  href="labview">labview</a>, <a  href="download">download</a>
 </div>
 
 
@@ -6217,7 +6217,7 @@ is a classic novel.
           </h1></div>
       
       The <code class="codeline">cite-title</code> tag is used to explicitly define
-      the title of a citation. The <a href="cite" class="cnxn">cite</a> element contains
+      the title of a citation. The <a href="cite" >cite</a> element contains
       the full text of the citation, whereas the cite-title only contains the
       title of the citation.
       </div>
@@ -6285,11 +6285,11 @@ is a classic novel.
       <h2 class="para-header">
 <strong class="title">Children</strong></h2>
 <div class="para" id="cnx_eip_help_children">
-<a class="cnxn" href="term">term</a>, <a class="cnxn" href="cite">cite</a>, <a class="cnxn" href="cite-title">cite-title</a>, <a class="cnxn" href="foreign">foreign</a>, <a class="cnxn" href="emphasis">emphasis</a>, <a class="cnxn" href="sub">sub</a>, <a class="cnxn" href="sup">sup</a>, <a class="cnxn" href="code">code</a>, <a class="cnxn" href="preformat">preformat</a>, <a class="cnxn" href="quote">quote</a>, <a class="cnxn" href="note">note</a>, <a class="cnxn" href="list">list</a>, <a class="cnxn" href="media">media</a>, <a class="cnxn" href="footnote">footnote</a>, <a class="cnxn" href="link">link</a>, <a class="cnxn" href="newline">newline</a>, <a class="cnxn" href="space">space</a>, Unicode text</div>
+<a  href="term">term</a>, <a  href="cite">cite</a>, <a  href="cite-title">cite-title</a>, <a  href="foreign">foreign</a>, <a  href="emphasis">emphasis</a>, <a  href="sub">sub</a>, <a  href="sup">sup</a>, <a  href="code">code</a>, <a  href="preformat">preformat</a>, <a  href="quote">quote</a>, <a  href="note">note</a>, <a  href="list">list</a>, <a  href="media">media</a>, <a  href="footnote">footnote</a>, <a  href="link">link</a>, <a  href="newline">newline</a>, <a  href="space">space</a>, Unicode text</div>
       <h2 class="para-header">
 <span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents">
-<a class="cnxn" href="preformat">preformat</a>, <a class="cnxn" href="para">para</a>, <a class="cnxn" href="title">title</a>, <a class="cnxn" href="label">label</a>, <a class="cnxn" href="cite">cite</a>, <a class="cnxn" href="cite-title">cite-title</a>, <a class="cnxn" href="link">link</a>, <a class="cnxn" href="emphasis">emphasis</a>, <a class="cnxn" href="term">term</a>, <a class="cnxn" href="sub">sub</a>, <a class="cnxn" href="sup">sup</a>, <a class="cnxn" href="quote">quote</a>, <a class="cnxn" href="foreign">foreign</a>, <a class="cnxn" href="footnote">footnote</a>, <a class="cnxn" href="note">note</a>, <a class="cnxn" href="item">item</a>, <a class="cnxn" href="code">code</a>, <a class="cnxn" href="caption">caption</a>, <a class="cnxn" href="commentary">commentary</a>, <a class="cnxn" href="meaning">meaning</a>, <a class="cnxn" href="entry">entry</a>, <a class="cnxn" href="audio">audio</a>, <a class="cnxn" href="flash">flash</a>, <a class="cnxn" href="video">video</a>, <a class="cnxn" href="java-applet">java-applet</a>, <a class="cnxn" href="image">image</a>, <a class="cnxn" href="labview">labview</a>, <a class="cnxn" href="download">download</a>
+<a  href="preformat">preformat</a>, <a  href="para">para</a>, <a  href="title">title</a>, <a  href="label">label</a>, <a  href="cite">cite</a>, <a  href="cite-title">cite-title</a>, <a  href="link">link</a>, <a  href="emphasis">emphasis</a>, <a  href="term">term</a>, <a  href="sub">sub</a>, <a  href="sup">sup</a>, <a  href="quote">quote</a>, <a  href="foreign">foreign</a>, <a  href="footnote">footnote</a>, <a  href="note">note</a>, <a  href="item">item</a>, <a  href="code">code</a>, <a  href="caption">caption</a>, <a  href="commentary">commentary</a>, <a  href="meaning">meaning</a>, <a  href="entry">entry</a>, <a  href="audio">audio</a>, <a  href="flash">flash</a>, <a  href="video">video</a>, <a  href="java-applet">java-applet</a>, <a  href="image">image</a>, <a  href="labview">labview</a>, <a  href="download">download</a>
 </div>
 
 
@@ -6513,7 +6513,7 @@ is a classic novel.
           </h1></div>
       
       The <code class="codeline">label</code> tag is used to override the default label for CNXML elements that use
-      labels, such as <a href="figure" class="cnxn">figure</a> and <a href="example" class="cnxn">example</a>.  This can be particularly helpful
+      labels, such as <a href="figure" >figure</a> and <a href="example" >example</a>.  This can be particularly helpful
       when translating content to other languages. The <code class="codeline">label</code> tag does not affect
       numbering; numbering is controlled by the parent tag's "type" attribute.
       </div>
@@ -6578,11 +6578,11 @@ is a classic novel.
       <h2 class="para-header">
 <strong class="title">Children</strong></h2>
 <div class="para" id="cnx_eip_help_children">
-<a class="cnxn" href="term">term</a>, <a class="cnxn" href="cite">cite</a>, <a class="cnxn" href="cite-title">cite-title</a>, <a class="cnxn" href="foreign">foreign</a>, <a class="cnxn" href="emphasis">emphasis</a>, <a class="cnxn" href="sub">sub</a>, <a class="cnxn" href="sup">sup</a>, <a class="cnxn" href="code">code</a>, <a class="cnxn" href="preformat">preformat</a>, <a class="cnxn" href="quote">quote</a>, <a class="cnxn" href="note">note</a>, <a class="cnxn" href="list">list</a>, <a class="cnxn" href="media">media</a>, <a class="cnxn" href="footnote">footnote</a>, <a class="cnxn" href="link">link</a>, <a class="cnxn" href="newline">newline</a>, <a class="cnxn" href="space">space</a>, Unicode text</div>
+<a  href="term">term</a>, <a  href="cite">cite</a>, <a  href="cite-title">cite-title</a>, <a  href="foreign">foreign</a>, <a  href="emphasis">emphasis</a>, <a  href="sub">sub</a>, <a  href="sup">sup</a>, <a  href="code">code</a>, <a  href="preformat">preformat</a>, <a  href="quote">quote</a>, <a  href="note">note</a>, <a  href="list">list</a>, <a  href="media">media</a>, <a  href="footnote">footnote</a>, <a  href="link">link</a>, <a  href="newline">newline</a>, <a  href="space">space</a>, Unicode text</div>
       <h2 class="para-header">
 <span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents">
-<a class="cnxn" href="section">section</a>, <a class="cnxn" href="quote">quote</a>, <a class="cnxn" href="equation">equation</a>, <a class="cnxn" href="note">note</a>, <a class="cnxn" href="list">list</a>, <a class="cnxn" href="item">item</a>, <a class="cnxn" href="code">code</a>, <a class="cnxn" href="figure">figure</a>, <a class="cnxn" href="subfigure">subfigure</a>, <a class="cnxn" href="example">example</a>, <a class="cnxn" href="exercise">exercise</a>, <a class="cnxn" href="problem">problem</a>, <a class="cnxn" href="solution">solution</a>, <a class="cnxn" href="commentary">commentary</a>, <a class="cnxn" href="definition">definition</a>, <a class="cnxn" href="seealso">seealso</a>, <a class="cnxn" href="rule">rule</a>, <a class="cnxn" href="statement">statement</a>, <a class="cnxn" href="proof">proof</a>, <a class="cnxn" href="table">table</a>
+<a  href="section">section</a>, <a  href="quote">quote</a>, <a  href="equation">equation</a>, <a  href="note">note</a>, <a  href="list">list</a>, <a  href="item">item</a>, <a  href="code">code</a>, <a  href="figure">figure</a>, <a  href="subfigure">subfigure</a>, <a  href="example">example</a>, <a  href="exercise">exercise</a>, <a  href="problem">problem</a>, <a  href="solution">solution</a>, <a  href="commentary">commentary</a>, <a  href="definition">definition</a>, <a  href="seealso">seealso</a>, <a  href="rule">rule</a>, <a  href="statement">statement</a>, <a  href="proof">proof</a>, <a  href="table">table</a>
 </div>
 
 
@@ -6638,9 +6638,9 @@ is a classic novel.
       <h2 class="para-header">
 <strong class="title">Children</strong></h2>
 <div class="para" id="cnx_eip_help_children">
-<a class="cnxn" href="title">title</a> (one, optional), <a class="cnxn" href="para">para</a>, <a class="cnxn" href="term">term</a>, <a class="cnxn" href="cite">cite</a>, <a class="cnxn" href="cite-title">cite-title</a>, <a class="cnxn" href="foreign">foreign</a>, <a class="cnxn" href="emphasis">emphasis</a>, <a class="cnxn" href="sub">sub</a>, <a class="cnxn" href="sup">sup</a>, <a class="cnxn" href="code">code</a>, <a class="cnxn" href="preformat">preformat</a>, <a class="cnxn" href="quote">quote</a>, <a class="cnxn" href="note">note</a>, <a class="cnxn" href="list">list</a>, <a class="cnxn" href="media">media</a>, <a class="cnxn" href="footnote">footnote</a>, <a class="cnxn" href="link">link</a>, <a class="cnxn" href="newline">newline</a>, <a class="cnxn" href="space">space</a>, <a class="cnxn" href="definition">definition</a>, <a class="cnxn" href="example">example</a>, <a class="cnxn" href="figure">figure</a>, <a class="cnxn" href="table">table</a>, <a class="cnxn" href="rule">rule</a>, <a class="cnxn" href="equation">equation</a>, <a class="cnxn" href="exercise">exercise</a>, Unicode text</div>
+<a  href="title">title</a> (one, optional), <a  href="para">para</a>, <a  href="term">term</a>, <a  href="cite">cite</a>, <a  href="cite-title">cite-title</a>, <a  href="foreign">foreign</a>, <a  href="emphasis">emphasis</a>, <a  href="sub">sub</a>, <a  href="sup">sup</a>, <a  href="code">code</a>, <a  href="preformat">preformat</a>, <a  href="quote">quote</a>, <a  href="note">note</a>, <a  href="list">list</a>, <a  href="media">media</a>, <a  href="footnote">footnote</a>, <a  href="link">link</a>, <a  href="newline">newline</a>, <a  href="space">space</a>, <a  href="definition">definition</a>, <a  href="example">example</a>, <a  href="figure">figure</a>, <a  href="table">table</a>, <a  href="rule">rule</a>, <a  href="equation">equation</a>, <a  href="exercise">exercise</a>, Unicode text</div>
       <h2 class="para-header">
 <span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents">
-<a class="cnxn" href="preformat">preformat</a>, <a class="cnxn" href="para">para</a>, <a class="cnxn" href="title">title</a>, <a class="cnxn" href="label">label</a>, <a class="cnxn" href="cite">cite</a>, <a class="cnxn" href="cite-title">cite-title</a>, <a class="cnxn" href="link">link</a>, <a class="cnxn" href="emphasis">emphasis</a>, <a class="cnxn" href="term">term</a>, <a class="cnxn" href="sub">sub</a>, <a class="cnxn" href="sup">sup</a>, <a class="cnxn" href="quote">quote</a>, <a class="cnxn" href="foreign">foreign</a>, <a class="cnxn" href="footnote">footnote</a>, <a class="cnxn" href="note">note</a>, <a class="cnxn" href="item">item</a>, <a class="cnxn" href="code">code</a>, <a class="cnxn" href="caption">caption</a>, <a class="cnxn" href="commentary">commentary</a>, <a class="cnxn" href="meaning">meaning</a>, <a class="cnxn" href="entry">entry</a>
+<a  href="preformat">preformat</a>, <a  href="para">para</a>, <a  href="title">title</a>, <a  href="label">label</a>, <a  href="cite">cite</a>, <a  href="cite-title">cite-title</a>, <a  href="link">link</a>, <a  href="emphasis">emphasis</a>, <a  href="term">term</a>, <a  href="sub">sub</a>, <a  href="sup">sup</a>, <a  href="quote">quote</a>, <a  href="foreign">foreign</a>, <a  href="footnote">footnote</a>, <a  href="note">note</a>, <a  href="item">item</a>, <a  href="code">code</a>, <a  href="caption">caption</a>, <a  href="commentary">commentary</a>, <a  href="meaning">meaning</a>, <a  href="entry">entry</a>
 </div>
