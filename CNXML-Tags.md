@@ -614,6 +614,63 @@
 
 
 
+<div id="item"><h1 id="cnx_eip_help_title">Using the 
+            &lt;item&gt; tag
+          </h1></div>
+      
+    The <code class="codeline">item</code> tag is used to specify an item 
+    of a list. It appears only as the child of <a href="list" class="cnxn">list</a> 
+    tags.
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;list id='forces-list'&gt;
+  &lt;title&gt;Four fundamental forces&lt;/title&gt;
+  &lt;item&gt;Electromagnetism&lt;/item&gt; 
+  &lt;item&gt;Gravity&lt;/item&gt; 
+  &lt;item&gt;Strong nuclear force&lt;/item&gt;
+  &lt;item&gt;Weak nuclear force&lt;/item&gt;
+&lt;/list&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <div class="list" id="forces-list">
+            <h2 class="list-header">
+              <strong class="title">Four fundamental forces</strong>
+            </h2>
+            <ul class="bullet">
+              <li class="item">Electromagnetism </li>
+              <li class="item">Gravity </li>
+              <li class="item">Strong nuclear force </li>
+              <li class="item">Weak nuclear force</li>
+            </ul>
+          </div> 
+        
+      </div>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong></h2>
+<ul class="bullet"><li class="item">
+<b>id</b> <i>(optional)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li></ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong></h2>
+<div class="para" id="cnx_eip_help_children">
+<a class="cnxn" href="label">label</a> (one, optional), <a class="cnxn" href="para">para</a>, <a class="cnxn" href="term">term</a>, <a class="cnxn" href="cite">cite</a>, <a class="cnxn" href="cite-title">cite-title</a>, <a class="cnxn" href="foreign">foreign</a>, <a class="cnxn" href="emphasis">emphasis</a>, <a class="cnxn" href="sub">sub</a>, <a class="cnxn" href="sup">sup</a>, <a class="cnxn" href="code">code</a>, <a class="cnxn" href="preformat">preformat</a>, <a class="cnxn" href="quote">quote</a>, <a class="cnxn" href="note">note</a>, <a class="cnxn" href="list">list</a>, <a class="cnxn" href="media">media</a>, <a class="cnxn" href="footnote">footnote</a>, <a class="cnxn" href="link">link</a>, <a class="cnxn" href="newline">newline</a>, <a class="cnxn" href="space">space</a>, <a class="cnxn" href="definition">definition</a>, <a class="cnxn" href="example">example</a>, <a class="cnxn" href="figure">figure</a>, <a class="cnxn" href="table">table</a>, <a class="cnxn" href="rule">rule</a>, <a class="cnxn" href="equation">equation</a>, <a class="cnxn" href="exercise">exercise</a>, Unicode text</div>
+      <h2 class="para-header">
+<span class="title">Parents</span></h2>
+<div class="para" id="cnx_eip_help_parents"><a class="cnxn" href="list">list</a></div>
+
+
+
+
+
+
+
 
 
 <div id="equation"><h1 id="cnx_eip_help_title">Using the 
