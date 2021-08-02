@@ -17,6 +17,9 @@
 <li class="item"><a href="#equation">equation</a></li>
 <li class="item"><a href="#note">note</a></li>
 <li class="item"><a href="#exercise">exercise</a></li>
+<li class="item"><a href="#problem">problem</a></li>
+<li class="item"><a href="#solution">solution</a></li>
+<li class="item"><a href="#commentary">commentary</a></li>
 <li class="item"><a href="#example">example</a></li>
 <li class="item"><a href="#table">table</a></li>
 </ul>
@@ -862,6 +865,316 @@
 <a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#quote">quote</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#entry">entry</a>, <a href="#content">content</a>, <a href="#section">section</a>, <a href="#example">example</a>, <a href="#meaning">meaning</a>, <a href="#proof">proof</a>, <a href="#statement">statement</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#commentary">commentary</a>
 </div>
 
+
+
+<title>Help on using the &lt;problem&gt; 
+	  tag
+	</title>
+
+
+
+<div id="problem"><h1 id="cnx_eip_help_title">Using the 
+            &lt;problem&gt; tag
+          </h1></div>
+      
+  The <code class="codeline">problem</code> tag is used to present a 
+  question or task to the reader. The 
+        <code class="codeline">problem</code> and optional 
+        <a href="solution" class="cnxn">solution</a> tags appear inside the 
+        <a href="exercise" class="cnxn">exercise</a> tag to present a question or task and an 
+  answer, respectively, to the reader. 
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+       <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;exercise id="texas-exercise"&gt;
+  &lt;problem id="texas-problem"&gt;
+    &lt;para id="texas-problem-para"&gt;
+      What is the capital of Texas?
+    &lt;/para&gt;
+  &lt;/problem&gt;
+  &lt;solution id="texas-solution"&gt;
+    &lt;para id="texas-solution-para"&gt;
+      Austin is the capital of Texas.
+    &lt;/para&gt;
+  &lt;/solution&gt;
+&lt;/exercise&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+            <div class="exercise" id="texas-exercise">
+<h3 class="exercise-header">
+                <span class="cnx_label">Exercise 1</span>
+</h3>
+              <div class="problem" id="texas-problem">
+                <p class="para" id="texas-problem-para">
+                     What is the capital of Texas?
+                </p>
+              </div>
+              <div class="solution" id="texas-solution" style="display: none;">
+                <h4 class="solution-header"><span class="cnx_label">Solution</span></h4>
+                <p class="para" id="texas-solution-para">
+                     Austin is the capital of Texas.
+                </p>
+              </div>
+              <div class="solution-toggles" style="display: block;">
+<a href="#" onclick="toggleSolution('texas-exercise',1); return false;"><span class="solution-toggle">
+                      [
+                      Show Solution
+                      ]
+                  </span><span class="solution-toggle" style="display: none;">
+                      [ 
+                      Hide Solution
+                      ]
+                  </span></a>
+              </div>
+            </div>
+        
+      </div>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong></h2>
+<ul class="bullet">
+<li class="item">
+<b>type</b> <i>(optional)</i>: 
+      
+          Defines the type of problem. Type can be any user-defined value
+          that reflects the purpose of the problem.
+        </li>
+<li class="item">
+<b>id</b> <i>(required)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li>
+</ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong></h2>
+<div class="para" id="cnx_eip_help_children">
+<a class="cnxn" href="label">label</a> (one, optional), <a class="cnxn" href="title">title</a> (one, optional), <a class="cnxn" href="section">section</a>, <a class="cnxn" href="definition">definition</a>, <a class="cnxn" href="example">example</a>, <a class="cnxn" href="figure">figure</a>, <a class="cnxn" href="code">code</a>, <a class="cnxn" href="preformat">preformat</a>, <a class="cnxn" href="quote">quote</a>, <a class="cnxn" href="note">note</a>, <a class="cnxn" href="media">media</a>, <a class="cnxn" href="list">list</a>, <a class="cnxn" href="table">table</a>, <a class="cnxn" href="rule">rule</a>, <a class="cnxn" href="equation">equation</a>, <a class="cnxn" href="exercise">exercise</a>, <a class="cnxn" href="para">para</a>
+</div>
+      <h2 class="para-header">
+<span class="title">Parents</span></h2>
+<div class="para" id="cnx_eip_help_parents"><a class="cnxn" href="exercise">exercise</a></div>
+
+
+
+
+
+
+<title>Help on using the &lt;solution&gt; 
+	  tag
+	</title>
+
+
+
+<div id="solution"><h1 id="cnx_eip_help_title">Using the 
+            &lt;solution&gt; tag
+          </h1></div>
+      
+  The <code class="codeline">solution</code> tag is used to reveal the 
+  answer to a question presented to the reader. The 
+        <a href="problem" class="cnxn">problem</a> and optional 
+        <code class="codeline">solution</code> tags appear inside the <a href="exercise" class="cnxn">exercise</a> 
+  tag to present a question or task and an answer, respectively, 
+  to the reader. 
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;exercise id="texas-exercise"&gt;
+  &lt;problem id="texas-problem"&gt;
+    &lt;para id="texas-problem-para"&gt;
+      What is the capital of Texas?
+    &lt;/para&gt;
+  &lt;/problem&gt;
+  &lt;solution id="texas-solution"&gt;
+    &lt;para id="texas-solution-para"&gt;
+      Austin is the capital of Texas.
+    &lt;/para&gt;
+  &lt;/solution&gt;
+&lt;/exercise&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+            <div class="exercise" id="texas-exercise">
+<h3 class="exercise-header">
+                <span class="cnx_label">Exercise 1</span>
+</h3>
+              <div class="problem" id="texas-problem">
+                <p class="para" id="texas-problem-para">
+                     What is the capital of Texas?
+                </p>
+              </div>
+              <div class="solution" id="texas-solution" style="display: none;">
+                <h4 class="solution-header"><span class="cnx_label">Solution</span></h4>
+                <p class="para" id="texas-solution-para">
+                     Austin is the capital of Texas.
+                </p>
+              </div>
+              <div class="solution-toggles" style="display: block;">
+<a href="#" onclick="toggleSolution('texas-exercise',1); return false;"><span class="solution-toggle">
+                      [
+                      Show Solution
+                      ]
+                  </span><span class="solution-toggle" style="display: none;">
+                      [ 
+                      Hide Solution
+                      ]
+                  </span></a>
+              </div>
+            </div>
+        
+      </div>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong></h2>
+<ul class="bullet">
+<li class="item">
+<b>print-placement</b> <i>(optional)</i>: 
+      
+          Determines where the solution will be placed relative to other content in the PDF version of the document.  Setting the 
+          "print-placement" value on <code class="codeline">solution</code> can be useful for overriding the value of "print-placement" set 
+          in <a href="exercise" class="cnxn">exercise</a> if the exercise has more than one <code class="codeline">solution</code>.
+          <div><i>Possible values:</i></div>
+<div class="list"><ul class="bullet">
+            <li class="item">end - When viewing the PDF version of the content, the exercise will
+              be moved to the end of the chapter (default, except for an <code class="codeline">exercise</code> contained in an   
+              <a href="example" class="cnxn">example</a>).</li>
+            <li class="item">here - The exercise will be displayed inline with the rest of the text (default for an exercise 
+              contained in an <a href="example" class="cnxn">example</a>).</li>
+          </ul></div>
+        </li>
+<li class="item">
+<b>type</b> <i>(optional)</i>: 
+      
+          Defines the type of solution. Type can be any user-defined value
+          that reflects the purpose of the solution.
+        </li>
+<li class="item">
+<b>id</b> <i>(required)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li>
+</ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong></h2>
+<div class="para" id="cnx_eip_help_children">
+<a class="cnxn" href="label">label</a> (one, optional), <a class="cnxn" href="title">title</a> (one, optional), <a class="cnxn" href="section">section</a>, <a class="cnxn" href="definition">definition</a>, <a class="cnxn" href="example">example</a>, <a class="cnxn" href="figure">figure</a>, <a class="cnxn" href="code">code</a>, <a class="cnxn" href="preformat">preformat</a>, <a class="cnxn" href="quote">quote</a>, <a class="cnxn" href="note">note</a>, <a class="cnxn" href="media">media</a>, <a class="cnxn" href="list">list</a>, <a class="cnxn" href="table">table</a>, <a class="cnxn" href="rule">rule</a>, <a class="cnxn" href="equation">equation</a>, <a class="cnxn" href="exercise">exercise</a>, <a class="cnxn" href="para">para</a>
+</div>
+      <h2 class="para-header">
+<span class="title">Parents</span></h2>
+<div class="para" id="cnx_eip_help_parents"><a class="cnxn" href="exercise">exercise</a></div>
+
+
+
+
+
+
+<title>Help on using the &lt;commentary&gt; 
+	  tag
+	</title>
+
+
+
+<div id="commentary"><h1 id="cnx_eip_help_title">Using the 
+            &lt;commentary&gt; tag
+          </h1></div>
+      
+      The <code class="codeline">commentary</code> tag is used to provide supplementary
+      commentary for exercises and their solutions. This commentary is 
+      associated with the exercise itself and may present itself in the 
+      form of a follow-up question, explanation, or variation of the 
+      exercise.  
+      </div>
+      <div class="example" id="cnx_eip_help_example">
+<h2 class="example-header"><span class="cnx_label">Example</span></h2>
+        <p class="para">This CNXML:</p>
+<div class="code"><pre class="codeblock"><code>
+&lt;exercise id="gravity-exercise"&gt;
+  &lt;problem id="gravity-problem"&gt;
+    &lt;para id="prob_1"&gt;
+      If a golf ball and a feather were dropped at 
+      the same time from 10 feet, which would 
+      strike the ground first?
+    &lt;/para&gt;
+  &lt;/problem&gt;
+  &lt;solution id="gravity-solution"&gt;
+    &lt;para id="sol_1"&gt;
+      The golf ball would hit the ground first.
+    &lt;/para&gt;
+  &lt;/solution&gt;
+  &lt;commentary id="gravity-commentary" 
+    type="follow-up"&gt;
+      How would this problem have been different
+      if the experiment was conducted in a vacuum?
+  &lt;/commentary&gt;
+&lt;/exercise&gt;
+        </code></pre></div>
+        <p class="para">Results in this display:</p>
+          <div id="gravity-exercise" class="exercise">
+            <h2 class="exercise-header">
+              <span class="cnx_label">Exercise 1</span>
+            </h2>
+            <div id="gravity-problem" class="problem">
+              <div id="prob_1" class="para">
+                If a golf ball and a feather were
+                dropped at the same time from 10 feet,
+                which would strike the ground first?
+              </div>
+            </div>
+            <div id="gravity-solution" class="solution" style="display: none;">
+              <h3 class="solution-header">
+                <span class="cnx_label">Solution</span>
+              </h3>
+              <div id="sol_1" class="para">
+                The golf ball would hit the ground first.
+              </div>
+            </div>
+            <div class="solution-toggles">
+              <a onclick="toggleSolution('gravity-exercise',1); return false;" href="#">
+                <span class="solution-toggle">
+                  [
+                  Show Solution
+                  ]
+                </span><span style="display: none;" class="solution-toggle">
+                  [ 
+                  Hide Solution
+                  ]
+                </span>
+              </a>
+            </div>
+            <div id="gravity-commentary" class="commentary">
+              How would this problem have been different
+              if the experiment was conducted in a vacuum?
+            </div>
+          </div>
+        
+      </div>
+      <div id="cnx_eip_help_attributes_list" class="list">
+<h2 class="list-header">
+<strong class="title">Attributes</strong></h2>
+<ul class="bullet">
+<li class="item">
+<b>type</b> <i>(optional)</i>: 
+      
+        Defines the type of commentary.  Type can be any user-defined value that reflects the purpose of the commentary. 
+        </li>
+<li class="item">
+<b>id</b> <i>(required)</i>: 
+          A unique identifier, whose value must begin with a letter and contain only letters, 
+          numbers, hyphens, underscores, colons, and/or periods (no spaces).
+        </li>
+</ul>
+</div>
+      <h2 class="para-header">
+<strong class="title">Children</strong></h2>
+<div class="para" id="cnx_eip_help_children">
+<a class="cnxn" href="label">label</a> (one, optional), <a class="cnxn" href="title">title</a> (one, optional), <a class="cnxn" href="para">para</a>, <a class="cnxn" href="term">term</a>, <a class="cnxn" href="cite-title">cite-title</a>, <a class="cnxn" href="cite">cite</a>, <a class="cnxn" href="foreign">foreign</a>, <a class="cnxn" href="emphasis">emphasis</a>, <a class="cnxn" href="sub">sub</a>, <a class="cnxn" href="sup">sup</a>, <a class="cnxn" href="code">code</a>, <a class="cnxn" href="preformat">preformat</a>, <a class="cnxn" href="quote">quote</a>, <a class="cnxn" href="note">note</a>, <a class="cnxn" href="list">list</a>, <a class="cnxn" href="media">media</a>, <a class="cnxn" href="footnote">footnote</a>, <a class="cnxn" href="newline">newline</a>, <a class="cnxn" href="link">link</a>, <a class="cnxn" href="space">space</a>, <a class="cnxn" href="definition">definition</a>, <a class="cnxn" href="example">example</a>, <a class="cnxn" href="figure">figure</a>, <a class="cnxn" href="table">table</a>, <a class="cnxn" href="rule">rule</a>, <a class="cnxn" href="equation">equation</a>, <a class="cnxn" href="exercise">exercise</a>, Unicode text</div>
+      <h2 class="para-header">
+<span class="title">Parents</span></h2>
+<div class="para" id="cnx_eip_help_parents"><a class="cnxn" href="exercise">exercise</a></div>
 
 
 
