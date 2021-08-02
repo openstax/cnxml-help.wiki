@@ -185,7 +185,7 @@
       <h2 class="para-header">
 <strong class="title">Children</strong></h2>
 <div class="para" id="cnx_eip_help_children">
-<a  href="section">section</a>, <a  href="example">example</a>, <a  href="code">code</a> (block display only), <a  href="preformat">preformat</a>, <a  href="quote">quote</a>, <a  href="para">para</a>, <a  href="definition">definition</a>, <a  href="figure">figure</a>, <a  href="note">note</a>, <a  href="media">media</a> (block display only), <a  href="list">list</a>, <a  href="table">table</a>, <a  href="rule">rule</a>, <a  href="equation">equation</a>, <a  href="exercise">exercise</a>
+<a href="section">section</a>, <a href="example">example</a>, <a href="code">code</a> (block display only), <a href="preformat">preformat</a>, <a href="quote">quote</a>, <a href="para">para</a>, <a href="definition">definition</a>, <a href="figure">figure</a>, <a href="note">note</a>, <a href="media">media</a> (block display only), <a href="list">list</a>, <a href="table">table</a>, <a href="rule">rule</a>, <a href="equation">equation</a>, <a href="exercise">exercise</a>
 </div>
       <h2 class="para-header">
 <span class="title">Parents</span></h2>
@@ -660,10 +660,10 @@
       <h2 class="para-header">
 <strong class="title">Children</strong></h2>
 <div class="para" id="cnx_eip_help_children">
-<a  href="label">label</a> (one, optional), <a  href="para">para</a>, <a  href="term">term</a>, <a  href="cite">cite</a>, <a  href="cite-title">cite-title</a>, <a  href="foreign">foreign</a>, <a  href="emphasis">emphasis</a>, <a  href="sub">sub</a>, <a  href="sup">sup</a>, <a  href="code">code</a>, <a  href="preformat">preformat</a>, <a  href="quote">quote</a>, <a  href="note">note</a>, <a  href="list">list</a>, <a  href="media">media</a>, <a  href="footnote">footnote</a>, <a  href="link">link</a>, <a  href="newline">newline</a>, <a  href="space">space</a>, <a  href="definition">definition</a>, <a  href="example">example</a>, <a  href="figure">figure</a>, <a  href="table">table</a>, <a  href="rule">rule</a>, <a  href="equation">equation</a>, <a  href="exercise">exercise</a>, Unicode text</div>
+<a href="label">label</a> (one, optional), <a href="para">para</a>, <a href="term">term</a>, <a href="cite">cite</a>, <a href="cite-title">cite-title</a>, <a href="foreign">foreign</a>, <a href="emphasis">emphasis</a>, <a href="sub">sub</a>, <a href="sup">sup</a>, <a href="code">code</a>, <a href="preformat">preformat</a>, <a href="quote">quote</a>, <a href="note">note</a>, <a href="list">list</a>, <a href="media">media</a>, <a href="footnote">footnote</a>, <a href="link">link</a>, <a href="newline">newline</a>, <a href="space">space</a>, <a href="definition">definition</a>, <a href="example">example</a>, <a href="figure">figure</a>, <a href="table">table</a>, <a href="rule">rule</a>, <a href="equation">equation</a>, <a href="exercise">exercise</a>, Unicode text</div>
       <h2 class="para-header">
 <span class="title">Parents</span></h2>
-<div class="para" id="cnx_eip_help_parents"><a  href="list">list</a></div>
+<div class="para" id="cnx_eip_help_parents"><a href="list">list</a></div>
 
 
 
@@ -1086,11 +1086,11 @@
       <h2 class="para-header">
 <strong class="title">Children</strong></h2>
 <div class="para" id="cnx_eip_help_children">
-<a  href="label">label</a> (one, optional), <a  href="title">title</a> (one, optional), <a  href="section">section</a>, <a  href="definition">definition</a>, <a  href="example">example</a>, <a  href="figure">figure</a>, <a  href="code">code</a>, <a  href="preformat">preformat</a>, <a  href="quote">quote</a>, <a  href="note">note</a>, <a  href="media">media</a>, <a  href="list">list</a>, <a  href="table">table</a>, <a  href="rule">rule</a>, <a  href="equation">equation</a>, <a  href="exercise">exercise</a>, <a  href="para">para</a>
+<a href="label">label</a> (one, optional), <a href="title">title</a> (one, optional), <a href="section">section</a>, <a href="definition">definition</a>, <a href="example">example</a>, <a href="figure">figure</a>, <a href="code">code</a>, <a href="preformat">preformat</a>, <a href="quote">quote</a>, <a href="note">note</a>, <a href="media">media</a>, <a href="list">list</a>, <a href="table">table</a>, <a href="rule">rule</a>, <a href="equation">equation</a>, <a href="exercise">exercise</a>, <a href="para">para</a>
 </div>
       <h2 class="para-header">
 <span class="title">Parents</span></h2>
-<div class="para" id="cnx_eip_help_parents"><a  href="exercise">exercise</a></div>
+<div class="para" id="cnx_eip_help_parents"><a href="exercise">exercise</a></div>
 
 
 
@@ -1193,11 +1193,11 @@
       <h2 class="para-header">
 <strong class="title">Children</strong></h2>
 <div class="para" id="cnx_eip_help_children">
-<a  href="label">label</a> (one, optional), <a  href="title">title</a> (one, optional), <a  href="section">section</a>, <a  href="definition">definition</a>, <a  href="example">example</a>, <a  href="figure">figure</a>, <a  href="code">code</a>, <a  href="preformat">preformat</a>, <a  href="quote">quote</a>, <a  href="note">note</a>, <a  href="media">media</a>, <a  href="list">list</a>, <a  href="table">table</a>, <a  href="rule">rule</a>, <a  href="equation">equation</a>, <a  href="exercise">exercise</a>, <a  href="para">para</a>
+<a href="label">label</a> (one, optional), <a href="title">title</a> (one, optional), <a href="section">section</a>, <a href="definition">definition</a>, <a href="example">example</a>, <a href="figure">figure</a>, <a href="code">code</a>, <a href="preformat">preformat</a>, <a href="quote">quote</a>, <a href="note">note</a>, <a href="media">media</a>, <a href="list">list</a>, <a href="table">table</a>, <a href="rule">rule</a>, <a href="equation">equation</a>, <a href="exercise">exercise</a>, <a href="para">para</a>
 </div>
       <h2 class="para-header">
 <span class="title">Parents</span></h2>
-<div class="para" id="cnx_eip_help_parents"><a  href="exercise">exercise</a></div>
+<div class="para" id="cnx_eip_help_parents"><a href="exercise">exercise</a></div>
 
 
 
@@ -1300,10 +1300,10 @@
       <h2 class="para-header">
 <strong class="title">Children</strong></h2>
 <div class="para" id="cnx_eip_help_children">
-<a  href="label">label</a> (one, optional), <a  href="title">title</a> (one, optional), <a  href="para">para</a>, <a  href="term">term</a>, <a  href="cite-title">cite-title</a>, <a  href="cite">cite</a>, <a  href="foreign">foreign</a>, <a  href="emphasis">emphasis</a>, <a  href="sub">sub</a>, <a  href="sup">sup</a>, <a  href="code">code</a>, <a  href="preformat">preformat</a>, <a  href="quote">quote</a>, <a  href="note">note</a>, <a  href="list">list</a>, <a  href="media">media</a>, <a  href="footnote">footnote</a>, <a  href="newline">newline</a>, <a  href="link">link</a>, <a  href="space">space</a>, <a  href="definition">definition</a>, <a  href="example">example</a>, <a  href="figure">figure</a>, <a  href="table">table</a>, <a  href="rule">rule</a>, <a  href="equation">equation</a>, <a  href="exercise">exercise</a>, Unicode text</div>
+<a href="label">label</a> (one, optional), <a href="title">title</a> (one, optional), <a href="para">para</a>, <a href="term">term</a>, <a href="cite-title">cite-title</a>, <a href="cite">cite</a>, <a href="foreign">foreign</a>, <a href="emphasis">emphasis</a>, <a href="sub">sub</a>, <a href="sup">sup</a>, <a href="code">code</a>, <a href="preformat">preformat</a>, <a href="quote">quote</a>, <a href="note">note</a>, <a href="list">list</a>, <a href="media">media</a>, <a href="footnote">footnote</a>, <a href="newline">newline</a>, <a href="link">link</a>, <a href="space">space</a>, <a href="definition">definition</a>, <a href="example">example</a>, <a href="figure">figure</a>, <a href="table">table</a>, <a href="rule">rule</a>, <a href="equation">equation</a>, <a href="exercise">exercise</a>, Unicode text</div>
       <h2 class="para-header">
 <span class="title">Parents</span></h2>
-<div class="para" id="cnx_eip_help_parents"><a  href="exercise">exercise</a></div>
+<div class="para" id="cnx_eip_help_parents"><a href="exercise">exercise</a></div>
 
 
 
@@ -3087,10 +3087,10 @@
       <h2 class="para-header">
 <strong class="title">Children</strong></h2>
 <div class="para" id="cnx_eip_help_children">
-<a  href="para">para</a>, <a  href="term">term</a>, <a  href="cite-title">cite-title</a>, <a  href="cite">cite</a>, <a  href="foreign">foreign</a>, <a  href="emphasis">emphasis</a>, <a  href="sub">sub</a>, <a  href="sup">sup</a>, <a  href="code">code</a>, <a  href="preformat">preformat</a>, <a  href="quote">quote</a>, <a  href="note">note</a>, <a  href="list">list</a>, <a  href="media">media</a>, <a  href="footnote">footnote</a>, <a  href="link">link</a>, <a  href="newline">newline</a>, <a  href="space">space</a>, <a  href="definition">definition</a>, <a  href="example">example</a>, <a  href="figure">figure</a>, <a  href="table">table</a>, <a  href="rule">rule</a>, <a  href="equation">equation</a>, <a  href="exercise">exercise</a>, Unicode text</div>
+<a href="para">para</a>, <a href="term">term</a>, <a href="cite-title">cite-title</a>, <a href="cite">cite</a>, <a href="foreign">foreign</a>, <a href="emphasis">emphasis</a>, <a href="sub">sub</a>, <a href="sup">sup</a>, <a href="code">code</a>, <a href="preformat">preformat</a>, <a href="quote">quote</a>, <a href="note">note</a>, <a href="list">list</a>, <a href="media">media</a>, <a href="footnote">footnote</a>, <a href="link">link</a>, <a href="newline">newline</a>, <a href="space">space</a>, <a href="definition">definition</a>, <a href="example">example</a>, <a href="figure">figure</a>, <a href="table">table</a>, <a href="rule">rule</a>, <a href="equation">equation</a>, <a href="exercise">exercise</a>, Unicode text</div>
       <h2 class="para-header">
 <span class="title">Parents</span></h2>
-<div class="para" id="cnx_eip_help_parents"><a  href="row">row</a></div>
+<div class="para" id="cnx_eip_help_parents"><a href="row">row</a></div>
 
 
 
@@ -3258,11 +3258,11 @@
       <h2 class="para-header">
 <strong class="title">Children</strong></h2>
 <div class="para" id="cnx_eip_help_children">
-<a  href="label">label</a> (one, optional), <a  href="title">title</a> (one, optional), <a  href="section">section</a>, <a  href="definition">definition</a>, <a  href="example">example</a>, <a  href="figure">figure</a>, <a  href="code">code</a>, <a  href="preformat">preformat</a>, <a  href="quote">quote</a>, <a  href="note">note</a>, <a  href="media">media</a>, <a  href="list">list</a>, <a  href="table">table</a>, <a  href="rule">rule</a>, <a  href="equation">equation</a>, <a  href="exercise">exercise</a>, <a  href="para">para</a>
+<a href="label">label</a> (one, optional), <a href="title">title</a> (one, optional), <a href="section">section</a>, <a href="definition">definition</a>, <a href="example">example</a>, <a href="figure">figure</a>, <a href="code">code</a>, <a href="preformat">preformat</a>, <a href="quote">quote</a>, <a href="note">note</a>, <a href="media">media</a>, <a href="list">list</a>, <a href="table">table</a>, <a href="rule">rule</a>, <a href="equation">equation</a>, <a href="exercise">exercise</a>, <a href="para">para</a>
 </div>
       <h2 class="para-header">
 <span class="title">Parents</span></h2>
-<div class="para" id="cnx_eip_help_parents"><a  href="rule">rule</a></div>
+<div class="para" id="cnx_eip_help_parents"><a href="rule">rule</a></div>
 
 
 
@@ -3343,12 +3343,12 @@
 <strong class="title">Children</strong>
 </h2>
 <div class="para" id="cnx_eip_help_children">
-<a  href="label">label</a> (one, optional), <a  href="title">title</a> (one, optional), <a  href="section">section</a>, <a  href="definition">definition</a>, <a  href="example">example</a>, <a  href="figure">figure</a>, <a  href="code">code</a>, <a  href="preformat">preformat</a>, <a  href="quote">quote</a>, <a  href="note">note</a>, <a  href="media">media</a>, <a  href="list">list</a>, <a  href="table">table</a>, <a  href="rule">rule</a>, <a  href="equation">equation</a>, <a  href="exercise">exercise</a>, <a  href="para">para</a>
+<a href="label">label</a> (one, optional), <a href="title">title</a> (one, optional), <a href="section">section</a>, <a href="definition">definition</a>, <a href="example">example</a>, <a href="figure">figure</a>, <a href="code">code</a>, <a href="preformat">preformat</a>, <a href="quote">quote</a>, <a href="note">note</a>, <a href="media">media</a>, <a href="list">list</a>, <a href="table">table</a>, <a href="rule">rule</a>, <a href="equation">equation</a>, <a href="exercise">exercise</a>, <a href="para">para</a>
 </div>
       <h2 class="para-header">
 <span class="title">Parents</span>
 </h2>
-<div class="para" id="cnx_eip_help_parents"><a  href="rule">rule</a></div>
+<div class="para" id="cnx_eip_help_parents"><a href="rule">rule</a></div>
 
 
 
@@ -3536,10 +3536,10 @@
       <h2 class="para-header">
 <strong class="title">Children</strong></h2>
 <div class="para" id="cnx_eip_help_children">
-<a  href="title">title</a> (one, optional), <a  href="para">para</a>, <a  href="cite">cite</a>, <a  href="cite-title">cite-title</a>, <a  href="foreign">foreign</a>, <a  href="emphasis">emphasis</a>, <a  href="sub">sub</a>, <a  href="sup">sup</a>, <a  href="code">code</a>, <a  href="preformat">preformat</a>, <a  href="quote">quote</a>, <a  href="note">note</a>, <a  href="list">list</a>, <a  href="media">media</a>, <a  href="footnote">footnote</a>, <a  href="link">link</a>, <a  href="newline">newline</a>, <a  href="space">space</a>, <a  href="definition">definition</a>, <a  href="example">example</a>, <a  href="figure">figure</a>, <a  href="table">table</a>, <a  href="rule">rule</a>, <a  href="equation">equation</a>, <a  href="exercise">exercise</a>, <a  href="term">term</a>, Unicode text</div>
+<a href="title">title</a> (one, optional), <a href="para">para</a>, <a href="cite">cite</a>, <a href="cite-title">cite-title</a>, <a href="foreign">foreign</a>, <a href="emphasis">emphasis</a>, <a href="sub">sub</a>, <a href="sup">sup</a>, <a href="code">code</a>, <a href="preformat">preformat</a>, <a href="quote">quote</a>, <a href="note">note</a>, <a href="list">list</a>, <a href="media">media</a>, <a href="footnote">footnote</a>, <a href="link">link</a>, <a href="newline">newline</a>, <a href="space">space</a>, <a href="definition">definition</a>, <a href="example">example</a>, <a href="figure">figure</a>, <a href="table">table</a>, <a href="rule">rule</a>, <a href="equation">equation</a>, <a href="exercise">exercise</a>, <a href="term">term</a>, Unicode text</div>
       <h2 class="para-header">
 <span class="title">Parents</span></h2>
-<div class="para" id="cnx_eip_help_parents"><a  href="definition">definition</a></div>
+<div class="para" id="cnx_eip_help_parents"><a href="definition">definition</a></div>
 
 
 
@@ -3612,7 +3612,7 @@
       <h2 class="para-header">
 <strong class="title">Children</strong></h2>
 <div class="para" id="cnx_eip_help_children">
-<a  href="definition">definition</a> (one or more)</div>
+<a href="definition">definition</a> (one or more)</div>
       <h2 class="para-header">
 <span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents">document</div>
@@ -3682,11 +3682,11 @@
       <h2 class="para-header">
 <strong class="title">Children</strong></h2>
 <div class="para" id="cnx_eip_help_children">
-<a  href="label">label</a> (one, optional), <a  href="term">term</a> (one or more)</div>
+<a href="label">label</a> (one, optional), <a href="term">term</a> (one or more)</div>
       <h2 class="para-header">
 <span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents">
-<a  href="definition">definition</a> (only one seealso tag may appear inside a definition tag)</div>
+<a href="definition">definition</a> (only one seealso tag may appear inside a definition tag)</div>
 
 
 
@@ -3989,11 +3989,11 @@
       <h2 class="para-header">
 <strong class="title">Children</strong></h2>
 <div class="para" id="cnx_eip_help_children">
-<a  href="term">term</a>, <a  href="cite">cite</a>, <a  href="cite-title">cite-title</a>, <a  href="foreign">foreign</a>, <a  href="emphasis">emphasis</a>, <a  href="sub">sub</a>, <a  href="sup">sup</a>, <a  href="code">code</a>, <a  href="preformat">preformat</a>, <a  href="quote">quote</a>, <a  href="note">note</a>, <a  href="list">list</a>, <a  href="media">media</a>, <a  href="footnote">footnote</a>, <a  href="link">link</a>, <a  href="newline">newline</a>, <a  href="space">space</a>, Unicode text</div>
+<a href="term">term</a>, <a href="cite">cite</a>, <a href="cite-title">cite-title</a>, <a href="foreign">foreign</a>, <a href="emphasis">emphasis</a>, <a href="sub">sub</a>, <a href="sup">sup</a>, <a href="code">code</a>, <a href="preformat">preformat</a>, <a href="quote">quote</a>, <a href="note">note</a>, <a href="list">list</a>, <a href="media">media</a>, <a href="footnote">footnote</a>, <a href="link">link</a>, <a href="newline">newline</a>, <a href="space">space</a>, Unicode text</div>
       <h2 class="para-header">
 <span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents">
-<a  href="figure">figure</a>, <a  href="subfigure">subfigure</a>, <a  href="table">table</a>, <a  href="code">code</a>
+<a href="figure">figure</a>, <a href="subfigure">subfigure</a>, <a href="table">table</a>, <a href="code">code</a>
 </div>
 
 
@@ -4092,7 +4092,7 @@
         </div>
       <h2 class="para-header">
 <span class="title">Parents</span></h2>
-<div class="para" id="cnx_eip_help_parents"><a  href="figure">figure</a></div>
+<div class="para" id="cnx_eip_help_parents"><a href="figure">figure</a></div>
 
 
 
@@ -4302,7 +4302,7 @@ Roses are red
       <h2 class="para-header">
 <span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents">
-<a  href="preformat">preformat</a>, <a  href="para">para</a>, <a  href="title">title</a>, <a  href="label">label</a>, <a  href="cite">cite</a>, <a  href="cite-title">cite-title</a>, <a  href="link">link</a>, <a  href="emphasis">emphasis</a>, <a  href="term">term</a>, <a  href="sub">sub</a>, <a  href="sup">sup</a>, <a  href="quote">quote</a>, <a  href="foreign">foreign</a>, <a  href="footnote">footnote</a>, <a  href="note">note</a>, <a  href="item">item</a>, <a  href="code">code</a>, <a  href="caption">caption</a>, <a  href="commentary">commentary</a>, <a  href="meaning">meaning</a>, <a  href="entry">entry</a>
+<a href="preformat">preformat</a>, <a href="para">para</a>, <a href="title">title</a>, <a href="label">label</a>, <a href="cite">cite</a>, <a href="cite-title">cite-title</a>, <a href="link">link</a>, <a href="emphasis">emphasis</a>, <a href="term">term</a>, <a href="sub">sub</a>, <a href="sup">sup</a>, <a href="quote">quote</a>, <a href="foreign">foreign</a>, <a href="footnote">footnote</a>, <a href="note">note</a>, <a href="item">item</a>, <a href="code">code</a>, <a href="caption">caption</a>, <a href="commentary">commentary</a>, <a href="meaning">meaning</a>, <a href="entry">entry</a>
 </div>
 
 
@@ -4412,7 +4412,7 @@ Roses are red
       <h2 class="para-header">
 <span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents">
-<a  href="preformat">preformat</a>, <a  href="para">para</a>, <a  href="title">title</a>, <a  href="label">label</a>, <a  href="cite">cite</a>, <a  href="cite-title">cite-title</a>, <a  href="link">link</a>, <a  href="emphasis">emphasis</a>, <a  href="term">term</a>, <a  href="sub">sub</a>, <a  href="sup">sup</a>, <a  href="quote">quote</a>, <a  href="foreign">foreign</a>, <a  href="footnote">footnote</a>, <a  href="note">note</a>, <a  href="item">item</a>, <a  href="code">code</a>, <a  href="caption">caption</a>, <a  href="commentary">commentary</a>, <a  href="meaning">meaning</a>, <a  href="entry">entry</a>
+<a href="preformat">preformat</a>, <a href="para">para</a>, <a href="title">title</a>, <a href="label">label</a>, <a href="cite">cite</a>, <a href="cite-title">cite-title</a>, <a href="link">link</a>, <a href="emphasis">emphasis</a>, <a href="term">term</a>, <a href="sub">sub</a>, <a href="sup">sup</a>, <a href="quote">quote</a>, <a href="foreign">foreign</a>, <a href="footnote">footnote</a>, <a href="note">note</a>, <a href="item">item</a>, <a href="code">code</a>, <a href="caption">caption</a>, <a href="commentary">commentary</a>, <a href="meaning">meaning</a>, <a href="entry">entry</a>
 </div>
 
 
@@ -4779,11 +4779,11 @@ reference "&amp;amp;". More information can be found on the
       <h2 class="para-header">
 <strong class="title">Children</strong></h2>
 <div class="para" id="cnx_eip_help_children">
-<a  href="param">param</a>, <a  href="term">term</a>, <a  href="cite">cite</a>, <a  href="cite-title">cite-title</a>, <a  href="foreign">foreign</a>, <a  href="emphasis">emphasis</a>, <a  href="sub">sub</a>, <a  href="sup">sup</a>, <a  href="code">code</a>, <a  href="preformat">preformat</a>, <a  href="quote">quote</a>, <a  href="note">note</a>, <a  href="list">list</a>, <a  href="audio">audio</a>, <a  href="flash">flash</a>, <a  href="video">video</a>, <a  href="java-applet">java-applet</a>, <a  href="image">image</a>, <a  href="labview">labview</a>, <a  href="download">download</a>, Unicode text</div>
+<a href="param">param</a>, <a href="term">term</a>, <a href="cite">cite</a>, <a href="cite-title">cite-title</a>, <a href="foreign">foreign</a>, <a href="emphasis">emphasis</a>, <a href="sub">sub</a>, <a href="sup">sup</a>, <a href="code">code</a>, <a href="preformat">preformat</a>, <a href="quote">quote</a>, <a href="note">note</a>, <a href="list">list</a>, <a href="audio">audio</a>, <a href="flash">flash</a>, <a href="video">video</a>, <a href="java-applet">java-applet</a>, <a href="image">image</a>, <a href="labview">labview</a>, <a href="download">download</a>, Unicode text</div>
       <h2 class="para-header">
 <span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents">
-<a  href="media">media</a>, <a  href="audio">audio</a>, <a  href="flash">flash</a>, <a  href="video">video</a>, <a  href="java-applet">java-applet</a>, <a  href="image">image</a>, <a  href="labview">labview</a>, <a  href="download">download</a>
+<a href="media">media</a>, <a href="audio">audio</a>, <a href="flash">flash</a>, <a href="video">video</a>, <a href="java-applet">java-applet</a>, <a href="image">image</a>, <a href="labview">labview</a>, <a href="download">download</a>
 </div>
 
 
@@ -4936,11 +4936,11 @@ reference "&amp;amp;". More information can be found on the
       <h2 class="para-header">
 <strong class="title">Children</strong></h2>
 <div class="para" id="cnx_eip_help_children">
-<a  href="param">param</a>, <a  href="term">term</a>, <a  href="cite">cite</a>, <a  href="cite-title">cite-title</a>, <a  href="foreign">foreign</a>, <a  href="emphasis">emphasis</a>, <a  href="sub">sub</a>, <a  href="sup">sup</a>, <a  href="code">code</a>, <a  href="preformat">preformat</a>, <a  href="quote">quote</a>, <a  href="note">note</a>, <a  href="list">list</a>, <a  href="audio">audio</a>, <a  href="flash">flash</a>, <a  href="video">video</a>, <a  href="java-applet">java-applet</a>, <a  href="image">image</a>, <a  href="labview">labview</a>, <a  href="download">download</a>, Unicode text</div>
+<a href="param">param</a>, <a href="term">term</a>, <a href="cite">cite</a>, <a href="cite-title">cite-title</a>, <a href="foreign">foreign</a>, <a href="emphasis">emphasis</a>, <a href="sub">sub</a>, <a href="sup">sup</a>, <a href="code">code</a>, <a href="preformat">preformat</a>, <a href="quote">quote</a>, <a href="note">note</a>, <a href="list">list</a>, <a href="audio">audio</a>, <a href="flash">flash</a>, <a href="video">video</a>, <a href="java-applet">java-applet</a>, <a href="image">image</a>, <a href="labview">labview</a>, <a href="download">download</a>, Unicode text</div>
       <h2 class="para-header">
 <span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents">
-<a  href="media">media</a>, <a  href="audio">audio</a>, <a  href="flash">flash</a>, <a  href="video">video</a>, <a  href="java-applet">java-applet</a>, <a  href="image">image</a>, <a  href="labview">labview</a>, <a  href="download">download</a>
+<a href="media">media</a>, <a href="audio">audio</a>, <a href="flash">flash</a>, <a href="video">video</a>, <a href="java-applet">java-applet</a>, <a href="image">image</a>, <a href="labview">labview</a>, <a href="download">download</a>
 </div>
 
 
@@ -5073,11 +5073,11 @@ reference "&amp;amp;". More information can be found on the
       <h2 class="para-header">
 <strong class="title">Children</strong></h2>
 <div class="para" id="cnx_eip_help_children">
-<a  href="param">param</a>, <a  href="term">term</a>, <a  href="cite">cite</a>, <a  href="cite-title">cite-title</a>, <a  href="foreign">foreign</a>, <a  href="emphasis">emphasis</a>, <a  href="sub">sub</a>, <a  href="sup">sup</a>, <a  href="code">code</a>, <a  href="preformat">preformat</a>, <a  href="quote">quote</a>, <a  href="note">note</a>, <a  href="list">list</a>, <a  href="audio">audio</a>, <a  href="flash">flash</a>, <a  href="video">video</a>, <a  href="java-applet">java-applet</a>, <a  href="image">image</a>, <a  href="labview">labview</a>, <a  href="download">download</a>, Unicode text</div>
+<a href="param">param</a>, <a href="term">term</a>, <a href="cite">cite</a>, <a href="cite-title">cite-title</a>, <a href="foreign">foreign</a>, <a href="emphasis">emphasis</a>, <a href="sub">sub</a>, <a href="sup">sup</a>, <a href="code">code</a>, <a href="preformat">preformat</a>, <a href="quote">quote</a>, <a href="note">note</a>, <a href="list">list</a>, <a href="audio">audio</a>, <a href="flash">flash</a>, <a href="video">video</a>, <a href="java-applet">java-applet</a>, <a href="image">image</a>, <a href="labview">labview</a>, <a href="download">download</a>, Unicode text</div>
       <h2 class="para-header">
 <span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents">
-<a  href="media">media</a>, <a  href="audio">audio</a>, <a  href="flash">flash</a>, <a  href="video">video</a>, <a  href="java-applet">java-applet</a>, <a  href="image">image</a>, <a  href="labview">labview</a>, <a  href="download">download</a>
+<a href="media">media</a>, <a href="audio">audio</a>, <a href="flash">flash</a>, <a href="video">video</a>, <a href="java-applet">java-applet</a>, <a href="image">image</a>, <a href="labview">labview</a>, <a href="download">download</a>
 </div>
 
 
@@ -5112,7 +5112,7 @@ reference "&amp;amp;". More information can be found on the
           <div class="media labview example">
 <span class="cnx_label">LabVIEW Example:
             </span>
-       (<a  href="http://cnx.org/content/m11601/1.24/common_distributions.viinfo">run</a>) (<a  href="http://cnx.org/content/m11601/1.24/Common_Distributions.vi">source</a>)
+       (<a href="http://cnx.org/content/m11601/1.24/common_distributions.viinfo">run</a>) (<a href="http://cnx.org/content/m11601/1.24/Common_Distributions.vi">source</a>)
           </div>
         
       </div>
@@ -5202,11 +5202,11 @@ reference "&amp;amp;". More information can be found on the
       <h2 class="para-header">
 <strong class="title">Children</strong></h2>
 <div class="para" id="cnx_eip_help_children">
-<a  href="param">param</a>, <a  href="term">term</a>, <a  href="cite">cite</a>, <a  href="cite-title">cite-title</a>, <a  href="foreign">foreign</a>, <a  href="emphasis">emphasis</a>, <a  href="sub">sub</a>, <a  href="sup">sup</a>, <a  href="code">code</a>, <a  href="preformat">preformat</a>, <a  href="quote">quote</a>, <a  href="note">note</a>, <a  href="list">list</a>, <a  href="audio">audio</a>, <a  href="flash">flash</a>, <a  href="video">video</a>, <a  href="java-applet">java-applet</a>, <a  href="image">image</a>, <a  href="labview">labview</a>, <a  href="download">download</a>, Unicode text</div>
+<a href="param">param</a>, <a href="term">term</a>, <a href="cite">cite</a>, <a href="cite-title">cite-title</a>, <a href="foreign">foreign</a>, <a href="emphasis">emphasis</a>, <a href="sub">sub</a>, <a href="sup">sup</a>, <a href="code">code</a>, <a href="preformat">preformat</a>, <a href="quote">quote</a>, <a href="note">note</a>, <a href="list">list</a>, <a href="audio">audio</a>, <a href="flash">flash</a>, <a href="video">video</a>, <a href="java-applet">java-applet</a>, <a href="image">image</a>, <a href="labview">labview</a>, <a href="download">download</a>, Unicode text</div>
       <h2 class="para-header">
 <span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents">
-<a  href="media">media</a>, <a  href="audio">audio</a>, <a  href="flash">flash</a>, <a  href="video">video</a>, <a  href="java-applet">java-applet</a>, <a  href="image">image</a>, <a  href="labview">labview</a>, <a  href="download">download</a>
+<a href="media">media</a>, <a href="audio">audio</a>, <a href="flash">flash</a>, <a href="video">video</a>, <a href="java-applet">java-applet</a>, <a href="image">image</a>, <a href="labview">labview</a>, <a href="download">download</a>
 </div>
 
 
@@ -5370,11 +5370,11 @@ reference "&amp;amp;". More information can be found on the
       <h2 class="para-header">
 <strong class="title">Children</strong></h2>
 <div class="para" id="cnx_eip_help_children">
-<a  href="param">param</a>, <a  href="term">term</a>, <a  href="cite">cite</a>, <a  href="cite-title">cite-title</a>, <a  href="foreign">foreign</a>, <a  href="emphasis">emphasis</a>, <a  href="sub">sub</a>, <a  href="sup">sup</a>, <a  href="code">code</a>, <a  href="preformat">preformat</a>, <a  href="quote">quote</a>, <a  href="note">note</a>, <a  href="list">list</a>, <a  href="audio">audio</a>, <a  href="flash">flash</a>, <a  href="video">video</a>, <a  href="java-applet">java-applet</a>, <a  href="image">image</a>, <a  href="labview">labview</a>, <a  href="download">download</a>, Unicode text</div>
+<a href="param">param</a>, <a href="term">term</a>, <a href="cite">cite</a>, <a href="cite-title">cite-title</a>, <a href="foreign">foreign</a>, <a href="emphasis">emphasis</a>, <a href="sub">sub</a>, <a href="sup">sup</a>, <a href="code">code</a>, <a href="preformat">preformat</a>, <a href="quote">quote</a>, <a href="note">note</a>, <a href="list">list</a>, <a href="audio">audio</a>, <a href="flash">flash</a>, <a href="video">video</a>, <a href="java-applet">java-applet</a>, <a href="image">image</a>, <a href="labview">labview</a>, <a href="download">download</a>, Unicode text</div>
       <h2 class="para-header">
 <span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents">
-<a  href="media">media</a>, <a  href="audio">audio</a>, <a  href="flash">flash</a>, <a  href="video">video</a>, <a  href="java-applet">java-applet</a>, <a  href="image">image</a>, <a  href="labview">labview</a>, <a  href="download">download</a>
+<a href="media">media</a>, <a href="audio">audio</a>, <a href="flash">flash</a>, <a href="video">video</a>, <a href="java-applet">java-applet</a>, <a href="image">image</a>, <a href="labview">labview</a>, <a href="download">download</a>
 </div>
 
 
@@ -6285,11 +6285,11 @@ is a classic novel.
       <h2 class="para-header">
 <strong class="title">Children</strong></h2>
 <div class="para" id="cnx_eip_help_children">
-<a  href="term">term</a>, <a  href="cite">cite</a>, <a  href="cite-title">cite-title</a>, <a  href="foreign">foreign</a>, <a  href="emphasis">emphasis</a>, <a  href="sub">sub</a>, <a  href="sup">sup</a>, <a  href="code">code</a>, <a  href="preformat">preformat</a>, <a  href="quote">quote</a>, <a  href="note">note</a>, <a  href="list">list</a>, <a  href="media">media</a>, <a  href="footnote">footnote</a>, <a  href="link">link</a>, <a  href="newline">newline</a>, <a  href="space">space</a>, Unicode text</div>
+<a href="term">term</a>, <a href="cite">cite</a>, <a href="cite-title">cite-title</a>, <a href="foreign">foreign</a>, <a href="emphasis">emphasis</a>, <a href="sub">sub</a>, <a href="sup">sup</a>, <a href="code">code</a>, <a href="preformat">preformat</a>, <a href="quote">quote</a>, <a href="note">note</a>, <a href="list">list</a>, <a href="media">media</a>, <a href="footnote">footnote</a>, <a href="link">link</a>, <a href="newline">newline</a>, <a href="space">space</a>, Unicode text</div>
       <h2 class="para-header">
 <span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents">
-<a  href="preformat">preformat</a>, <a  href="para">para</a>, <a  href="title">title</a>, <a  href="label">label</a>, <a  href="cite">cite</a>, <a  href="cite-title">cite-title</a>, <a  href="link">link</a>, <a  href="emphasis">emphasis</a>, <a  href="term">term</a>, <a  href="sub">sub</a>, <a  href="sup">sup</a>, <a  href="quote">quote</a>, <a  href="foreign">foreign</a>, <a  href="footnote">footnote</a>, <a  href="note">note</a>, <a  href="item">item</a>, <a  href="code">code</a>, <a  href="caption">caption</a>, <a  href="commentary">commentary</a>, <a  href="meaning">meaning</a>, <a  href="entry">entry</a>, <a  href="audio">audio</a>, <a  href="flash">flash</a>, <a  href="video">video</a>, <a  href="java-applet">java-applet</a>, <a  href="image">image</a>, <a  href="labview">labview</a>, <a  href="download">download</a>
+<a href="preformat">preformat</a>, <a href="para">para</a>, <a href="title">title</a>, <a href="label">label</a>, <a href="cite">cite</a>, <a href="cite-title">cite-title</a>, <a href="link">link</a>, <a href="emphasis">emphasis</a>, <a href="term">term</a>, <a href="sub">sub</a>, <a href="sup">sup</a>, <a href="quote">quote</a>, <a href="foreign">foreign</a>, <a href="footnote">footnote</a>, <a href="note">note</a>, <a href="item">item</a>, <a href="code">code</a>, <a href="caption">caption</a>, <a href="commentary">commentary</a>, <a href="meaning">meaning</a>, <a href="entry">entry</a>, <a href="audio">audio</a>, <a href="flash">flash</a>, <a href="video">video</a>, <a href="java-applet">java-applet</a>, <a href="image">image</a>, <a href="labview">labview</a>, <a href="download">download</a>
 </div>
 
 
@@ -6578,11 +6578,11 @@ is a classic novel.
       <h2 class="para-header">
 <strong class="title">Children</strong></h2>
 <div class="para" id="cnx_eip_help_children">
-<a  href="term">term</a>, <a  href="cite">cite</a>, <a  href="cite-title">cite-title</a>, <a  href="foreign">foreign</a>, <a  href="emphasis">emphasis</a>, <a  href="sub">sub</a>, <a  href="sup">sup</a>, <a  href="code">code</a>, <a  href="preformat">preformat</a>, <a  href="quote">quote</a>, <a  href="note">note</a>, <a  href="list">list</a>, <a  href="media">media</a>, <a  href="footnote">footnote</a>, <a  href="link">link</a>, <a  href="newline">newline</a>, <a  href="space">space</a>, Unicode text</div>
+<a href="term">term</a>, <a href="cite">cite</a>, <a href="cite-title">cite-title</a>, <a href="foreign">foreign</a>, <a href="emphasis">emphasis</a>, <a href="sub">sub</a>, <a href="sup">sup</a>, <a href="code">code</a>, <a href="preformat">preformat</a>, <a href="quote">quote</a>, <a href="note">note</a>, <a href="list">list</a>, <a href="media">media</a>, <a href="footnote">footnote</a>, <a href="link">link</a>, <a href="newline">newline</a>, <a href="space">space</a>, Unicode text</div>
       <h2 class="para-header">
 <span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents">
-<a  href="section">section</a>, <a  href="quote">quote</a>, <a  href="equation">equation</a>, <a  href="note">note</a>, <a  href="list">list</a>, <a  href="item">item</a>, <a  href="code">code</a>, <a  href="figure">figure</a>, <a  href="subfigure">subfigure</a>, <a  href="example">example</a>, <a  href="exercise">exercise</a>, <a  href="problem">problem</a>, <a  href="solution">solution</a>, <a  href="commentary">commentary</a>, <a  href="definition">definition</a>, <a  href="seealso">seealso</a>, <a  href="rule">rule</a>, <a  href="statement">statement</a>, <a  href="proof">proof</a>, <a  href="table">table</a>
+<a href="section">section</a>, <a href="quote">quote</a>, <a href="equation">equation</a>, <a href="note">note</a>, <a href="list">list</a>, <a href="item">item</a>, <a href="code">code</a>, <a href="figure">figure</a>, <a href="subfigure">subfigure</a>, <a href="example">example</a>, <a href="exercise">exercise</a>, <a href="problem">problem</a>, <a href="solution">solution</a>, <a href="commentary">commentary</a>, <a href="definition">definition</a>, <a href="seealso">seealso</a>, <a href="rule">rule</a>, <a href="statement">statement</a>, <a href="proof">proof</a>, <a href="table">table</a>
 </div>
 
 
@@ -6638,9 +6638,9 @@ is a classic novel.
       <h2 class="para-header">
 <strong class="title">Children</strong></h2>
 <div class="para" id="cnx_eip_help_children">
-<a  href="title">title</a> (one, optional), <a  href="para">para</a>, <a  href="term">term</a>, <a  href="cite">cite</a>, <a  href="cite-title">cite-title</a>, <a  href="foreign">foreign</a>, <a  href="emphasis">emphasis</a>, <a  href="sub">sub</a>, <a  href="sup">sup</a>, <a  href="code">code</a>, <a  href="preformat">preformat</a>, <a  href="quote">quote</a>, <a  href="note">note</a>, <a  href="list">list</a>, <a  href="media">media</a>, <a  href="footnote">footnote</a>, <a  href="link">link</a>, <a  href="newline">newline</a>, <a  href="space">space</a>, <a  href="definition">definition</a>, <a  href="example">example</a>, <a  href="figure">figure</a>, <a  href="table">table</a>, <a  href="rule">rule</a>, <a  href="equation">equation</a>, <a  href="exercise">exercise</a>, Unicode text</div>
+<a href="title">title</a> (one, optional), <a href="para">para</a>, <a href="term">term</a>, <a href="cite">cite</a>, <a href="cite-title">cite-title</a>, <a href="foreign">foreign</a>, <a href="emphasis">emphasis</a>, <a href="sub">sub</a>, <a href="sup">sup</a>, <a href="code">code</a>, <a href="preformat">preformat</a>, <a href="quote">quote</a>, <a href="note">note</a>, <a href="list">list</a>, <a href="media">media</a>, <a href="footnote">footnote</a>, <a href="link">link</a>, <a href="newline">newline</a>, <a href="space">space</a>, <a href="definition">definition</a>, <a href="example">example</a>, <a href="figure">figure</a>, <a href="table">table</a>, <a href="rule">rule</a>, <a href="equation">equation</a>, <a href="exercise">exercise</a>, Unicode text</div>
       <h2 class="para-header">
 <span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents">
-<a  href="preformat">preformat</a>, <a  href="para">para</a>, <a  href="title">title</a>, <a  href="label">label</a>, <a  href="cite">cite</a>, <a  href="cite-title">cite-title</a>, <a  href="link">link</a>, <a  href="emphasis">emphasis</a>, <a  href="term">term</a>, <a  href="sub">sub</a>, <a  href="sup">sup</a>, <a  href="quote">quote</a>, <a  href="foreign">foreign</a>, <a  href="footnote">footnote</a>, <a  href="note">note</a>, <a  href="item">item</a>, <a  href="code">code</a>, <a  href="caption">caption</a>, <a  href="commentary">commentary</a>, <a  href="meaning">meaning</a>, <a  href="entry">entry</a>
+<a href="preformat">preformat</a>, <a href="para">para</a>, <a href="title">title</a>, <a href="label">label</a>, <a href="cite">cite</a>, <a href="cite-title">cite-title</a>, <a href="link">link</a>, <a href="emphasis">emphasis</a>, <a href="term">term</a>, <a href="sub">sub</a>, <a href="sup">sup</a>, <a href="quote">quote</a>, <a href="foreign">foreign</a>, <a href="footnote">footnote</a>, <a href="note">note</a>, <a href="item">item</a>, <a href="code">code</a>, <a href="caption">caption</a>, <a href="commentary">commentary</a>, <a href="meaning">meaning</a>, <a href="entry">entry</a>
 </div>
