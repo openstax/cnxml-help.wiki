@@ -5,66 +5,140 @@
 <div><a href="#tags">CNXML tag list</a></div>
 
 <table border="0" cellspacing="0" cellpadding="0" id="cnx_eip_help_taglist">
+<thead>
+<th valign="top">Block Tags</th>
+
+<th valign="top">Inline Tags</th>
+<th valign="top">CALS Table Tags</th>
+<th valign="top">Media Tags</th>
+</thead>
 <tbody>
 <tr>
 <td valign="top">
-<ul class="bullet">
-<li class="item"><a href="#content">content</a></li>
-<li class="item"><a href="#para">para</a></li>
-<li class="item"><a href="#section">section</a></li>
-<li class="item"><a href="#code">code</a> (block)</li>
-<li class="item"><a href="#list">list</a></li>
-<li class="item"><a href="#equation">equation</a></li>
-<li class="item"><a href="#note">note</a></li>
-<li class="item"><a href="#exercise">exercise</a>
-<ul><li class="item"><a href="#problem">problem</a></li>
-<li class="item"><a href="#solution">solution</a></li>
-<li class="item"><a href="#commentary">commentary</a></li></ul>
-</li>
-
-<li class="item"><a href="#example">example</a></li>
-<li class="item"><a href="#table">table</a>
-<ul><li class="item"><a href="#entry">entry</a></li></ul></li>
-</ul>
+  <div class="list">
+    <ul class="bullet">
+      <li class="item"><a href="#content">content</a></li>
+      <li class="item"><a href="#section">section</a> *</li>
+      <li class="item"><a href="#para">para</a> *</li>
+      <li class="item"><a href="#example">example</a> *</li>
+      <li class="item"><a href="#exercise">exercise</a> *
+        <div class="list">
+          <ul class="bullet">
+            <li class="item"><a href="#problem">problem</a></li>
+            <li class="item"><a href="#solution">solution</a></li>
+            <li class="item"><a href="#commentary">commentary</a></li>
+          </ul>
+        </div>
+      </li>
+      <li class="item"><a href="#rule">rule</a>
+        <div class="list">
+          <ul class="bullet">
+            <li class="item"><a href="#statement">statement</a></li>
+            <li class="item"><a href="#proof">proof</a></li>
+          </ul>
+        </div>
+      </li>
+      <li class="item"><a href="#definition">definition</a>
+        <div class="list">
+          <ul class="bullet">
+            <li class="item"><a href="#meaning">meaning</a></li>
+            <li class="item"><a href="#glossary">glossary</a></li>
+            <li class="item"><a href="#seealso">seealso</a></li>
+          </ul>
+        </div>
+      </li>
+      <li class="item"><a href="#quote">quote</a></li>
+      <li class="item"><a href="#note">note</a> *</li>
+      <li class="item"><a href="#list">list</a> *
+        <div class="list">
+          <ul class="bullet">
+            <li class="item"><a href="#item">item</a></li>
+          </ul>
+        </div>
+      </li>
+      <li class="item"><a href="#figure">figure</a>
+        <div class="list">
+          <ul class="bullet">
+            <li class="item"><a href="#caption">caption</a></li>
+            <li class="item"><a href="#subfigure">subfigure</a></li>
+          </ul>
+        </div>
+      </li>
+      <li class="item"><a href="#equation">equation</a> *</li>
+    </ul>
+  </div>
 </td>
 <td valign="top">
-<ul class="bullet">
-<li class="item"><a href="#rule">rule</a>
-<ul>
-<li class="item"><a href="#statement">statement</a></li>
-<li class="item"><a href="#proof">proof</a></li></ul></li>
-
-<li class="item"><a href="#definition">definition</a></li>
-<li class="item"><a href="#meaning">meaning</a></li>
-<li class="item"><a href="#quote">quote</a> (block)</li>
-<li class="item"><a href="#figure">figure</a></li>
-<li class="item"><a href="#preformat">preformat</a> (block)</li>
-<li class="item"><a href="#newline">newline</a></li>
-<li class="item"><a href="#space">space</a></li>
-</ul>
+  <div class="list">
+    <ul class="bullet">
+      <li class="item"><a href="#emphasis">emphasis</a></li>
+      <li class="item"><a href="#foreign">foreign</a></li>
+      <li class="item"><a href="#code">code</a> *</li>
+      <li class="item"><a href="#link">link</a></li>
+      <li class="item"><a href="#footnote">footnote</a></li>
+      <li class="item"><a href="#cite">cite</a>
+        <div class="list">
+          <ul class="bullet">
+            <li class="item"><a href="#cite-title">cite-title</a></li>
+          </ul>
+        </div>
+      </li>
+      <li class="item"><a href="#term">term</a></li>
+      <li class="item"><a href="#sub">sub</a></li>
+      <li class="item"><a href="#sup">sup</a></li>
+      <li class="item"><a href="#title">title</a></li>
+      <li class="item"><a href="#label">label</a></li>
+      <li class="item"><a href="#space">space</a></li>
+      <li class="item"><a href="#newline">newline</a></li>
+      <li class="item"><a href="#preformat">preformat</a></li>
+    </ul>
+  </div>
 </td>
 <td valign="top">
-<ul class="bullet">
-<li class="item"><a href="#media">media</a></li>
-<li class="item"><a href="#emphasis">emphasis</a></li>
-<li class="item"><a href="#quote">quote</a> (inline)</li>
-<li class="item"><a href="#foreign">foreign</a></li>
-<li class="item"><a href="#code">code</a> (inline)</li>
-<li class="item"><a href="#sub">sub</a></li>
-<li class="item"><a href="#sup">sup</a></li>
-<li class="item"><a href="#preformat">preformat</a> (inline)</li>
-<li class="item"><a href="#link">link</a></li>
-<li class="item"><a href="#cite">cite</a></li>
-<li class="item"><a href="#cite-title">cite-title</a></li>
-<li class="item"><a href="#term">term</a></li>
-<li class="item"><a href="#title">title</a></li>
-<li class="item"><a href="#label">label</a></li>
-<li class="item"><a href="#footnote">footnote</a></li>
-</ul>
+  <div class="list">
+    <ul class="bullet">
+      <li class="item"><a href="#table">table</a> *
+        <div class="list">
+          <ul class="bullet">
+            <li class="item"><a href="#tgroup">tgroup</a></li>
+            <li class="item"><a href="#colspec">colspec</a></li>
+            <li class="item"><a href="#spanspec">spanspec</a></li>
+            <li class="item"><a href="#thead">thead</a></li>
+            <li class="item"><a href="#tfoot">tfoot</a></li>
+            <li class="item"><a href="#tbody">tbody</a></li>
+            <li class="item"><a href="#row">row</a></li>
+            <li class="item"><a href="#entrytbl">entrytbl</a></li>
+            <li class="item"><a href="#entry">entry</a></li>
+          </ul>
+        </div>
+      </li>
+    </ul>
+  </div>
+</td>
+<td valign="top">
+  <div class="list">
+    <ul class="bullet">
+      <li class="item"><a href="#media">media</a>
+        <div class="list">
+          <ul class="bullet">
+            <li class="item"><a href="#image">image</a></li>
+            <li class="item"><a href="#audio">audio</a></li>
+            <li class="item"><a href="#video">video</a></li>
+            <li class="item"><a href="#java-applet">java-applet</a></li>
+            <li class="item"><a href="#download">download</a></li>
+            <li class="item"><a href="#flash">flash</a></li>
+            <li class="item"><a href="#labview">labview</a></li>
+            <li class="item"><a href="#param">param</a></li>
+          </ul>
+        </div>
+      </li>
+    </ul>
+  </div>
 </td>
 </tr>
 </tbody>
 </table>
+
 
 
 
