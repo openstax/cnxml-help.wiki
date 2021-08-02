@@ -18,10 +18,10 @@
   <div class="list">
     <ul class="bullet">
       <li class="item"><a href="#content">content</a></li>
-      <li class="item"><a href="#section">section</a> *</li>
-      <li class="item"><a href="#para">para</a> *</li>
-      <li class="item"><a href="#example">example</a> *</li>
-      <li class="item"><a href="#exercise">exercise</a> *
+      <li class="item"><a href="#section">section</a></li>
+      <li class="item"><a href="#para">para</a></li>
+      <li class="item"><a href="#example">example</a></li>
+      <li class="item"><a href="#exercise">exercise</a>
         <div class="list">
           <ul class="bullet">
             <li class="item"><a href="#problem">problem</a></li>
@@ -48,8 +48,8 @@
         </div>
       </li>
       <li class="item"><a href="#quote">quote</a></li>
-      <li class="item"><a href="#note">note</a> *</li>
-      <li class="item"><a href="#list">list</a> *
+      <li class="item"><a href="#note">note</a></li>
+      <li class="item"><a href="#list">list</a>
         <div class="list">
           <ul class="bullet">
             <li class="item"><a href="#item">item</a></li>
@@ -64,7 +64,7 @@
           </ul>
         </div>
       </li>
-      <li class="item"><a href="#equation">equation</a> *</li>
+      <li class="item"><a href="#equation">equation</a></li>
     </ul>
   </div>
 </td>
@@ -73,7 +73,7 @@
     <ul class="bullet">
       <li class="item"><a href="#emphasis">emphasis</a></li>
       <li class="item"><a href="#foreign">foreign</a></li>
-      <li class="item"><a href="#code">code</a> *</li>
+      <li class="item"><a href="#code">code</a></li>
       <li class="item"><a href="#link">link</a></li>
       <li class="item"><a href="#footnote">footnote</a></li>
       <li class="item"><a href="#cite">cite</a>
@@ -97,7 +97,7 @@
 <td valign="top">
   <div class="list">
     <ul class="bullet">
-      <li class="item"><a href="#table">table</a> *
+      <li class="item"><a href="#table">table</a>
         <div class="list">
           <ul class="bullet">
             <li class="item"><a href="#tgroup">tgroup</a></li>
@@ -126,7 +126,6 @@
             <li class="item"><a href="#video">video</a></li>
             <li class="item"><a href="#java-applet">java-applet</a></li>
             <li class="item"><a href="#download">download</a></li>
-            <li class="item"><a href="#flash">flash</a></li>
             <li class="item"><a href="#labview">labview</a></li>
             <li class="item"><a href="#param">param</a></li>
           </ul>
@@ -138,6 +137,7 @@
 </tr>
 </tbody>
 </table>
+
 
 
 
