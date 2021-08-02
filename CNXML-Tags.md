@@ -4341,7 +4341,7 @@ reference "&amp;amp;". More information can be found on the
           <span class="media" id="greyhound"><img src="https://raw.githubusercontent.com/openstax/cnxml-help/main/image1.jpg" alt="A greyhound relaxing on a bed."></span>
         
       </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
