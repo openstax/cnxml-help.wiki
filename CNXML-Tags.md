@@ -4338,7 +4338,7 @@ reference "&amp;amp;". More information can be found on the
         </code></pre></div>
         <p class="para">Results in this display:</p>
 
-          <span class="media" id="greyhound"><img src="image1.jpg" alt="A greyhound relaxing on a bed."></span>
+          <span class="media" id="greyhound"><img src="/cnxml-help/image1.jpg" alt="A greyhound relaxing on a bed."></span>
         
       </div>
       <div class="example" id="cnx_eip_help_example">
