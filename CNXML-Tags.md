@@ -1627,8 +1627,7 @@
       </div>
       <div id="cnx_eip_help_attributes_list" class="list">
 <h2 class="list-header">
-<strong class="title">Attributes</strong><span class="whats-this">(<a href="terminology#cnx_eip_help_define_attribute_section">what's this?</a>)</span>
-</h2>
+<strong class="title">Attributes</strong></h2>
 <ul class="bullet">
 <li class="item">
 <b>cols</b> <i>(required)</i>: 
@@ -1783,8 +1782,7 @@
       </div>
       <div id="cnx_eip_help_attributes_list" class="list">
 <h2 class="list-header">
-<strong class="title">Attributes</strong><span class="whats-this">(<a href="terminology#cnx_eip_help_define_attribute_section">what's this?</a>)</span>
-</h2>
+<strong class="title">Attributes</strong></h2>
 <ul class="bullet">
 <li class="item">
 <b>colnum</b> <i>(optional)</i>: 
@@ -1973,8 +1971,7 @@
       </div>
       <div id="cnx_eip_help_attributes_list" class="list">
 <h2 class="list-header">
-<strong class="title">Attributes</strong><span class="whats-this">(<a href="terminology#cnx_eip_help_define_attribute_section">what's this?</a>)</span>
-</h2>
+<strong class="title">Attributes</strong></h2>
 <ul class="bullet">
 <li class="item">
 <b>namest</b> <i>(required)</i>: 
@@ -2149,8 +2146,7 @@
       </div>
       <div id="cnx_eip_help_attributes_list" class="list">
 <h2 class="list-header">
-<strong class="title">Attributes</strong><span class="whats-this">(<a href="terminology#cnx_eip_help_define_attribute_section">what's this?</a>)</span>
-</h2>
+<strong class="title">Attributes</strong></h2>
 <ul class="bullet">
 <li class="item">
 <b>valign</b> <i>(optional)</i>: 
@@ -2266,8 +2262,7 @@
       </div>
       <div id="cnx_eip_help_attributes_list" class="list">
 <h2 class="list-header">
-<strong class="title">Attributes</strong><span class="whats-this">(<a href="terminology#cnx_eip_help_define_attribute_section">what's this?</a>)</span>
-</h2>
+<strong class="title">Attributes</strong></h2>
 <ul class="bullet">
 <li class="item">
 <b>valign</b> <i>(optional)</i>: 
@@ -2367,8 +2362,7 @@
       </div>
       <div id="cnx_eip_help_attributes_list" class="list">
 <h2 class="list-header">
-<strong class="title">Attributes</strong><span class="whats-this">(<a href="terminology#cnx_eip_help_define_attribute_section">what's this?</a>)</span>
-</h2>
+<strong class="title">Attributes</strong></h2>
 <ul class="bullet">
 <li class="item">
 <b>valign</b> <i>(optional)</i>: 
@@ -2481,8 +2475,7 @@
       </div>
       <div id="cnx_eip_help_attributes_list" class="list">
 <h2 class="list-header">
-<strong class="title">Attributes</strong><span class="whats-this">(<a href="terminology#cnx_eip_help_define_attribute_section">what's this?</a>)</span>
-</h2>
+<strong class="title">Attributes</strong></h2>
 <ul class="bullet">
 <li class="item">
 <b>valign</b> <i>(optional)</i>: 
@@ -2716,8 +2709,7 @@
       </div>
       <div id="cnx_eip_help_attributes_list" class="list">
 <h2 class="list-header">
-<strong class="title">Attributes</strong><span class="whats-this">(<a href="terminology#cnx_eip_help_define_attribute_section">what's this?</a>)</span>
-</h2>
+<strong class="title">Attributes</strong></h2>
 <ul class="bullet">
 <li class="item">
 <b>cols</b> <i>(required)</i>: 
@@ -2820,6 +2812,7 @@
 <span class="title">Parents</span><span class="whats-this">(<a href="terminology#cnx_eip_help_define_child_parent_section">what's this?</a>)</span>
 </h2>
 <div class="para" id="cnx_eip_help_parents"><a href="row">row</a></div>
+
 
 
 
