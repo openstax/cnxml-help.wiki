@@ -192,7 +192,7 @@
 
 
 
-<div id="para"><h1 id="cnx_eip_help_title">Using the 
+<div id="para"><h1 id="para">Using the 
             &lt;para&gt; tag
           </h1></div>
 
