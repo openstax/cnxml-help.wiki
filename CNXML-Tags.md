@@ -396,7 +396,6 @@
    }
             </code></pre></div>
         
-      </div>
       <p id="cnx_eip_help_code_escaping_cdata" class="para">
       Note that ampersand and angle bracket characters (<code class="codeline">&amp;</code>, <code class="codeline">&lt;</code>, and <code class="codeline">&gt;</code>) must be 
         <dfn class="term">escaped</dfn>.  Their escaped equivalents are <code class="codeline">&amp;amp;</code>, <code class="codeline">&amp;lt;</code>, and <code class="codeline">&amp;gt;</code>,
@@ -405,7 +404,7 @@
            the code text and <code class="codeline">]]&gt;</code> after it 
            to eliminate the need for escaping.
       </p>
-      <div id="cnx_eip_help_attributes_list" class="list">
+    
 <h2 class="list-header">
 <strong class="title">Attributes</strong>
 </h2>
@@ -3691,7 +3690,7 @@
 		<p class="para" id="famous-quote">One of Shakespeare's most famous quotes is <span class="quote inline">"To be or not to be, that is the question."</span></p>
 		
 	  </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+    
 <h2 class="list-header">
 <strong class="title">Attributes</strong>
 </h2>
@@ -4067,7 +4066,7 @@ Roses are red
 </div>
         
       </div>     
-      <div id="cnx_eip_help_attributes_list" class="list">
+    
 <h2 class="list-header">
 <strong class="title">Attributes</strong>
 </h2>
@@ -4197,7 +4196,7 @@ Roses are red
 
       </div>
 
-      <div id="cnx_eip_help_attributes_list" class="list">
+    
 <h2 class="list-header">
 <strong class="title">Attributes</strong></h2>
 <ul class="bullet">
@@ -4306,7 +4305,7 @@ Roses are red
         
       </div>
 
-      <div id="cnx_eip_help_attributes_list" class="list">
+    
 <h2 class="list-header">
 <strong class="title">Attributes</strong></h2>
 <ul class="bullet">
@@ -4899,7 +4898,7 @@ reference "&amp;amp;". More information can be found on the
       <p id="additionalnote" class="para">
       Additional Notes
       </p>
-      <div id="cnx_eip_help_attributes_list" class="list">
+    
 <h2 class="list-header">
 <strong class="title">Attributes</strong></h2>
 <ul class="bullet">
@@ -5159,7 +5158,7 @@ reference "&amp;amp;". More information can be found on the
         
       </div>
       Compare this output to the output of an <a href="audio" >audio</a> tag without a title <code class="codeline">param</code>.
-      <div id="cnx_eip_help_attributes_list" class="list">
+    
 <h2 class="list-header">
 </h2>
 <ul class="bullet">
@@ -5431,7 +5430,7 @@ reference "&amp;amp;". More information can be found on the
 		<p class="para" id="famous-quote">One of Shakespeare's most famous quotes is <span class="quote inline">"To be or not to be, that is the question."</span></p>
 		
 	  </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+    
 <h2 class="list-header">
 <strong class="title">Attributes</strong>
 </h2>
@@ -5656,7 +5655,7 @@ reference "&amp;amp;". More information can be found on the
            the code text and <code class="codeline">]]&gt;</code> after it 
            to eliminate the need for escaping.
       </p>
-      <div id="cnx_eip_help_attributes_list" class="list">
+    
 <h2 class="list-header">
 <strong class="title">Attributes</strong>
 </h2>
@@ -5844,7 +5843,7 @@ Roses are red
 </div>
         
       </div>     
-      <div id="cnx_eip_help_attributes_list" class="list">
+    
 <h2 class="list-header">
 <strong class="title">Attributes</strong>
 </h2>
@@ -5927,7 +5926,7 @@ Check all URLs and replace any ampersands with the entity
 reference "&amp;amp;". More information can be found on the
 <a class="link" href="http://www.w3.org/TR/xhtml1/#C_12" target="_blank">W3C's page</a>.
 </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+    
 <h2 class="list-header">
 <strong class="title">Attributes</strong>
 </h2>
