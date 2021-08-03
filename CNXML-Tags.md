@@ -3674,8 +3674,7 @@
             </blockquote>
           </div>
         
-      </div>
-	  
+  	  
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
 		<p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -3688,7 +3687,6 @@
 	    <p class="para">Results in this display:</p>
 		<p class="para" id="famous-quote">One of Shakespeare's most famous quotes is <span class="quote inline">"To be or not to be, that is the question."</span></p>
 		
-	  </div>
     
 <h2 class="list-header">
 <strong class="title">Attributes</strong>
@@ -5645,7 +5643,6 @@ reference "&amp;amp;". More information can be found on the
    }
             </code></pre></div>
         
-      </div>
       <p id="cnx_eip_help_code_escaping_cdata" class="para">
       Note that ampersand and angle bracket characters (<code class="codeline">&amp;</code>, <code class="codeline">&lt;</code>, and <code class="codeline">&gt;</code>) must be 
         <dfn class="term">escaped</dfn>.  Their escaped equivalents are <code class="codeline">&amp;amp;</code>, <code class="codeline">&amp;lt;</code>, and <code class="codeline">&amp;gt;</code>,
