@@ -4189,7 +4189,6 @@ Roses are red
           </div>        
         
 
-      </div>
 
     
 <h2 class="list-header">
@@ -4282,7 +4281,6 @@ Roses are red
 
 	  atom.
 	</div>
-  </div>
 <div class="solution" id="chem-solution-1" style="display: none;">
 <h3 class="solution-header"><span class="cnx_label">Solution</span></h3>
 <p class="para" id="solution1"> Hydrogen; Oxygen </p>
@@ -4298,7 +4296,6 @@ Roses are red
         </span></a></div>
 </div>
         
-      </div>
 
     
 <h2 class="list-header">
@@ -4888,7 +4885,6 @@ reference "&amp;amp;". More information can be found on the
             <applet codebase="http://cnx.org/content/m12660/1.9/" code="PhasorDemo.class" id="complex-sinusoid" alt="A Complex Sinusoid" width="400" height="500"></applet>
           </span>
         
-      </div>
 
       <p id="additionalnote" class="para">
       Additional Notes
@@ -5009,7 +5005,6 @@ reference "&amp;amp;". More information can be found on the
       
       The <code class="codeline">labview</code> tag is used to place
       LabVIEW files (*.vi) into modules.
-      </div> 
       
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
@@ -5151,7 +5146,6 @@ reference "&amp;amp;". More information can be found on the
             <i><a class="link" href="http://cnx.org/content/m12660/1.9/chromatic_slurred.wav">Chromatic Scale</a></i>
           </div>
         
-      </div>
       Compare this output to the output of an <a href="audio" >audio</a> tag without a title <code class="codeline">param</code>.
     
 <h2 class="list-header">
@@ -5410,7 +5404,6 @@ reference "&amp;amp;". More information can be found on the
             </blockquote>
           </div>
         
-      </div>
 	  
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
 		<p class="para">This CNXML:</p>
@@ -5424,7 +5417,6 @@ reference "&amp;amp;". More information can be found on the
 	    <p class="para">Results in this display:</p>
 		<p class="para" id="famous-quote">One of Shakespeare's most famous quotes is <span class="quote inline">"To be or not to be, that is the question."</span></p>
 		
-	  </div>
     
 <h2 class="list-header">
 <strong class="title">Attributes</strong>
