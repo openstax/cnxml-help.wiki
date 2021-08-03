@@ -153,8 +153,7 @@
   information in a document module. It separates the content information 
   from the document metadata. A document may contain only one 
         <code class="codeline">content</code> tag.
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para"></p>
 <div class="code"><pre class="codeblock"><code>
@@ -200,8 +199,7 @@
 
   The <code class="codeline">para</code> tag contains a paragraph of 
   text. The text may contain other CNXML elements and markup.
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -264,8 +262,7 @@
 
   The <code class="codeline">section</code> tag divides a document into 
   sections, topics, subsections, or subtopics.
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -365,8 +362,7 @@
 
       The <code class="codeline">code</code> tag is used to insert a line or 
       block of computer code (for example a command) into a document.
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -381,8 +377,7 @@
            get a listing of configuration files.
           </p>
         
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -466,8 +461,7 @@
   into a list. Lists can be either inline or block, and the element
   offers a variety of different attributes that control the display and
   behavior of the list.
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -488,8 +482,7 @@
             </ul>
           </div>
         
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -617,8 +610,7 @@
     The <code class="codeline">item</code> tag is used to specify an item 
     of a list. It appears only as the child of <a href="list" >list</a> 
     tags.
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -685,8 +677,7 @@
         tags when you want to display mathematical formulas or 
         equations in your CNXML document.
         </div>
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -741,8 +732,7 @@
             <span class="equation-number">(1)</span>
           </div>
         
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -811,8 +801,7 @@
         you may want set apart from the current body of text. These 
         notes can be points of information, cautions, warnings, and so 
         on.
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -902,8 +891,7 @@
   task is contained within a <a href="#problem">problem</a> tag and the 
   answer is contained within a <a href="#solution">solution</a> tag, both of 
   which are inside the <code class="codeline">exercise</code> tag. 
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -1010,8 +998,7 @@
         <a href="solution" >solution</a> tags appear inside the 
         <a href="exercise" >exercise</a> tag to present a question or task and an 
   answer, respectively, to the reader. 
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
        <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -1101,8 +1088,7 @@
         <code class="codeline">solution</code> tags appear inside the <a href="exercise" >exercise</a> 
   tag to present a question or task and an answer, respectively, 
   to the reader. 
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -1206,8 +1192,7 @@
       associated with the exercise itself and may present itself in the 
       form of a follow-up question, explanation, or variation of the 
       exercise.  
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -1309,8 +1294,7 @@
       with the <a href="#definition">definition</a> tag where it can be used to 
       give an example of the <a href="#meaning">meaning</a> of a 
         <a href="#term">term</a>.
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -1380,8 +1364,7 @@
   Model</a> for including tables in CNXML documents.  For a 
   more complete description of the CALS Table consult the <a href="#http://www.oasis-open.org/specs/a502.htm" target="_blank" class="link">CALS Table 
   Model Spec</a>.
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -1570,8 +1553,7 @@
 
   The <code class="codeline">tgroup</code> tag identifies a new portion 
   of a <a href="table">table</a>.
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -1751,8 +1733,7 @@
 
   The <code class="codeline">colspec</code> tag specifies a column of a 
         <a href="table">table</a> or <a href="entrytbl">entrytbl</a>
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -1935,8 +1916,7 @@
   be referenced by its spanname for repeated use in 
         <a href="entry">entry</a> or <a href="entrytbl">entrytbl</a> in different 
         <a href="row">row</a>s.
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -2106,8 +2086,7 @@
   The <code class="codeline">thead</code> tag identifies the heading 
         <a href="row">row</a> of a <a href="tgroup">tgroup</a> or 
         <a href="entrytbl">entrytbl</a>.
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -2219,8 +2198,7 @@
   The <code class="codeline">tfoot</code> tag identifies the 
         <a href="row">row</a>s of footer information that are displayed after 
   the <a href="tbody">tbody</a>.
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -2331,8 +2309,7 @@
 
   The <code class="codeline">tbody</code> tag identifies the body of a 
         <a href="tgroup">tgroup</a> or <a href="entrytbl">entrytbl</a>.
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -2429,8 +2406,7 @@
   The <code class="codeline">row</code> tag identifies the row of 
   information in a <a href="thead">thead</a>, <a href="tbody">tbody</a>, or 
         <a href="tfoot">tfoot</a>.
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -2556,8 +2532,7 @@
         <a href="tbody">tbody</a> in a tgroup. The content model is the same as 
   that of a <a href="tgroup">tgroup</a> except that <a href="tfoot">tfoot</a> is 
   ommitted and <code class="codeline">entrytbl</code> is self-excluding.
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -2846,8 +2821,7 @@
       
   The <code class="codeline">entry</code> tag identifies a table cell in a 
         <a href="row" >row</a>.
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -3083,8 +3057,7 @@
   such as a theorem, axiom, lemma, rule of thumb, etc., that 
   is presented as a statement optionally accompanied by a proof or  
   examples. This tag is especially useful for mathematical texts.
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -3186,8 +3159,7 @@
   The <code class="codeline">statement</code> tag is used inside the 
         <a href="rule" >rule</a> tag to write a definition or description of 
   the rule in which it is placed.
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -3254,8 +3226,7 @@
         <a href="statement" >statement</a> and <code class="codeline">proof</code> tags 
   appear inside the <a href="rule" >rule</a> tag to state a rule and to 
   present the proof of the rule.
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -3336,8 +3307,7 @@
 
     The <code class="codeline">definition</code> tag is used to define a 
     word or a term.
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
                 <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -3443,8 +3413,7 @@
         <a href="definition" >definition</a> tag. Each term can have multiple 
   definitions and therefore multiple 
         <code class="codeline">meaning</code> tags.
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -3532,8 +3501,7 @@
   document that you may not want to appear in the body of text. 
   For more information see <a href="http://cnx.org/content/m11215/latest/" target="_blank" class="link">CNXML Reference 
   Extensions</a>.
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -3604,8 +3572,7 @@
       
   The <code class="codeline">seealso</code> tag is used to list related terms 
   that you believe are beneficial to the reader of the document.
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
                <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -3681,8 +3648,7 @@
 
   The <code class="codeline">quote</code> tag is used to insert a 
   quotation, either inline or set apart in a block.
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -3820,8 +3786,7 @@
   The <code class="codeline">figure</code> tag is used to provide the 
   structure for inserting a figure into a CNXML document. A figure 
   may contain an image, multimedia object, or caption tag.
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -3917,8 +3882,7 @@
         <code class="codeline">caption</code> tag. In contrast, using the 
         <a href="title" >title</a> tag you can enter only a brief title or label 
         that appears above a figure.
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -3985,8 +3949,7 @@
         <code class="codeline">subfigure</code> tag is similar to the 
         <a href="figure" >figure</a> tag, except that it cannot contain another 
         <code class="codeline">subfigure</code> tag.
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -4076,8 +4039,7 @@
     The <code class="codeline">preformat</code> tag is used to insert a line or 
     block of pre-formatted text into a document.  This can be useful for 
     situations where explicit line breaks or character alignment is necessary.
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -4149,8 +4111,7 @@ Roses are red
       
       The <code class="codeline">newline</code> tag is used to create an explicit line break in a body of text.  It can also be used to 
       insert one or more blank lines in the document.
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -4290,8 +4251,7 @@ Roses are red
           </h1></div>
       
       The <code class="codeline">space</code> tag is used to create inline space within other elements, such as <a href="para" >para</a>.
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -4406,8 +4366,7 @@ Check all media <dfn class="term">src</dfn> URLs and replace any ampersands with
 reference "&amp;amp;". More information can be found on the
 <a class="link" href="http://www.w3.org/TR/xhtml1/#C_12" target="_blank">W3C's page</a>.
 </div>
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -4491,8 +4450,7 @@ reference "&amp;amp;". More information can be found on the
       image files, such as JPG, GIF, and PNG, into modules. Any image file with a valid
         <a href="http://www.duke.edu/websrv/file-extensions.html" target="_blank" class="link">MIME type</a>
       can be included on the page.
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -4632,8 +4590,7 @@ reference "&amp;amp;". More information can be found on the
       audio files, such as MP3, WAV, and AIFF, into modules. Any audio file with a valid
         <a href="http://www.duke.edu/websrv/file-extensions.html" target="_blank" class="link">MIME type</a>
       can be included on the page.
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -4767,8 +4724,7 @@ reference "&amp;amp;". More information can be found on the
       video files, such as MPEG, AVI, and MOV, into modules. Any video file with a valid
         <a href="http://www.duke.edu/websrv/file-extensions.html" target="_blank" class="link">MIME type</a>
       can be included on the page.    
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -4921,8 +4877,7 @@ reference "&amp;amp;". More information can be found on the
       
       The <code class="codeline">java-applet</code> tag is used to place
       Java applets into modules. 
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -5183,8 +5138,7 @@ reference "&amp;amp;". More information can be found on the
 <div class="para" id="cnx_eip_help_description">
   The <code class="codeline">param</code> tag is used to pass parameters 
   to the various types of media elements.
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -5252,8 +5206,7 @@ reference "&amp;amp;". More information can be found on the
       insert a link to a file download. The file can be located
       in the module directory itself, or another location
       on the Web.
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -5360,8 +5313,7 @@ reference "&amp;amp;". More information can be found on the
   note that this tag refers to <i>semantic</i> emphasis and not to 
   any specific font, since different style sheets may render 
   emphasized text using different fonts and styles.
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -5436,8 +5388,7 @@ reference "&amp;amp;". More information can be found on the
 
   The <code class="codeline">quote</code> tag is used to insert a 
   quotation, either inline or set apart in a block.
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -5573,8 +5524,7 @@ reference "&amp;amp;". More information can be found on the
 
   The <code class="codeline">foreign</code> tag is used to identify any 
   text that is a foreign word or phrase.
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -5663,8 +5613,7 @@ reference "&amp;amp;". More information can be found on the
 
       The <code class="codeline">code</code> tag is used to insert a line or 
       block of computer code (for example a command) into a document.
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -5679,8 +5628,7 @@ reference "&amp;amp;". More information can be found on the
            get a listing of configuration files.
           </p>
         
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -5764,8 +5712,7 @@ reference "&amp;amp;". More information can be found on the
       The <code class="codeline">sub</code> tag is used to display subscript text. It should not be used to
       markup mathematical expressions; instead, use <a href="#http://cnx.org/content/m9008/latest/" target="_blank" class="link">
       Content MathML</a> to create expressions with subscripts.
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -5814,8 +5761,7 @@ reference "&amp;amp;". More information can be found on the
       The <code class="codeline">sup</code> tag is used to display superscript text.  It should not be used to
       markup mathematical exponents; instead, use <a href="#http://cnx.org/content/m9008/latest/" target="_blank" class="link">
       Content MathML</a> to create exponents and math with superscripts.
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -5870,8 +5816,7 @@ reference "&amp;amp;". More information can be found on the
     The <code class="codeline">preformat</code> tag is used to insert a line or 
     block of pre-formatted text into a document.  This can be useful for 
     situations where explicit line breaks or character alignment is necessary.
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -5950,8 +5895,7 @@ Roses are red
 
   The <code class="codeline">link</code> tag is used to insert links to 
   internal or external locations or resources.
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -6070,8 +6014,7 @@ reference "&amp;amp;". More information can be found on the
     in conjunction with the <a href="#cite-title">cite-title</a>
     element to set the title apart from the rest of the
     citation.
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -6089,8 +6032,7 @@ is a classic novel.
 is a classic novel.
           </p>
         
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -6177,8 +6119,7 @@ is a classic novel.
       the title of a citation. The <a href="cite" >cite</a> element contains
       the full text of the citation, whereas the cite-title only contains the
       title of the citation.
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -6264,8 +6205,7 @@ is a classic novel.
   phrase being defined. It can be used inside a 
         <a href="#definition">definition</a> tag or in regular text. Words marked 
   with the term tag appear in the index section of a collection PDF.
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -6380,8 +6320,7 @@ is a classic novel.
       <p id="additionalnote" class="para">
       Note: The <code class="codeline">title</code> element replaces the now-deprecated <code class="codeline">name</code> element beginning with CNXML 0.6.
       </p>
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -6402,8 +6341,7 @@ is a classic novel.
             </ul>
           </div>
         
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -6470,8 +6408,7 @@ is a classic novel.
       labels, such as <a href="figure" >figure</a> and <a href="example" >example</a>.  This can be particularly helpful
       when translating content to other languages. The <code class="codeline">label</code> tag does not affect
       numbering; numbering is controlled by the parent tag's "type" attribute.
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -6492,8 +6429,7 @@ is a classic novel.
 <tbody><tr><td class="inner-figure"><span class="media" id="dogpic"><img src="image1.jpg" alt="Un perro sentado en una cama"></span></td></tr></tbody>
 </table></div>
         
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -6550,8 +6486,7 @@ is a classic novel.
       
       The <code class="codeline">footnote</code> tag is used to generate a footnote on selected text.
 
-      </div>
-      <div class="example" id="cnx_eip_help_example">
+
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
