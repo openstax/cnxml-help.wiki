@@ -3675,7 +3675,7 @@
           </div>
         
       </div>
-	  <div class="example" id="cnx_eip_help_example">
+	  
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
 		<p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -4131,7 +4131,7 @@ Roses are red
         
       </div>
 
-      <div class="example" id="cnx_eip_help_example">
+      
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -5014,7 +5014,7 @@ reference "&amp;amp;". More information can be found on the
       The <code class="codeline">labview</code> tag is used to place
       LabVIEW files (*.vi) into modules.
       </div> 
-      <div class="example" id="cnx_eip_help_example">
+      
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -5415,7 +5415,7 @@ reference "&amp;amp;". More information can be found on the
           </div>
         
       </div>
-	  <div class="example" id="cnx_eip_help_example">
+	  
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
 		<p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -6136,7 +6136,7 @@ is a classic novel.
 </p>
         
       </div>
-        <div class="example" id="cnx_eip_help_example">
+        
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
@@ -6218,7 +6218,7 @@ is a classic novel.
           </p>
         
       </div>
-        <div class="example" id="cnx_eip_help_example">
+        
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
