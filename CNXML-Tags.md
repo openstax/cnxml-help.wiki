@@ -412,7 +412,7 @@
 <li class="item">
 <b>display</b> <i>(optional)</i>: 
       
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">inline - The code will be included in the 
                 current line of text (default).</li>
@@ -518,7 +518,7 @@
 <b>list-type</b> <i>(optional)</i>: 
       
             Defines the type of list: Ordered, unordered, or bulleted by <a href="#label">label</a>s on each of the items.
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">bulleted - Bullets the list of items (default).</li>
             <li class="item">enumerated - Creates a list in which each item is numbered in order.</li>
@@ -566,7 +566,7 @@
 <li class="item">
 <b>display</b> <i>(optional)</i>: 
       
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">block - The list will be set apart from the surrounding text (default). 
               If the display attribute is set to "block" or is absent, then an id is required.</li>
@@ -675,7 +675,6 @@
           <code class="codeline">equation</code> with <a href="#http://cnx.org/content/m9008/latest/" target="_blank" class="link">Content MathML</a> 
         tags when you want to display mathematical formulas or 
         equations in your CNXML document.
-        </div>
 
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
@@ -837,7 +836,7 @@
 <li class="item">
 <b>display</b> <i>(optional)</i>: 
       
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">block - The note will be set apart from the surrounding text (default).
               If the display attribute is set to "block" or is absent, then an id is required.
@@ -945,7 +944,7 @@
 <b>print-placement</b> <i>(optional)</i>: 
       
           Determines where the exercise will be placed relative to other content in the PDF version of the document.
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">end - When viewing the PDF version of the content, the exercise will
               be moved to the end of the chapter (default, except for an <code class="codeline">exercise</code> contained in an   
@@ -1143,7 +1142,7 @@
           Determines where the solution will be placed relative to other content in the PDF version of the document.  Setting the 
           "print-placement" value on <code class="codeline">solution</code> can be useful for overriding the value of "print-placement" set 
           in <a href="exercise" >exercise</a> if the exercise has more than one <code class="codeline">solution</code>.
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">end - When viewing the PDF version of the content, the exercise will
               be moved to the end of the chapter (default, except for an <code class="codeline">exercise</code> contained in an   
@@ -1478,7 +1477,7 @@
 <b>frame</b> <i>(optional)</i>: 
       
       Position of lines drawn around table.
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">all - All sides of the table (default).</li>
             <li class="item">sides - Left and right.</li>
@@ -1493,7 +1492,7 @@
       
       Sets whether the internal column rulings are displayed or not (ignored for the rightmost column of the 
       <code class="codeline">table</code>, where the "frame" value applies).
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">0 - Do not display column rulings.</li>
             <li class="item">any positive integer - Display column rulings.</li>
@@ -1505,7 +1504,7 @@
       
       Sets whether the internal row rulings are displayed or not (ignored for the last <a href="#row">row</a> of the 
       <code class="codeline">table</code>, where the "frame" value applies).
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">0 - Do not display column rulings.</li>
             <li class="item">any positive integer - Display column rulings.</li>
@@ -1516,7 +1515,7 @@
 <b>pgwide</b> <i>(optional)</i>: 
       
       Determines the available width of the table.
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">0 - Maximum width of the table is the galley 
         width (default).</li>
@@ -1663,7 +1662,7 @@
       
     Sets whether the internal column rulings are displayed or not (ignored for the rightmost column of the <a href="table">table</a>, where 
     the "frame" value applies).
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">0 - Do not display column rulings.</li>
             <li class="item">any other integer - Display column rulings.</li>
@@ -1676,7 +1675,7 @@
       
     Sets whether the internal row rulings are displayed or not (ignored for the last <a href="row">row</a> of the <a href="table">table</a>, where 
     the "frame" value applies).
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">0 - Do not display row rulings.</li>
             <li class="item">any other integer - Display row rulings.</li>
@@ -1688,7 +1687,7 @@
 <b>align</b> <i>(optional)</i>: 
       
     Sets how the text will be aligned.
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">left - Left aligned (default).</li>
             <li class="item">right - Right aligned.</li>
@@ -1819,7 +1818,7 @@
 <b>colwidth</b> <i>(optional)</i>: 
       
     The width of the column.
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">a proportional measure (i.e., number*) - "5*" means five times the proportion.</li>
             <li class="item">a fixed measure (i.e., a number followed by units) - "3pt" means 3 points.</li>
@@ -1835,7 +1834,7 @@
     Sets whether the internal column rulings are displayed or not (ignored for the rightmost column of a <a href="table">table</a>, where the 
     "frame" value applies, and for the rightmost column of an <a href="entrytbl">entrytbl</a>, where the <a href="entrytbl">entrytbl</a>'s 
     "colsep" value applies).
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">0 - Do not display column rulings.</li>
             <li class="item">any other integer - Display column rulings.</li>
@@ -1849,7 +1848,7 @@
     Sets whether the internal row rulings are displayed or not (ignored for the last <a href="row">row</a> of the <a href="table">table</a>, where 
     the "frame" value applies, and for the last <a href="row">row</a> of an <a href="entrytbl">entrytbl</a>, where the <a href="entrytbl">entrytbl</a>'s 
     "rowsep" value applies).
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">0 - Do not display row rulings.</li>
             <li class="item">any other integer - Display row rulings.</li>
@@ -1861,7 +1860,7 @@
 <b>align</b> <i>(optional)</i>: 
       
     Sets how the text will be aligned.
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">left - Left aligned.</li>
             <li class="item">right - Right aligned.</li>
@@ -2011,7 +2010,7 @@
     Sets whether the internal column rulings are displayed or not (ignored for the rightmost column of a <a href="table">table</a>, where the 
     "frame" value applies, and for the rightmost column of an <a href="entrytbl">entrytbl</a>, where the <a href="entrytbl">entrytbl</a>'s 
     "colsep" value applies).
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">0 - Do not display column rulings.</li>
             <li class="item">any other integer - Display column rulings.</li>
@@ -2024,7 +2023,7 @@
     Sets whether the internal row rulings are displayed or not (ignored for the last <a href="row">row</a> of the <a href="table">table</a>, where 
     the "frame" value applies, and for the last <a href="row">row</a> of an <a href="entrytbl">entrytbl</a>, where the <a href="entrytbl">entrytbl</a>'s 
     "rowsep" value applies).
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">0 - Do not display row rulings.</li>
             <li class="item">any other integer - Display row rulings.</li>
@@ -2035,7 +2034,7 @@
 <b>align</b> <i>(optional)</i>: 
       
     Sets how the text will be aligned.
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">left - Left aligned.</li>
             <li class="item">right - Right aligned.</li>
@@ -2164,7 +2163,7 @@
 <b>valign</b> <i>(optional)</i>: 
       
           Vertical position of the text within the <a href="entry">entry</a>.
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">top</li>
             <li class="item">middle</li>
@@ -2276,7 +2275,7 @@
 <b>valign</b> <i>(optional)</i>: 
       
           Vertical position of the text within the <a href="entry">entry</a>.
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">top - (default)</li>
             <li class="item">middle</li>
@@ -2372,7 +2371,7 @@
 <b>valign</b> <i>(optional)</i>: 
       
           Vertical position of the text within the <a href="entry">entry</a>.
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">top - (default)</li>
             <li class="item">middle</li>
@@ -2481,7 +2480,7 @@
 <b>valign</b> <i>(optional)</i>: 
       
           Vertical position of the text within the <a href="entry">entry</a>.
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">top</li>
             <li class="item">middle</li>
@@ -2496,7 +2495,7 @@
     Sets whether the internal row rulings are displayed or not (ignored for the last <a href="row">row</a> of the <a href="table">table</a>, where 
     the "frame" value applies, and for the last <a href="row">row</a> of an <a href="entrytbl">entrytbl</a>, where the <a href="entrytbl">entrytbl</a>'s 
     "rowsep" value applies).
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">0 - Do not display row rulings.</li>
             <li class="item">any other integer - Display row rulings.</li>
@@ -2741,7 +2740,7 @@
       
     Sets whether the internal column rulings are displayed or not (ignored for the rightmost column of the <a href="table">table</a>, where 
     the "frame" value applies).
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">0 - Do not display column rulings.</li>
             <li class="item">any other integer - Display column rulings.</li>
@@ -2754,7 +2753,7 @@
       
     Sets whether the internal row rulings are displayed or not (ignored for the last <a href="row">row</a> of the table, where the "frame" 
     value applies).
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">0 - Do not display row rulings.</li>
             <li class="item">any other integer - Display row rulings.</li>
@@ -2766,7 +2765,7 @@
 <b>align</b> <i>(optional)</i>: 
       
     Sets how the text will be aligned.
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">left - Left aligned.</li>
             <li class="item">right - Right aligned.</li>
@@ -2925,7 +2924,7 @@
 <b>morerows</b> <i>(optional)</i>: 
       
           How many more rows the <code class="codeline">entry</code> will span vertically.
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">0 - 
               The <code class="codeline">entry</code> will span no rows (default).
@@ -2964,7 +2963,7 @@
     Sets whether the internal column rulings are displayed or not (ignored for the rightmost column of a <a href="table" >table</a>, where the 
     "frame" value applies, and for the rightmost column of an <a href="entrytbl" >entrytbl</a>, where the <a href="entrytbl" >entrytbl</a>'s 
     "colsep" value applies).
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">0 - Do not display column rulings.</li>
             <li class="item">any positive integer - Display column rulings.</li>
@@ -2978,7 +2977,7 @@
     Sets whether the internal row rulings are displayed or not (ignored for the last <a href="row" >row</a> of the <a href="table" >table</a>, where 
     the "frame" value applies, and for the last <a href="row" >row</a> of an <a href="entrytbl" >entrytbl</a>, where the <a href="entrytbl" >entrytbl</a>'s 
     "rowsep" value applies).
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">0 - Do not display row rulings.</li>
             <li class="item">any positive integer - Display row rulings.</li>
@@ -2990,7 +2989,7 @@
 <b>align</b> <i>(optional)</i>: 
       
     Sets how the text will be aligned.
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">left - Left aligned.</li>
             <li class="item">right - Right aligned.</li>
@@ -3020,7 +3019,7 @@
 <b>valign</b> <i>(optional)</i>: 
       
           Vertical position of the text within the <a href="entry" >entry</a>.
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">top</li>
             <li class="item">middle</li>
@@ -3698,7 +3697,7 @@
 <li class="item">
 <b>display</b> <i>(optional)</i>: 
       
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">block - The quote will be set apart from the surrounding text (default).
               If the display attribute is set to "block" or is absent, then an id is required.</li>
@@ -3736,7 +3735,7 @@
     </li>
 <li class="item">
 <b>window</b> <i>(optional)</i>: 
-      <div><i>Possible values:</i></div>
+      <i>Possible values:</i>
 <div class="list"><ul class="bullet">
 <li class="item">replace - The code will navigate to the reference URL in the same current window (default).</li>
 <li class="item">new - The code will be navigate to the reference URL in a new window</li>
@@ -3817,7 +3816,7 @@
       
     Allows you to determine which way <a href="#subfigure">subfigure</a> elements are 
     arranged. Has no effect if the figure has no <a href="#subfigure">subfigure</a> children.
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">horizontal - 
         Subfigures appear side by side (default).
@@ -4074,7 +4073,7 @@ Roses are red
 <li class="item">
 <b>display</b> <i>(optional)</i>: 
       
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">block - The pre-formatted text will be set apart from the surrounding text (default). 
                 If the display attribute is set to "block" or is absent, then an id is required.</li>
@@ -4208,7 +4207,7 @@ Roses are red
 <li class="item">
 <b>effect</b> <i>(optional)</i>: 
       The presentation style of the line.
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">normal - A blank line is inserted (default).</li>
             <li class="item">underline - An underlined line is inserted.</li>
@@ -4317,7 +4316,7 @@ Roses are red
 <li class="item">
 <b>effect</b> <i>(optional)</i>: 
       The presentation style of the blank space.
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">normal - Blank space is inserted (default).</li>
             <li class="item">underline - An underlined space is inserted.</li>
@@ -4398,7 +4397,7 @@ reference "&amp;amp;". More information can be found on the
 <li class="item">
 <b>display</b> <i>(optional)</i>: 
       
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">block - The media will be set apart from the 
           surrounding text.</li>
@@ -4518,7 +4517,7 @@ reference "&amp;amp;". More information can be found on the
       
       Specifies whether this object should be displayed in the online or PDF version of the content, or be used as the default media object.  
 	  If there is no default media object present, then the <code class="codeline">&lt;media&gt;</code> element will only be displayed for the version(s) specified.
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">default - This element is used for both PDF and online versions unless another, version-specific element is present (default).</li>
             <li class="item">pdf - This element is used only for the PDF version of the content.</li>
@@ -4638,7 +4637,7 @@ reference "&amp;amp;". More information can be found on the
       
       Specifies whether this object should be displayed in the online or PDF version of the content, or be used as the default media object.  
 	  If there is no default object present, then the <code class="codeline">&lt;media&gt;</code> element will only be displayed for the version(s) specified.
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">default - This element is used for both PDF and online versions unless another, version-specific element is present (default).</li>
             <li class="item">pdf - This element is used only for the PDF version of the content.</li>
@@ -4654,7 +4653,7 @@ reference "&amp;amp;". More information can be found on the
 <b>autoplay</b> <i>(optional)</i>: 
       
       Toggles the audio file on or off autoplay mode.
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">true - Plays the audio file automatically.</li>
             <li class="item">false - Does not play the audio file automatically.</li>
@@ -4664,7 +4663,7 @@ reference "&amp;amp;". More information can be found on the
 <b>loop</b> <i>(optional)</i>: 
       
       Toggles audio file looping.
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">true - Loops the audio.</li>
             <li class="item">false - Does not loop the audio (default).</li>
@@ -4674,7 +4673,7 @@ reference "&amp;amp;". More information can be found on the
 <b>controller</b> <i>(optional)</i>: 
       
       Toggles a timeline controller for the audio file.
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">true - Displays a timeline controller.</li>
             <li class="item">false - Does display a timeline controller.</li>
@@ -4776,7 +4775,7 @@ reference "&amp;amp;". More information can be found on the
       
       Specifies whether this object should be displayed in the online or PDF version of the content, or be used as the default media object.  
 	  If there is no default media object present, then the <code class="codeline">&lt;media&gt;</code> element will only be displayed for the version(s) specified.
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">default - This element is used for both PDF and online versions unless another, version-specific element is present (default).</li>
             <li class="item">pdf - This element is used only for the PDF version of the content.</li>
@@ -4792,7 +4791,7 @@ reference "&amp;amp;". More information can be found on the
 <b>autoplay</b> <i>(optional)</i>: 
       
       Toggles the video file on or off autoplay mode.
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">true - Plays the video file automatically.</li>
             <li class="item">false - Does not play the video file automatically.</li>
@@ -4802,7 +4801,7 @@ reference "&amp;amp;". More information can be found on the
 <b>loop</b> <i>(optional)</i>: 
       
       Toggles video file looping.
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">true - Loops the video.</li>
             <li class="item">false - Does not loop the video (default).</li>
@@ -4812,7 +4811,7 @@ reference "&amp;amp;". More information can be found on the
 <b>controller</b> <i>(optional)</i>: 
       
       Toggles a timeline controller for the video file.
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">true - Displays a timeline controller.</li>
             <li class="item">false - Does not display a timeline controller.</li>
@@ -4921,7 +4920,7 @@ reference "&amp;amp;". More information can be found on the
       
       Specifies whether this object should be displayed in the online or PDF version of the content, or be used as the default media object.  
 	  If there is no default object present, then the <code class="codeline">&lt;media&gt;</code> element will only be displayed for the version(s) specified.
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">default - This element is used for both PDF and online versions unless another, version-specific element is present (default).</li>
             <li class="item">pdf - This element is used only for the PDF version of the content.</li>
@@ -5059,7 +5058,7 @@ reference "&amp;amp;". More information can be found on the
 <li class="item">
 <b>version</b> <i>(required)</i>: 
       
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">7.0 - Specifies that the version of the LabVIEW file is 7.0.</li>
             <li class="item">8.0 - Specifies that the version of the LabVIEW file is 8.0.</li>
@@ -5080,7 +5079,7 @@ reference "&amp;amp;". More information can be found on the
       
       Specifies whether this object should be displayed in the online or PDF version of the content, or be used as the default media object.  
 	  If there is no default media object present, then the <code class="codeline">&lt;media&gt;</code> element will only be displayed for the version(s) specified.
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">default - This element is used for both PDF and online versions unless another, version-specific element is present (default).</li>
             <li class="item">pdf - This element is used only for the PDF version of the content.</li>
@@ -5255,7 +5254,7 @@ reference "&amp;amp;". More information can be found on the
       
       Specifies whether this object should be displayed in the online or PDF version of the content, or be used as the default media object.  
 	  If there is no default object present, then the <code class="codeline">&lt;media&gt;</code> element will only be displayed for the version(s) specified.
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">default - This element is used for both PDF and online versions unless another, version-specific element is present (default).</li>
             <li class="item">pdf - This element is used only for the PDF version of the content.</li>
@@ -5346,7 +5345,7 @@ reference "&amp;amp;". More information can be found on the
 <b>effect</b> <i>(optional)</i>: 
       
     A style to apply to the emphasized text.
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">bold - The text will be boldface (default).</li>
             <li class="item">italics - The text will be italicized.</li>
@@ -5438,7 +5437,7 @@ reference "&amp;amp;". More information can be found on the
 <li class="item">
 <b>display</b> <i>(optional)</i>: 
       
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">block - The quote will be set apart from the surrounding text (default).
               If the display attribute is set to "block" or is absent, then an id is required.</li>
@@ -5476,7 +5475,7 @@ reference "&amp;amp;". More information can be found on the
     </li>
 <li class="item">
 <b>window</b> <i>(optional)</i>: 
-      <div><i>Possible values:</i></div>
+      <i>Possible values:</i>
 <div class="list"><ul class="bullet">
 <li class="item">replace - The code will navigate to the reference URL in the same current window (default).</li>
 <li class="item">new - The code will be navigate to the reference URL in a new window</li>
@@ -5573,7 +5572,7 @@ reference "&amp;amp;". More information can be found on the
     </li>
 <li class="item">
 <b>window</b> <i>(optional)</i>: 
-      <div><i>Possible values:</i></div>
+      <i>Possible values:</i>
 <div class="list"><ul class="bullet">
 <li class="item">replace - The code will navigate to the reference URL in the same current window (default).</li>
 <li class="item">new - The code will be navigate to the reference URL in a new window</li>
@@ -5663,7 +5662,7 @@ reference "&amp;amp;". More information can be found on the
 <li class="item">
 <b>display</b> <i>(optional)</i>: 
       
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">inline - The code will be included in the 
                 current line of text (default).</li>
@@ -5851,7 +5850,7 @@ Roses are red
 <li class="item">
 <b>display</b> <i>(optional)</i>: 
       
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">block - The pre-formatted text will be set apart from the surrounding text (default). 
                 If the display attribute is set to "block" or is absent, then an id is required.</li>
@@ -5958,7 +5957,7 @@ reference "&amp;amp;". More information can be found on the
     </li>
 <li class="item">
 <b>window</b> <i>(optional)</i>: 
-      <div><i>Possible values:</i></div>
+      <i>Possible values:</i>
 <div class="list"><ul class="bullet">
 <li class="item">replace - The code will navigate to the reference URL in the same current window (default).</li>
 <li class="item">new - The code will be navigate to the reference URL in a new window</li>
@@ -5967,7 +5966,7 @@ reference "&amp;amp;". More information can be found on the
 <li class="item">
 <b>strength</b> <i>(optional)</i>: 
       
-          <div><i>Possible values:</i></div>
+          <i>Possible values:</i>
 <div class="list"><ul class="bullet">
             <li class="item">1 - Sets link strength to 1 (the weakest)</li>
             <li class="item">2 - Sets link strength to 2 (medium strength)</li>
@@ -6080,7 +6079,7 @@ is a classic novel.
     </li>
 <li class="item">
 <b>window</b> <i>(optional)</i>: 
-      <div><i>Possible values:</i></div>
+      <i>Possible values:</i>
 <div class="list"><ul class="bullet">
 <li class="item">replace - The code will navigate to the reference URL in the same current window (default).</li>
 <li class="item">new - The code will be navigate to the reference URL in a new window</li>
@@ -6271,7 +6270,7 @@ is a classic novel.
     </li>
 <li class="item">
 <b>window</b> <i>(optional)</i>: 
-      <div><i>Possible values:</i></div>
+      <i>Possible values:</i>
 <div class="list"><ul class="bullet">
 <li class="item">replace - The code will navigate to the reference URL in the same current window (default).</li>
 <li class="item">new - The code will be navigate to the reference URL in a new window</li>
