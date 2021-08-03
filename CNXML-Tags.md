@@ -172,8 +172,7 @@
    .
 &lt;/content&gt;
         </code></pre></div>
-      </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+
 <h2 class="list-header">
 <strong class="title">Attributes</strong></h2>
 <ul class="bullet"><li class="item">
@@ -230,8 +229,7 @@
       went to the Grand Marshal of the Court, Count Tolstoy.  
           </p>
         
-      </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+
 <h2 class="list-header">
 <strong class="title">Attributes</strong>
 </h2>
@@ -322,8 +320,7 @@
             </p>
           </div>
         
-      </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+
 <h2 class="list-header">
 <strong class="title">Attributes</strong>
 </h2>
@@ -520,8 +517,7 @@
           </ol>
         </div>
         
-      </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+
 <h2 class="list-header">
 <strong class="title">Attributes</strong>
 </h2>
@@ -647,8 +643,7 @@
             </ul>
           </div> 
         
-      </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+
 <h2 class="list-header">
 <strong class="title">Attributes</strong></h2>
 <ul class="bullet"><li class="item">
@@ -767,8 +762,7 @@
             <span class="equation-number">(2)</span>
           </div>
         
-      </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+
 <h2 class="list-header">
 <strong class="title">Attributes</strong>
 </h2>
@@ -847,8 +841,7 @@
             </div>
           </div>
         
-      </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+
 <h2 class="list-header">
 <strong class="title">Attributes</strong>
 </h2>
@@ -956,8 +949,7 @@
               </div>
             </div>
         
-      </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+
 <h2 class="list-header">
 <strong class="title">Attributes</strong>
 </h2>
@@ -1065,8 +1057,7 @@
               </div>
             </div>
         
-      </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+
 <h2 class="list-header">
 <strong class="title">Attributes</strong></h2>
 <ul class="bullet">
@@ -1157,8 +1148,7 @@
               </div>
             </div>
         
-      </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+
 <h2 class="list-header">
 <strong class="title">Attributes</strong></h2>
 <ul class="bullet">
@@ -1280,8 +1270,7 @@
             </div>
           </div>
         
-      </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+
 <h2 class="list-header">
 <strong class="title">Attributes</strong></h2>
 <ul class="bullet">
@@ -1341,8 +1330,7 @@
   </p>
   </div>
         
-      </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+
 <h2 class="list-header">
 <strong class="title">Attributes</strong>
 </h2>
@@ -1490,8 +1478,7 @@
             </table>
           </div>
         
-      </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+
 <h2 class="list-header">
 <strong class="title">Attributes</strong>
 </h2>
@@ -1681,8 +1668,7 @@
             </table>
           </div>
         
-      </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+
 <h2 class="list-header">
 <strong class="title">Attributes</strong></h2>
 <ul class="bullet">
@@ -1834,8 +1820,7 @@
               </tbody>
 </table></div>
         
-      </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+
 <h2 class="list-header">
 <strong class="title">Attributes</strong></h2>
 <ul class="bullet">
@@ -2021,8 +2006,7 @@
               </tbody>
 </table></div>
         
-      </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+
 <h2 class="list-header">
 <strong class="title">Attributes</strong></h2>
 <ul class="bullet">
@@ -2194,8 +2178,7 @@
             </table>
           </div>
         
-      </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+
 <h2 class="list-header">
 <strong class="title">Attributes</strong></h2>
 <ul class="bullet">
@@ -2308,8 +2291,7 @@
             </table>
           </div>
         
-      </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+
 <h2 class="list-header">
 <strong class="title">Attributes</strong></h2>
 <ul class="bullet">
@@ -2406,8 +2388,7 @@
             </table>
           </div>
         
-      </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+
 <h2 class="list-header">
 <strong class="title">Attributes</strong></h2>
 <ul class="bullet">
@@ -2517,8 +2498,7 @@
               </tbody>
 </table></div>
         
-      </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+
 <h2 class="list-header">
 <strong class="title">Attributes</strong></h2>
 <ul class="bullet">
@@ -2749,8 +2729,7 @@
               </tbody>
 </table></div>
         
-      </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+
 <h2 class="list-header">
 <strong class="title">Attributes</strong></h2>
 <ul class="bullet">
@@ -2965,8 +2944,7 @@
             </table>
           </div>
         
-      </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+
 <h2 class="list-header">
 <strong class="title">Attributes</strong></h2>
 <ul class="bullet">
@@ -3162,8 +3140,7 @@
 </div>
 </div>
         
-      </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+
 <h2 class="list-header">
 <strong class="title">Attributes</strong>
 </h2>
@@ -3237,8 +3214,7 @@
               </p></div>
 </div>
         
-      </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+
 <h2 class="list-header">
 <strong class="title">Attributes</strong></h2>
 <ul class="bullet">
@@ -3320,8 +3296,7 @@
 </div>
 </div> 
         
-      </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+
 <h2 class="list-header">
 <strong class="title">Attributes</strong>
 </h2>
@@ -3415,8 +3390,7 @@
 </dd>
 </dl>
         
-      </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+
 <h2 class="list-header">
 <strong class="title">Attributes</strong>
 </h2>
@@ -3523,8 +3497,7 @@
 </dd>
 </dl>
         
-      </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+
 <h2 class="list-header">
 <strong class="title">Attributes</strong></h2>
 <ul class="bullet"><li class="item">
@@ -3599,8 +3572,7 @@
 </dl>
 </div>
         
-      </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+
 <h2 class="list-header">
 <strong class="title">Attributes</strong></h2>
 <ul class="bullet"><li class="item">
@@ -3661,8 +3633,7 @@
 </dd>
 </dl>
         
-      </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+
 <h2 class="list-header">
 <strong class="title">Attributes</strong></h2>
 <ul class="bullet">
@@ -3872,8 +3843,7 @@
 <tbody><tr><td class="inner-figure"><span class="media" id="dogpic"><img src="image1.jpg" alt="A dog sitting on a bed"></span></td></tr></tbody>
 </table></div>
         
-      </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+
 <h2 class="list-header">
 <strong class="title">Attributes</strong>
 </h2>
@@ -3976,8 +3946,7 @@
             </table>
           </div>
         
-      </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+
 <h2 class="list-header">
 <strong class="title">Attributes</strong></h2>
 <ul class="bullet"><li class="item">
@@ -4055,8 +4024,7 @@
 </table></td></tr></tbody>
 </table></div>
         
-      </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+
 <h2 class="list-header">
 <strong class="title">Attributes</strong></h2>
 <ul class="bullet">
@@ -4454,8 +4422,7 @@ reference "&amp;amp;". More information can be found on the
         <p class="para">Results in this display:</p>
           <img src="image1.jpg" alt="A dog sitting on a couch">
         
-      </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+
 <h2 class="list-header">
 <strong class="title">Attributes</strong>
 </h2>
@@ -4559,8 +4526,7 @@ reference "&amp;amp;". More information can be found on the
 <p class="additionalnote">This example demonstrates the use of the <code class="codeline">for</code> attribute to specify an alternate image for the PDF version
 of the module. The Web-ready JPEG image, here used as the default option, will be displayed when viewing the module online and the second image, a higher-resolution EPS file, will be used for the PDF version.
 </p>
-      </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+
 <h2 class="list-header">
 <strong class="title">Attributes</strong>
 </h2>
@@ -4684,8 +4650,7 @@ reference "&amp;amp;". More information can be found on the
             <a class="link" href="http://cnx.org/content/m12660/1.9/chromatic_slurred.wav">chromatic_slurred.wav</a>
           </div>
         
-      </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+
 <h2 class="list-header">
 <strong class="title">Attributes</strong></h2>
 <ul class="bullet">
@@ -4824,8 +4789,7 @@ reference "&amp;amp;". More information can be found on the
             </object>
           </span>
         
-      </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+
 <h2 class="list-header">
 <strong class="title">Attributes</strong></h2>
 <ul class="bullet">
@@ -5115,8 +5079,7 @@ reference "&amp;amp;". More information can be found on the
        (<a href="http://cnx.org/content/m11601/1.24/common_distributions.viinfo">run</a>) (<a href="http://cnx.org/content/m11601/1.24/Common_Distributions.vi">source</a>)
           </div>
         
-      </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+
 <h2 class="list-header">
 <strong class="title">Attributes</strong></h2>
 <ul class="bullet">
@@ -5308,8 +5271,7 @@ reference "&amp;amp;". More information can be found on the
             </object>
           </div>
         
-      </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+
 <h2 class="list-header">
 <strong class="title">Attributes</strong></h2>
 <ul class="bullet">
@@ -5424,8 +5386,7 @@ reference "&amp;amp;". More information can be found on the
        brand.
           </p>
         
-      </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+
 <h2 class="list-header">
 <strong class="title">Attributes</strong>
 </h2>
@@ -5629,8 +5590,7 @@ reference "&amp;amp;". More information can be found on the
             <span class="foreign">hola amigo</span>, which means 'hello friend'.
           </p>
         
-      </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+
 <h2 class="list-header">
 <strong class="title">Attributes</strong>
 </h2>
@@ -5820,8 +5780,7 @@ reference "&amp;amp;". More information can be found on the
            The northern tip of the lake, or Tip<sub class="sub">North</sub>, is 10 miles south of the campsite.
           </p>
         
-      </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+
 <h2 class="list-header">
 <strong class="title">Attributes</strong>
 </h2>
@@ -5871,8 +5830,7 @@ reference "&amp;amp;". More information can be found on the
           Neil Armstrong was the 1<sup class="sup">st</sup> man on the moon.
           </p>
         
-      </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+
 <h2 class="list-header">
 <strong class="title">Attributes</strong>
 </h2>
@@ -6147,8 +6105,7 @@ is a classic novel.
           This article was taken from <cite class="cite">CNN.com [<a target="_blank" class="link newwindow" href="http://www.cnn.com">link</a>]</cite>.
           </p>
         
-      </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+
 <h2 class="list-header">
 <strong class="title">Attributes</strong>
 </h2>
@@ -6263,8 +6220,7 @@ is a classic novel.
     <i>Help Files Quarterly</i></span>.
 </p>
         
-      </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+
 <h2 class="list-header">
 <strong class="title">Attributes</strong></h2>
 <ul class="bullet">
@@ -6342,8 +6298,7 @@ is a classic novel.
   periodic signal that alternates instantly between two amplitudes.
 </p>
          
-      </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+
 <h2 class="list-header">
 <strong class="title">Attributes</strong>
 </h2>
@@ -6477,8 +6432,7 @@ is a classic novel.
           </div>
           </div>
         
-      </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+
 <h2 class="list-header">
 <strong class="title">Attributes</strong>
 </h2>
@@ -6565,8 +6519,7 @@ is a classic novel.
   </div>
 </div>
         
-      </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+
 <h2 class="list-header">
 <strong class="title">Attributes</strong></h2>
 <ul class="bullet"><li class="item">
@@ -6625,8 +6578,7 @@ is a classic novel.
             </ol>
           </div>
         
-      </div>
-      <div id="cnx_eip_help_attributes_list" class="list">
+
 <h2 class="list-header">
 <strong class="title">Attributes</strong></h2>
 <ul class="bullet"><li class="item">
