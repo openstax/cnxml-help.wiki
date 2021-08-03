@@ -3856,7 +3856,6 @@
 
         Finally, <code class="codeline">figure</code> may contain an 
         optional <a href="#caption">caption</a> tag.
-        </div>
       <h2 class="para-header">
 <span class="title">Parents</span>
 </h2>
