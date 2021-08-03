@@ -4275,11 +4275,8 @@ Roses are red
     </div>
     <div class="para" id="chem-para2"> 
       A water molecule is made up of two 
-	  <pre class="space underline">          </pre>
-	  atoms and one
-	  <pre class="space underline">          </pre>
-
-	  atom.
+	  <pre class="space underline">          </pre> atoms and one
+	  <pre class="space underline">          </pre> atom.
 	</div>
 <div class="solution" id="chem-solution-1" style="display: none;">
 <h3 class="solution-header"><span class="cnx_label">Solution</span></h3>
