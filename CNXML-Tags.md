@@ -5740,19 +5740,19 @@ reference "&amp;amp;". More information can be found on the
           </h1></div>
 
 
-      The <code class="codeline">sup</code> tag is used to display superscript text.  It should not be used to
-      markup mathematical exponents; instead, use <a href="#http://cnx.org/content/m9008/latest/" target="_blank" class="link">
-      Content MathML</a> to create exponents and math with superscripts.
+     <p> The <code class="codeline">sup</code> tag is used to display superscript text.  It should not be used to
+      markup mathematical exponents; instead, use Content MathML to create exponents and math with superscripts.</p>
 
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
-<div class="code"><pre class="codeblock"><code>
+<pre class="codeblock"><code>
 &lt;para id="armstrong"&gt;
   Neil Armstrong was the 1&lt;sup&gt;st&lt;/sup&gt; 
   man on the moon.
 &lt;/para&gt; 
 
-        </code></pre></div>
+        </code></pre>
+
         <p class="para">Results in this display:</p>
           <p class="para" id="armstrong">
           Neil Armstrong was the 1<sup class="sup">st</sup> man on the moon.
