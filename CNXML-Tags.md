@@ -4061,7 +4061,6 @@ Roses are red
   </pre></div> 
 </div>
         
-      </div>     
     
 <h2 class="list-header">
 <strong class="title">Attributes</strong>
@@ -5907,7 +5906,6 @@ Roses are red
     My favorite can be found <a href="#http://en.wikibooks.org/" target="_blank">on Wikibooks</a>.
           </p>
         
-      </div>
 <div class="note">
         <h3 class="note-header"><span class="cnx_label">Note: </span></h3>
         Links must provide a target, so one of the following attributes
@@ -6017,7 +6015,7 @@ reference "&amp;amp;". More information can be found on the
   by Charles Dickens
 &lt;/cite&gt;
 is a classic novel.
-        </code></pre></div>
+        </code></pre>
         <p class="para">Results in this display:</p>
           <p id="citeexample" class="para">
             <cite class="cite"><span class="cite-title"><i>A Tale of Two Cities</i></span>
