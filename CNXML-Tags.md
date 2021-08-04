@@ -1328,16 +1328,14 @@ Sets whether the internal column rulings are displayed or not (ignored for the r
 Default is "1".
   </li>
 <li class="item">
-<b>rowsep</b> <i>(optional)</i>: 
-
+<b>rowsep</b> <i>(optional)</i>:
 Sets whether the internal row rulings are displayed or not (ignored for the last <a href="#row">row</a> of the 
 <code class="codeline">table</code>, where the "frame" value applies).
 <i>Possible values:</i>
 <div class="list"><ul class="bullet">
 <li class="item">0 - Do not display column rulings.</li><li class="item">any positive integer - Display column rulings.</li>
 </ul></div>
-Default is "1".
-  </li>
+Default is "1".</li>
 <li class="item">
 <b>pgwide</b> <i>(optional)</i>: 
 
@@ -1347,8 +1345,7 @@ Determines the available width of the table.
 <li class="item">0 - Maximum width of the table is the galley 
   width (default).</li><li class="item">any positive integer - The width of the table is the 
   entire width of the page.</li>
-</ul></div>
-  </li>
+</ul></div></li>
 <li class="item">
 <b>id</b> <i>(required)</i>: 
 A unique identifier, whose value must begin with a letter and contain only letters, 
