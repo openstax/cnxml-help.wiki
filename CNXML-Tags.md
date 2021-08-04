@@ -142,7 +142,6 @@
 <div id="content"><h1 >Using the 
             &lt;content&gt; tag
           </h1></div>
-      
   The <code class="codeline">content</code> tag contains all the content 
   information in a document module. It separates the content information 
   from the document metadata. A document may contain only one 
@@ -187,8 +186,6 @@
 <div id="para"><h1 id="para">Using the 
             &lt;para&gt; tag
           </h1></div>
-
-
   The <code class="codeline">para</code> tag contains a paragraph of 
   text. The text may contain other CNXML elements and markup.
 
@@ -244,8 +241,6 @@
 <div id="section"><h1 >Using the 
             &lt;section&gt; tag
           </h1></div>
-
-
   The <code class="codeline">section</code> tag divides a document into 
   sections, topics, subsections, or subtopics.
 
@@ -336,8 +331,6 @@
 <div id="code"><h1 >Using the 
             &lt;code&gt; tag
           </h1></div>
-
-
  The <code class="codeline">code</code> tag is used to insert a line or 
  block of computer code (for example a command) into a document.
 
@@ -426,8 +419,6 @@
 <div id="list"><h1 >Using the 
             &lt;list&gt; tag
           </h1></div>
-  
-
   The <code class="codeline">list</code> tag is used to organize items 
   into a list. Lists can be either inline or block, and the element
   offers a variety of different attributes that control the display and
@@ -571,11 +562,9 @@
 <a href="#content">content</a>, <a href="#section">section</a>, <a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#quote">quote</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#example">example</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#statement">statement</a>, <a href="#proof">proof</a>, <a href="#entry">entry</a>, <a href="#label">label</a>, <a href="#title">title</a>, <a href="#cite-title">cite-title</a>, <a href="#cite">cite</a>, <a href="#link">link</a>, <a href="#emphasis">emphasis</a>, <a href="#term">term</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#foreign">foreign</a>, <a href="#code">code</a>, <a href="#caption">caption</a>, <a href="#audio">audio</a>, <a href="#flash">flash</a>, <a href="#video">video</a>, <a href="#java-applet">java-applet</a>, <a href="#image">image</a>, <a href="#labview">labview</a>, <a href="#download">download</a>
 </div>
 
-
 <div id="item"><h1 >Using the 
             &lt;item&gt; tag
-          </h1></div>
-      
+          </h1></div>  
     The <code class="codeline">item</code> tag is used to specify an item 
     of a list. It appears only as the child of <a href="list" >list</a> 
     tags.
@@ -624,8 +613,6 @@
 <div id="equation"><h1 >Using the 
             &lt;equation&gt; tag
           </h1></div>
-
-
     The <code class="codeline">equation</code> tag is used to set off 
     equations in CNXML documents by using the Math Mark-up Language 
     (MathML) or embedded media to display math.
@@ -748,8 +735,6 @@
 <div id="note"><h1 >Using the 
             &lt;note&gt; tag
           </h1></div>
-
-
         The <code class="codeline">note</code> tag is used to add additional 
         information that is related to text in a CNXML document, which 
         you may want set apart from the current body of text. These 
@@ -831,8 +816,6 @@
 <div id="exercise"><h1 >Using the 
             &lt;exercise&gt; tag
           </h1></div>
-
-
   The <code class="codeline">exercise</code> tag is used to present a 
   question or task to the reader, with an optional answer hidden 
   from view until the reader wants to reveal it. The question or 
@@ -933,7 +916,6 @@
 <div id="problem"><h1 >Using the 
             &lt;problem&gt; tag
           </h1></div>
-      
   The <code class="codeline">problem</code> tag is used to present a 
   question or task to the reader. The 
         <code class="codeline">problem</code> and optional 
@@ -1015,7 +997,6 @@
 <div id="solution"><h1 >Using the 
             &lt;solution&gt; tag
           </h1></div>
-      
   The <code class="codeline">solution</code> tag is used to reveal the 
   answer to a question presented to the reader. The 
         <a href="problem" >problem</a> and optional 
@@ -1112,7 +1093,6 @@
 <div id="commentary"><h1 >Using the 
             &lt;commentary&gt; tag
           </h1></div>
-      
       The <code class="codeline">commentary</code> tag is used to provide supplementary
       commentary for exercises and their solutions. This commentary is 
       associated with the exercise itself and may present itself in the 
@@ -1207,8 +1187,6 @@
 <div id="example"><h1 >Using the 
             &lt;example&gt; tag
           </h1></div>
-
-
       The <code class="codeline">example</code> tag is used to contain an 
       example of something. This is especially useful in connection 
       with the <a href="#definition">definition</a> tag where it can be used to 
@@ -1271,8 +1249,6 @@
 <div id="table"><h1 >Using the 
             &lt;table&gt; tag
           </h1></div>
-
-
   The <code class="codeline">table</code> tag marks beginning of a table.  
   CNXML uses the <a href="#http://www.oasis-open.org/specs/a502.htm" target="_blank" class="link">CALS Table 
   Model</a> for including tables in CNXML documents.  For a 
@@ -1462,7 +1438,6 @@
 <div id="cnx_module_header"><h1 >Using the 
             &lt;tgroup&gt; tag
           </h1></div>
-
   The <code class="codeline">tgroup</code> tag identifies a new portion 
   of a <a href="table">table</a>.
 
@@ -1640,7 +1615,6 @@
 <div id="cnx_module_header"><h1 >Using the 
             &lt;colspec&gt; tag
           </h1></div>
-
   The <code class="codeline">colspec</code> tag specifies a column of a 
         <a href="table">table</a> or <a href="entrytbl">entrytbl</a>
 
@@ -1818,7 +1792,6 @@
 <div id="cnx_module_header"><h1 >Using the 
             &lt;spanspec&gt; tag
           </h1></div>
-
   The <code class="codeline">spanspec</code> tag identifies a horizontal 
   span of columns and associated attributes that can subsequently 
   be referenced by its spanname for repeated use in 
@@ -1988,7 +1961,6 @@
 <div id="cnx_module_header"><h1 >Using the 
             &lt;thead&gt; tag
           </h1></div>
-
   The <code class="codeline">thead</code> tag identifies the heading 
         <a href="row">row</a> of a <a href="tgroup">tgroup</a> or 
         <a href="entrytbl">entrytbl</a>.
@@ -2098,7 +2070,6 @@
 <div id="cnx_module_header"><h1 >Using the 
             &lt;tfoot&gt; tag
           </h1></div>
-
   The <code class="codeline">tfoot</code> tag identifies the 
         <a href="row">row</a>s of footer information that are displayed after 
   the <a href="tbody">tbody</a>.
@@ -2208,7 +2179,6 @@
 <div id="cnx_module_header"><h1 >Using the 
             &lt;tbody&gt; tag
           </h1></div>
-
   The <code class="codeline">tbody</code> tag identifies the body of a 
         <a href="tgroup">tgroup</a> or <a href="entrytbl">entrytbl</a>.
 
@@ -2302,7 +2272,6 @@
 <div id="cnx_module_header"><h1 >Using the 
             &lt;row&gt; tag
           </h1></div>
-
   The <code class="codeline">row</code> tag identifies the row of 
   information in a <a href="thead">thead</a>, <a href="tbody">tbody</a>, or 
         <a href="tfoot">tfoot</a>.
@@ -2424,7 +2393,6 @@
 <div id="cnx_module_header"><h1 >Using the 
             &lt;entrytbl&gt; tag
           </h1></div>
-
   The <code class="codeline">entrytbl</code> tag takes the place of an 
         <a href="entry">entry</a>, but fits into a single <a href="row">row</a> of 
         <a href="tbody">tbody</a> in a tgroup. The content model is the same as 
@@ -2710,7 +2678,6 @@
 <div id="entry"><h1 >Using the 
             &lt;entry&gt; tag
           </h1></div>
-      
   The <code class="codeline">entry</code> tag identifies a table cell in a 
         <a href="row" >row</a>.
 
@@ -2939,8 +2906,6 @@
 <div id="rule"><h1 >Using the 
             &lt;rule&gt; tag
           </h1></div>
-
-
   The <code class="codeline">rule</code> tag defines any type of "rule," 
   such as a theorem, axiom, lemma, rule of thumb, etc., that 
   is presented as a statement optionally accompanied by a proof or  
@@ -3039,7 +3004,6 @@
 <div id="statement"><h1 >Using the 
             &lt;statement&gt; tag
           </h1></div>
-      
   The <code class="codeline">statement</code> tag is used inside the 
         <a href="rule" >rule</a> tag to write a definition or description of 
   the rule in which it is placed.
@@ -3099,10 +3063,6 @@
 <div id="cnx_module_header"><h1 >Using the 
             &lt;proof&gt; tag
           </h1></div>
-
-
-      <h2 class="para-header"><strong class="name">Description</strong></h2>
-<div class="para" id="cnx_eip_help_description">
   The <code class="codeline">proof</code> tag is used to present the 
   proof or explanation of a <a href="rule" >rule</a>.  The 
         <a href="statement" >statement</a> and <code class="codeline">proof</code> tags 
@@ -3181,8 +3141,6 @@
 <div id="definition"><h1 >Using the 
             &lt;definition&gt; tag
           </h1></div>
-
-
     The <code class="codeline">definition</code> tag is used to define a 
     word or a term.
 
@@ -3279,7 +3237,6 @@
 <div id="meaning"><h1 >Using the 
             &lt;meaning&gt; tag
           </h1></div>
-      
   The <code class="codeline">meaning</code> tag is used to give the 
   meaning of the <a href="term" >term</a> being defined in a 
         <a href="definition" >definition</a> tag. Each term can have multiple 
@@ -3358,7 +3315,6 @@
 <div id="glossary"><h1 >Using the 
             &lt;glossary&gt; tag
           </h1></div>
-      
   The <code class="codeline">glossary</code> tag is used to insert 
   entries into a glossary that appears at the end of your CNXML 
   document. These entries are definitions of terms in your 
@@ -3425,7 +3381,6 @@
 <div id="seealso"><h1 >Using the 
             &lt;seealso&gt; tag
           </h1></div>
-      
   The <code class="codeline">seealso</code> tag is used to list related terms 
   that you believe are beneficial to the reader of the document.
 
@@ -3486,8 +3441,6 @@
 <div id="quote(block)"><h1 >Using the 
             &lt;quote&gt; tag
           </h1></div>
-
-
   The <code class="codeline">quote</code> tag is used to insert a 
   quotation, either inline or set apart in a block.
 
@@ -3613,8 +3566,6 @@
 <div id="figure"><h1 >Using the 
             &lt;figure&gt; tag
           </h1></div>
-
-
   The <code class="codeline">figure</code> tag is used to provide the 
   structure for inserting a figure into a CNXML document. A figure 
   may contain an image, multimedia object, or caption tag.
@@ -3703,7 +3654,6 @@
 <div id="caption"><h1 >Using the 
             &lt;caption&gt; tag
           </h1></div>
-      
       The <code class="codeline">caption</code> tag is only used to provide a 
       caption for a <a href="figure" >figure</a>, <a href="subfigure" >subfigure</a>, or a 
         <a href="table" >table</a>.  You can enter a somewhat lengthy 
@@ -3761,7 +3711,6 @@
 <div id="subfigure"><h1 >Using the 
             &lt;subfigure&gt; tag
           </h1></div>
-      
   The <code class="codeline">subfigure</code> tag is used when you want 
   to include multiple figures, tables, or blocks of code within a 
   single <a href="figure" >figure</a> tag. You should use the 
@@ -3849,8 +3798,6 @@
 <div id="preformat (block)"><h1 >Using the 
             &lt;preformat&gt; tag
           </h1></div>
-
-
     The <code class="codeline">preformat</code> tag is used to insert a line or 
     block of pre-formatted text into a document.  This can be useful for 
     situations where explicit line breaks or character alignment is necessary.
@@ -3920,7 +3867,6 @@ Roses are red
 <div id="newline"><h1 >Using the 
             &lt;newline&gt; tag
           </h1></div>
-      
       The <code class="codeline">newline</code> tag is used to create an explicit line break in a body of text.  It can also be used to 
       insert one or more blank lines in the document.
 
@@ -4048,7 +3994,6 @@ Roses are red
 <div id="space"><h1 >Using the 
             &lt;space&gt; tag
           </h1></div>
-      
       The <code class="codeline">space</code> tag is used to create inline space within other elements, such as <a href="para" >para</a>.
 
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
@@ -4140,8 +4085,6 @@ Roses are red
 <div id="media"><h1 >Using the 
             &lt;media&gt; tag
           </h1></div>
-
-
   The <code class="codeline">media</code> tag is used to insert media 
   objects into a CNXML document. The media objects can be images, 
   applets, movies, sounds, or any object with a valid <a href="#http://www.duke.edu/websrv/file-extensions.html" target="_blank" class="link">MIME 
@@ -4231,7 +4174,6 @@ reference "&amp;amp;". More information can be found on the
 <div id="cnx_module_header"><h1 >Using the 
             &lt;image&gt; tag
           </h1></div>
-
       <h2 class="para-header"><strong class="name">Description</strong></h2>
 <div class="para" id="cnx_eip_help_description">
       The <code class="codeline">image</code> tag is used to place
@@ -4369,7 +4311,6 @@ reference "&amp;amp;". More information can be found on the
 <div id="audio"><h1 >Using the 
             &lt;audio&gt; tag
           </h1></div>
-      
       The <code class="codeline">audio</code> tag is used to place
       audio files, such as MP3, WAV, and AIFF, into modules. Any audio file with a valid
         <a href="http://www.duke.edu/websrv/file-extensions.html" target="_blank" class="link">MIME type</a>
@@ -4495,7 +4436,6 @@ reference "&amp;amp;". More information can be found on the
 <div id="video"><h1 >Using the 
             &lt;video&gt; tag
           </h1></div>
-      
       The <code class="codeline">video</code> tag is used to place
       video files, such as MPEG, AVI, and MOV, into modules. Any video file with a valid
         <a href="http://www.duke.edu/websrv/file-extensions.html" target="_blank" class="link">MIME type</a>
@@ -4642,7 +4582,6 @@ reference "&amp;amp;". More information can be found on the
 <div id="java-applet"><h1 >Using the 
             &lt;java-applet&gt; tag
           </h1></div>
-      
       The <code class="codeline">java-applet</code> tag is used to place
       Java applets into modules. 
 
@@ -4769,7 +4708,6 @@ reference "&amp;amp;". More information can be found on the
 <div id="labview"><h1 >Using the 
             &lt;labview&gt; tag
           </h1></div>
-      
       The <code class="codeline">labview</code> tag is used to place
       LabVIEW files (*.vi) into modules.
       
@@ -4887,7 +4825,6 @@ reference "&amp;amp;". More information can be found on the
 <div id="cnx_module_header"><h1 >Using the 
             &lt;param&gt; tag
           </h1></div>
-
       <h2 class="para-header"><strong class="name">Description</strong></h2>
 <div class="para" id="cnx_eip_help_description">
   The <code class="codeline">param</code> tag is used to pass parameters 
@@ -4950,7 +4887,6 @@ reference "&amp;amp;". More information can be found on the
 <div id="download"><h1 >Using the 
             &lt;download&gt; tag
           </h1></div>
-      
       The <code class="codeline">download</code> tag is used to 
       insert a link to a file download. The file can be located
       in the module directory itself, or another location
@@ -5045,8 +4981,6 @@ reference "&amp;amp;". More information can be found on the
 <div id="emphasis"><h1 >Using the 
             &lt;emphasis&gt; tag
           </h1></div>
-
-
   The <code class="codeline">emphasis</code> tag is used to identify text 
   in a CNXML document that you want or need to emphasize. Please 
   note that this tag refers to <i>semantic</i> emphasis and not to 
@@ -5117,8 +5051,6 @@ reference "&amp;amp;". More information can be found on the
 <div id="quote(inline)"><h1 >Using the 
             &lt;quote&gt; tag
           </h1></div>
-
-
   The <code class="codeline">quote</code> tag is used to insert a 
   quotation, either inline or set apart in a block.
 
@@ -5245,8 +5177,6 @@ reference "&amp;amp;". More information can be found on the
 <div id="foreign"><h1 >Using the 
             &lt;foreign&gt; tag
           </h1></div>
-
-
   The <code class="codeline">foreign</code> tag is used to identify any 
   text that is a foreign word or phrase.
 
@@ -5328,8 +5258,6 @@ reference "&amp;amp;". More information can be found on the
 <div id="code"><h1 >Using the 
             &lt;code&gt; tag
           </h1></div>
-
-
       The <code class="codeline">code</code> tag is used to insert a line or 
       block of computer code (for example a command) into a document.
 
@@ -5419,8 +5347,6 @@ reference "&amp;amp;". More information can be found on the
 <div id="sub"><h1 >Using the 
             &lt;sub&gt; tag
           </h1></div>
-
-
       The <code class="codeline">sub</code> tag is used to display subscript text. It should not be used to
       markup mathematical expressions; instead, use <a href="#http://cnx.org/content/m9008/latest/" target="_blank" class="link">
       Content MathML</a> to create expressions with subscripts.
@@ -5464,8 +5390,6 @@ reference "&amp;amp;". More information can be found on the
 <div id="sup"><h1 >Using the 
             &lt;sup&gt; tag
           </h1></div>
-
-
      <p> The <code class="codeline">sup</code> tag is used to display superscript text.  It should not be used to
       markup mathematical exponents; instead, use Content MathML to create exponents and math with superscripts.</p>
 
@@ -5509,8 +5433,6 @@ reference "&amp;amp;". More information can be found on the
 <div id="preformat(inline)"><h1 >Using the 
             &lt;preformat&gt; tag
           </h1></div>
-
-
     The <code class="codeline">preformat</code> tag is used to insert a line or 
     block of pre-formatted text into a document.  This can be useful for 
     situations where explicit line breaks or character alignment is necessary.
@@ -5581,8 +5503,6 @@ Roses are red
 <div id="link"><h1 >Using the 
             &lt;link&gt; tag
           </h1></div>
-
-
   The <code class="codeline">link</code> tag is used to insert links to 
   internal or external locations or resources.
 
@@ -5686,8 +5606,6 @@ reference "&amp;amp;". More information can be found on the
 <div id="cite"><h1 >Using the 
             &lt;cite&gt; tag
           </h1></div>
-
-
     The <code class="codeline">cite</code> tag is used to create
     citations to other materials. It should be used in
     in conjunction with the <a href="#cite-title">cite-title</a>
@@ -5791,7 +5709,6 @@ is a classic novel.
 <div id="cite-title"><h1 >Using the 
             &lt;cite-title&gt; tag
           </h1></div>
-      
       The <code class="codeline">cite-title</code> tag is used to explicitly define
       the title of a citation. The <a href="cite" >cite</a> element contains
       the full text of the citation, whereas the cite-title only contains the
@@ -5870,8 +5787,6 @@ is a classic novel.
 <div id="term"><h1 >Using the 
             &lt;term&gt; tag
           </h1></div>
-
-
   The <code class="codeline">term</code> tag is used to mark a word or 
   phrase being defined. It can be used inside a 
         <a href="#definition">definition</a> tag or in regular text. Words marked 
@@ -5974,8 +5889,6 @@ is a classic novel.
 <div id="title"><h1 >Using the 
             &lt;title&gt; tag
           </h1></div>
-
-
   The <code class="codeline">title</code> tag is used to insert an optional label or 
   title for a CNXML object such as a <a href="#section">section</a>, 
         <a href="#list">list</a>, 
@@ -6058,7 +5971,6 @@ is a classic novel.
 <div id="label"><h1 >Using the 
             &lt;label&gt; tag
           </h1></div>
-      
       The <code class="codeline">label</code> tag is used to override the default label for CNXML elements that use
       labels, such as <a href="figure" >figure</a> and <a href="example" >example</a>.  This can be particularly helpful
       when translating content to other languages. The <code class="codeline">label</code> tag does not affect
@@ -6132,7 +6044,6 @@ is a classic novel.
 <div id="footnote"><h1 >Using the 
             &lt;footnote&gt; tag
           </h1></div>
-      
       The <code class="codeline">footnote</code> tag is used to generate a footnote on selected text.
 
 
