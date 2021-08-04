@@ -360,8 +360,8 @@
           </h1></div>
 
 
-      The <code class="codeline">code</code> tag is used to insert a line or 
-      block of computer code (for example a command) into a document.
+ The <code class="codeline">code</code> tag is used to insert a line or 
+ block of computer code (for example a command) into a document.
 
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
