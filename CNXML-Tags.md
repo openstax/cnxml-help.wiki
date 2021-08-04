@@ -5754,7 +5754,7 @@ numbering; numbering is controlled by the parent tag's "type" attribute.
 <caption class="figure-caption" align="bottom">
 <strong class="cnx_label">Figura 1: </strong>Este es mi rana
  haciendo lo que hace mejor.</caption>
-<tbody><tr><td class="inner-figure"><span class="media" id="frogpic"><img src="image1.jpg" alt="Una rana sentada en una tierra"></span></td></tr></tbody>
+<tbody><tr><td class="inner-figure"><span class="media" id="frogpic"><img src="https://raw.githubusercontent.com/openstax/cnxml-help/main/image1.jpg" alt="Una rana sentada en una tierra"></span></td></tr></tbody>
 </table></div>
 
 
