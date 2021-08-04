@@ -5745,13 +5745,13 @@ reference "&amp;amp;". More information can be found on the
 
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
         <p class="para">This CNXML:</p>
-<pre class="codeblock"><code>
+<div><pre class="codeblock"><code>
 &lt;para id="armstrong"&gt;
   Neil Armstrong was the 1&lt;sup&gt;st&lt;/sup&gt; 
   man on the moon.
 &lt;/para&gt; 
 
-        </code></pre>
+        </code></pre></div>
 
         <p class="para">Results in this display:</p>
           <p class="para" id="armstrong">
