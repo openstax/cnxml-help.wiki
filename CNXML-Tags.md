@@ -162,9 +162,7 @@
 </tbody>
 </table>
 
-<div id="content"><h1 >Using the                                                           
-
-&lt;content&gt; tag                                                          
+<div id="content"><h1 >Using the &lt;content&gt; tag                                                          
 
 </h1></div>
   The <code class="codeline">content</code> tag contains all the content 
@@ -209,9 +207,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents">document</div>
 
-<div id="para"><h1 id="para">Using the                                                           
-
-&lt;para&gt; tag                                                          
+<div id="para"><h1 id="para">Using the &lt;para&gt; tag                                                          
 
 </h1></div>
   The <code class="codeline">para</code> tag contains a paragraph of 
@@ -272,9 +268,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <a href="#content">content</a>, <a href="#section">section</a>, <a href="#preformat">preformat</a>, <a href="#quote">quote</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#example">example</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#statement">statement</a>, <a href="#proof">proof</a>, <a href="#entry">entry</a>
 </div>
 
-<div id="section"><h1 >Using the                                                           
-
-&lt;section&gt; tag                                                          
+<div id="section"><h1 >Using the &lt;section&gt; tag                                                          
 
 </h1></div>
   The <code class="codeline">section</code> tag divides a document into 
@@ -382,9 +376,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <a href="#content">content</a>, <a href="#section">section</a>, <a href="#example">example</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#statement">statement</a>, <a href="#proof">proof</a>
 </div>
 
-<div id="code"><h1 >Using the                                                           
-
-&lt;code&gt; tag                                                          
+<div id="code"><h1 >Using the &lt;code&gt; tag                                                          
 
 </h1></div>
  The <code class="codeline">code</code> tag is used to insert a line or 
@@ -479,9 +471,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <div class="para" id="cnx_eip_help_parents">
 <a href="#title">title</a> (one, optional), <a href="#label">label</a> (one, optional), <a href="#preformat">preformat</a> (code must be block display), <a href="#para">para</a>, <a href="#cite-title">cite-title</a>, <a href="#cite">cite</a>, <a href="#link">link</a>, <a href="#emphasis">emphasis</a>, <a href="#term">term</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#quote">quote</a> (code must be block display), <a href="#foreign">foreign</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a> (code must be block display), <a href="#item">item</a>, <a href="#code">code</a>, <a href="#figure">figure</a>, <a href="#subfigure">subfigure</a>, <a href="#caption">caption</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#entry">entry</a>, <a href="#content">content</a> (code must be block display), <a href="#section">section</a> (code must be block display), <a href="#example">example</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#statement">statement</a>, <a href="#proof">proof</a>, <a href="#audio">audio</a>, <a href="#flash">flash</a>, <a href="#video">video</a>, <a href="#java-applet">java-applet</a>, <a href="#image">image</a>, <a href="#labview">labview</a>, <a href="#download">download</a>
 </div>
-<div id="list"><h1 >Using the                                                           
-
-&lt;list&gt; tag                                                          
+<div id="list"><h1 >Using the &lt;list&gt; tag                                                          
 
 </h1></div>
   The <code class="codeline">list</code> tag is used to organize items 
@@ -662,9 +652,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <a href="#content">content</a>, <a href="#section">section</a>, <a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#quote">quote</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#example">example</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#statement">statement</a>, <a href="#proof">proof</a>, <a href="#entry">entry</a>, <a href="#label">label</a>, <a href="#title">title</a>, <a href="#cite-title">cite-title</a>, <a href="#cite">cite</a>, <a href="#link">link</a>, <a href="#emphasis">emphasis</a>, <a href="#term">term</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#foreign">foreign</a>, <a href="#code">code</a>, <a href="#caption">caption</a>, <a href="#audio">audio</a>, <a href="#flash">flash</a>, <a href="#video">video</a>, <a href="#java-applet">java-applet</a>, <a href="#image">image</a>, <a href="#labview">labview</a>, <a href="#download">download</a>
 </div>
 
-<div id="item"><h1 >Using the                                                           
-
-&lt;item&gt; tag                                                          
+<div id="item"><h1 >Using the &lt;item&gt; tag                                                          
 
 </h1></div>  
     The <code class="codeline">item</code> tag is used to specify an item 
@@ -722,9 +710,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents"><a href="list">list</a></div>
 
-<div id="equation"><h1 >Using the                                                           
-
-&lt;equation&gt; tag                                                          
+<div id="equation"><h1 >Using the &lt;equation&gt; tag                                                          
 
 </h1></div>
     The <code class="codeline">equation</code> tag is used to set off 
@@ -901,9 +887,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <div class="para" id="cnx_eip_help_parents">
 <a href="#content">content</a>, <a href="#section">section</a>, <a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#quote">quote</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#example">example</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#statement">statement</a>, <a href="#proof">proof</a>, <a href="#entry">entry</a>
 </div>
-<div id="note"><h1 >Using the                                                           
-
-&lt;note&gt; tag                                                          
+<div id="note"><h1 >Using the &lt;note&gt; tag                                                          
 
 </h1></div>
         The <code class="codeline">note</code> tag is used to add additional 
@@ -1008,9 +992,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <div class="para" id="cnx_eip_help_parents">
 <a href="#content">content</a>, <a href="#section">section</a>, <a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#quote">quote</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#example">example</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#statement">statement</a>, <a href="#proof">proof</a>, <a href="#entry">entry</a>, <a href="#title">title</a>, <a href="#label">label</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#link">link</a>, <a href="#emphasis">emphasis</a>, <a href="#term">term</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#foreign">foreign</a>, <a href="#code">code</a>, <a href="#caption">caption</a>, <a href="#audio">audio</a>, <a href="#flash">flash</a>, <a href="#video">video</a>, <a href="#java-applet">java-applet</a>, <a href="#image">image</a>, <a href="#labview">labview</a>, <a href="#download">download</a>
 </div>
-<div id="exercise"><h1 >Using the                                                           
-
-&lt;exercise&gt; tag                                                          
+<div id="exercise"><h1 >Using the &lt;exercise&gt; tag                                                          
 
 </h1></div>
   The <code class="codeline">exercise</code> tag is used to present a 
@@ -1148,9 +1130,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <div class="para" id="cnx_eip_help_parents">
 <a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#quote">quote</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#entry">entry</a>, <a href="#content">content</a>, <a href="#section">section</a>, <a href="#example">example</a>, <a href="#meaning">meaning</a>, <a href="#proof">proof</a>, <a href="#statement">statement</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#commentary">commentary</a>
 </div>
-<div id="problem"><h1 >Using the                                                           
-
-&lt;problem&gt; tag                                                          
+<div id="problem"><h1 >Using the &lt;problem&gt; tag                                                          
 
 </h1></div>
   The <code class="codeline">problem</code> tag is used to present a 
@@ -1259,9 +1239,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents"><a href="exercise">exercise</a></div>
 
-<div id="solution"><h1 >Using the                                                           
-
-&lt;solution&gt; tag                                                          
+<div id="solution"><h1 >Using the &lt;solution&gt; tag                                                          
 
 </h1></div>
   The <code class="codeline">solution</code> tag is used to reveal the 
@@ -1394,9 +1372,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents"><a href="exercise">exercise</a></div>
 
-<div id="commentary"><h1 >Using the                                                           
-
-&lt;commentary&gt; tag                                                          
+<div id="commentary"><h1 >Using the &lt;commentary&gt; tag                                                          
 
 </h1></div>
       The <code class="codeline">commentary</code> tag is used to provide supplementary
@@ -1529,9 +1505,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
       <h2 class="para-header">
 <span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents"><a href="exercise">exercise</a></div>
-<div id="example"><h1 >Using the                                                           
-
-&lt;example&gt; tag                                                          
+<div id="example"><h1 >Using the &lt;example&gt; tag                                                          
 
 </h1></div>
       The <code class="codeline">example</code> tag is used to contain an 
@@ -1600,9 +1574,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <a href="#content">content</a>, <a href="#section">section</a>, <a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#quote">quote</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#example">example</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#commentary">commentary</a>, <a href="#definition">definition</a>, <a href="#meaning">meaning</a>, <a href="#rule">rule</a>, <a href="#statement">statement</a>, <a href="#proof">proof</a>, <a href="#entry">entry</a>
 </div>
 
-<div id="table"><h1 >Using the                                                           
-
-&lt;table&gt; tag                                                          
+<div id="table"><h1 >Using the &lt;table&gt; tag                                                          
 
 </h1></div>
   The <code class="codeline">table</code> tag marks beginning of a table.  
@@ -1848,9 +1820,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <a href="#content">content</a>, <a href="#section">section</a>, <a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#quote">quote</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#figure">figure</a>, <a href="#subfigure">subfigure</a>, <a href="#example">example</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#statement">statement</a>, <a href="#proof">proof</a>, <a href="#entry">entry</a>
 </div>
 
-<div id="cnx_module_header"><h1 >Using the                                                           
-
-&lt;tgroup&gt; tag                                                          
+<div id="cnx_module_header"><h1 >Using the &lt;tgroup&gt; tag                                                          
 
 </h1></div>
   The <code class="codeline">tgroup</code> tag identifies a new portion 
@@ -2081,9 +2051,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents"><a href="table">table</a></div>
 
-<div id="cnx_module_header"><h1 >Using the                                                           
-
-&lt;colspec&gt; tag                                                          
+<div id="cnx_module_header"><h1 >Using the &lt;colspec&gt; tag                                                          
 
 </h1></div>
   The <code class="codeline">colspec</code> tag specifies a column of a 
@@ -2301,9 +2269,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <a href="tgroup">tgroup</a>, <a href="thead">thead</a>, <a href="tfoot">tfoot</a>, <a href="entrytbl">entrytbl</a>
 </div>
 
-<div id="cnx_module_header"><h1 >Using the                                                           
-
-&lt;spanspec&gt; tag                                                          
+<div id="cnx_module_header"><h1 >Using the &lt;spanspec&gt; tag                                                          
 
 </h1></div>
   The <code class="codeline">spanspec</code> tag identifies a horizontal 
@@ -2510,9 +2476,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <a href="tgroup">tgroup</a>, <a href="entrytbl">entrytbl</a>
 </div>
 
-<div id="cnx_module_header"><h1 >Using the                                                           
-
-&lt;thead&gt; tag                                                          
+<div id="cnx_module_header"><h1 >Using the &lt;thead&gt; tag                                                          
 
 </h1></div>
   The <code class="codeline">thead</code> tag identifies the heading 
@@ -2659,9 +2623,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <a href="tgroup">tgroup</a>, <a href="entrytbl">entrytbl</a>
 </div>
 
-<div id="cnx_module_header"><h1 >Using the                                                           
-
-&lt;tfoot&gt; tag                                                          
+<div id="cnx_module_header"><h1 >Using the &lt;tfoot&gt; tag                                                          
 
 </h1></div>
   The <code class="codeline">tfoot</code> tag identifies the 
@@ -2808,9 +2770,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <a href="tgroup">tgroup</a>, <a href="entrytbl">entrytbl</a>
 </div>
 
-<div id="cnx_module_header"><h1 >Using the                                                           
-
-&lt;tbody&gt; tag                                                          
+<div id="cnx_module_header"><h1 >Using the &lt;tbody&gt; tag                                                          
 
 </h1></div>
   The <code class="codeline">tbody</code> tag identifies the body of a 
@@ -2934,9 +2894,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <a href="tgroup">tgroup</a>, <a href="entrytbl">entrytbl</a>
 </div>
 
-<div id="cnx_module_header"><h1 >Using the                                                           
-
-&lt;row&gt; tag                                                          
+<div id="cnx_module_header"><h1 >Using the &lt;row&gt; tag                                                          
 
 </h1></div>
   The <code class="codeline">row</code> tag identifies the row of 
@@ -3091,9 +3049,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <a href="thead">thead</a>, <a href="tfoot">tfoot</a>, <a href="tbody">tbody</a>
 </div>
 
-<div id="cnx_module_header"><h1 >Using the                                                           
-
-&lt;entrytbl&gt; tag                                                          
+<div id="cnx_module_header"><h1 >Using the &lt;entrytbl&gt; tag                                                          
 
 </h1></div>
   The <code class="codeline">entrytbl</code> tag takes the place of an 
@@ -3532,9 +3488,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents"><a href="row">row</a></div>
 
-<div id="entry"><h1 >Using the                                                           
-
-&lt;entry&gt; tag                                                          
+<div id="entry"><h1 >Using the &lt;entry&gt; tag                                                          
 
 </h1></div>
   The <code class="codeline">entry</code> tag identifies a table cell in a 
@@ -3829,9 +3783,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents"><a href="row">row</a></div>
 
-<div id="rule"><h1 >Using the                                                           
-
-&lt;rule&gt; tag                                                          
+<div id="rule"><h1 >Using the &lt;rule&gt; tag                                                          
 
 </h1></div>
   The <code class="codeline">rule</code> tag defines any type of "rule," 
@@ -3936,9 +3888,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <a href="#content">content</a>, <a href="#section">section</a>, <a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#quote">quote</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#example">example</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#statement">statement</a>, <a href="#proof">proof</a>, <a href="#entry">entry</a>
 </div>
 
-<div id="statement"><h1 >Using the                                                           
-
-&lt;statement&gt; tag                                                          
+<div id="statement"><h1 >Using the &lt;statement&gt; tag                                                          
 
 </h1></div>
   The <code class="codeline">statement</code> tag is used inside the 
@@ -4006,9 +3956,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents"><a href="rule">rule</a></div>
 
-<div id="cnx_module_header"><h1 >Using the                                                           
-
-&lt;proof&gt; tag                                                          
+<div id="cnx_module_header"><h1 >Using the &lt;proof&gt; tag                                                          
 
 </h1></div>
   The <code class="codeline">proof</code> tag is used to present the 
@@ -4090,9 +4038,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 </h2>
 <div class="para" id="cnx_eip_help_parents"><a href="rule">rule</a></div>
 
-<div id="definition"><h1 >Using the                                                           
-
-&lt;definition&gt; tag                                                          
+<div id="definition"><h1 >Using the &lt;definition&gt; tag                                                          
 
 </h1></div>
     The <code class="codeline">definition</code> tag is used to define a 
@@ -4196,9 +4142,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <a href="#content">content</a>, <a href="#glossary">glossary</a>, <a href="#section">section</a>, <a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#quote">quote</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#example">example</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#statement">statement</a>, <a href="#proof">proof</a>, <a href="#entry">entry</a>
 </div>
 
-<div id="meaning"><h1 >Using the                                                           
-
-&lt;meaning&gt; tag                                                          
+<div id="meaning"><h1 >Using the &lt;meaning&gt; tag                                                          
 
 </h1></div>
   The <code class="codeline">meaning</code> tag is used to give the 
@@ -4279,9 +4223,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents"><a href="definition">definition</a></div>
 
-<div id="glossary"><h1 >Using the                                                           
-
-&lt;glossary&gt; tag                                                          
+<div id="glossary"><h1 >Using the &lt;glossary&gt; tag                                                          
 
 </h1></div>
   The <code class="codeline">glossary</code> tag is used to insert 
@@ -4348,9 +4290,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents">document</div>
 
-<div id="seealso"><h1 >Using the                                                           
-
-&lt;seealso&gt; tag                                                          
+<div id="seealso"><h1 >Using the &lt;seealso&gt; tag                                                          
 
 </h1></div>
   The <code class="codeline">seealso</code> tag is used to list related terms 
@@ -4416,9 +4356,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <div class="para" id="cnx_eip_help_parents">
 <a href="definition">definition</a> (only one seealso tag may appear inside a definition tag)</div>
 
-<div id="quote(block)"><h1 >Using the                                                           
-
-&lt;quote&gt; tag                                                          
+<div id="quote(block)"><h1 >Using the &lt;quote&gt; tag                                                          
 
 </h1></div>
   The <code class="codeline">quote</code> tag is used to insert a 
@@ -4559,9 +4497,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <a href="#content">content</a>, <a href="#section">section</a>, <a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#quote">quote</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#example">example</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#statement">statement</a>, <a href="#proof">proof</a>, <a href="#entry">entry</a>, <a href="#title">title</a>, <a href="#label">label</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#link">link</a>, <a href="#emphasis">emphasis</a>, <a href="#term">term</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#quote">quote</a>, <a href="#foreign">foreign</a>, <a href="#code">code</a>, <a href="#caption">caption</a>, <a href="#audio">audio</a>, <a href="#flash">flash</a>, <a href="#video">video</a>, <a href="#java-applet">java-applet</a>, <a href="#image">image</a>, <a href="#labview">labview</a>, <a href="#download">download</a>
 </div>
 
-<div id="figure"><h1 >Using the                                                           
-
-&lt;figure&gt; tag                                                          
+<div id="figure"><h1 >Using the &lt;figure&gt; tag                                                          
 
 </h1></div>
   The <code class="codeline">figure</code> tag is used to provide the 
@@ -4667,9 +4603,7 @@ Next, it must contain:
 <a href="#content">content</a>, <a href="#section">section</a>, <a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#quote">quote</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#example">example</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#statement">statement</a>, <a href="#proof">proof</a>, <a href="#entry">entry</a>
 </div>
 
-<div id="caption"><h1 >Using the                                                           
-
-&lt;caption&gt; tag                                                          
+<div id="caption"><h1 >Using the &lt;caption&gt; tag                                                          
 
 </h1></div>
       The <code class="codeline">caption</code> tag is only used to provide a 
@@ -4739,9 +4673,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <a href="figure">figure</a>, <a href="subfigure">subfigure</a>, <a href="table">table</a>, <a href="code">code</a>
 </div>
 
-<div id="subfigure"><h1 >Using the                                                           
-
-&lt;subfigure&gt; tag                                                          
+<div id="subfigure"><h1 >Using the &lt;subfigure&gt; tag                                                          
 
 </h1></div>
   The <code class="codeline">subfigure</code> tag is used when you want 
@@ -4845,9 +4777,7 @@ First, <code class="codeline">subfigure</code> may contain an optional
 <span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents"><a href="figure">figure</a></div>
 
-<div id="preformat (block)"><h1 >Using the                                                           
-
-&lt;preformat&gt; tag                                                          
+<div id="preformat (block)"><h1 >Using the &lt;preformat&gt; tag                                                          
 
 </h1></div>
     The <code class="codeline">preformat</code> tag is used to insert a line or 
@@ -4922,9 +4852,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <div class="para" id="cnx_eip_help_parents">
 <a href="#content">content</a>, <a href="#section">section</a>, <a href="#para">para</a>, <a href="#preformat">preformat</a>, <a href="#quote">quote</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#example">example</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#statement">statement</a>, <a href="#proof">proof</a>, <a href="#entry">entry</a>, <a href="#title">title</a>, <a href="#label">label</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#link">link</a>, <a href="#emphasis">emphasis</a>, <a href="#term">term</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#foreign">foreign</a>, <a href="#code">code</a>, <a href="#caption">caption</a>, </div>
 
-<div id="newline"><h1 >Using the                                                           
-
-&lt;newline&gt; tag                                                          
+<div id="newline"><h1 >Using the &lt;newline&gt; tag                                                          
 
 </h1></div>
       The <code class="codeline">newline</code> tag is used to create an explicit line break in a body of text.  It can also be used to 
@@ -5086,9 +5014,7 @@ not contain any children.
 <a href="preformat">preformat</a>, <a href="para">para</a>, <a href="title">title</a>, <a href="label">label</a>, <a href="cite">cite</a>, <a href="cite-title">cite-title</a>, <a href="link">link</a>, <a href="emphasis">emphasis</a>, <a href="term">term</a>, <a href="sub">sub</a>, <a href="sup">sup</a>, <a href="quote">quote</a>, <a href="foreign">foreign</a>, <a href="footnote">footnote</a>, <a href="note">note</a>, <a href="item">item</a>, <a href="code">code</a>, <a href="caption">caption</a>, <a href="commentary">commentary</a>, <a href="meaning">meaning</a>, <a href="entry">entry</a>
 </div>
 
-<div id="space"><h1 >Using the                                                           
-
-&lt;space&gt; tag                                                          
+<div id="space"><h1 >Using the &lt;space&gt; tag                                                          
 
 </h1></div>
       The <code class="codeline">space</code> tag is used to create inline space within other elements, such as <a href="para" >para</a>.
@@ -5197,9 +5123,7 @@ not contain any children.
 <a href="preformat">preformat</a>, <a href="para">para</a>, <a href="title">title</a>, <a href="label">label</a>, <a href="cite">cite</a>, <a href="cite-title">cite-title</a>, <a href="link">link</a>, <a href="emphasis">emphasis</a>, <a href="term">term</a>, <a href="sub">sub</a>, <a href="sup">sup</a>, <a href="quote">quote</a>, <a href="foreign">foreign</a>, <a href="footnote">footnote</a>, <a href="note">note</a>, <a href="item">item</a>, <a href="code">code</a>, <a href="caption">caption</a>, <a href="commentary">commentary</a>, <a href="meaning">meaning</a>, <a href="entry">entry</a>
 </div>
 
-<div id="media"><h1 >Using the                                                           
-
-&lt;media&gt; tag                                                          
+<div id="media"><h1 >Using the &lt;media&gt; tag                                                          
 
 </h1></div>
   The <code class="codeline">media</code> tag is used to insert media 
@@ -5300,9 +5224,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <div class="para" id="cnx_eip_help_parents">
 <a href="#preformat">preformat</a> (media must be block display), <a href="#para">para</a>, <a href="#title">title</a>, <a href="#label">label</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#link">link</a>, <a href="#emphasis">emphasis</a>, <a href="#term">term</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#quote">quote</a> (media must be block display), <a href="#foreign">foreign</a>, <a href="#footnote">footnote</a>, <a href="#equation">equation</a>, <a href="#note">note</a> (media must be block display), <a href="#item">item</a>, <a href="#code">code</a> (media must be block display), <a href="#figure">figure</a>, <a href="#subfigure">subfigure</a>, <a href="#caption">caption</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#entry">entry</a>, <a href="#statement">statement</a>, <a href="#proof">proof</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#content">content</a> (media must be block display), <a href="#section">section</a> (media must be block display)</div>
 
-<div id="cnx_module_header"><h1 >Using the                                                           
-
-&lt;image&gt; tag                                                          
+<div id="cnx_module_header"><h1 >Using the &lt;image&gt; tag                                                          
 
 </h1></div>
 
@@ -5447,9 +5369,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <a href="media">media</a>, <a href="audio">audio</a>, <a href="flash">flash</a>, <a href="video">video</a>, <a href="java-applet">java-applet</a>, <a href="image">image</a>, <a href="labview">labview</a>, <a href="download">download</a>
 </div>
 
-<div id="audio"><h1 >Using the                                                           
-
-&lt;audio&gt; tag                                                          
+<div id="audio"><h1 >Using the &lt;audio&gt; tag                                                          
 
 </h1></div>
       The <code class="codeline">audio</code> tag is used to place
@@ -5594,9 +5514,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <a href="media">media</a>, <a href="audio">audio</a>, <a href="flash">flash</a>, <a href="video">video</a>, <a href="java-applet">java-applet</a>, <a href="image">image</a>, <a href="labview">labview</a>, <a href="download">download</a>
 </div>
 
-<div id="video"><h1 >Using the                                                           
-
-&lt;video&gt; tag                                                          
+<div id="video"><h1 >Using the &lt;video&gt; tag                                                          
 
 </h1></div>
       The <code class="codeline">video</code> tag is used to place
@@ -5765,9 +5683,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <a href="media">media</a>, <a href="audio">audio</a>, <a href="flash">flash</a>, <a href="video">video</a>, <a href="java-applet">java-applet</a>, <a href="image">image</a>, <a href="labview">labview</a>, <a href="download">download</a>
 </div>
 
-<div id="java-applet"><h1 >Using the                                                           
-
-&lt;java-applet&gt; tag                                                          
+<div id="java-applet"><h1 >Using the &lt;java-applet&gt; tag                                                          
 
 </h1></div>
       The <code class="codeline">java-applet</code> tag is used to place
@@ -5905,9 +5821,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <a href="media">media</a>, <a href="audio">audio</a>, <a href="flash">flash</a>, <a href="video">video</a>, <a href="java-applet">java-applet</a>, <a href="image">image</a>, <a href="labview">labview</a>, <a href="download">download</a>
 </div>
 
-<div id="labview"><h1 >Using the                                                           
-
-&lt;labview&gt; tag                                                          
+<div id="labview"><h1 >Using the &lt;labview&gt; tag                                                          
 
 </h1></div>
       The <code class="codeline">labview</code> tag is used to place
@@ -6036,9 +5950,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <a href="media">media</a>, <a href="audio">audio</a>, <a href="flash">flash</a>, <a href="video">video</a>, <a href="java-applet">java-applet</a>, <a href="image">image</a>, <a href="labview">labview</a>, <a href="download">download</a>
 </div>
 
-<div id="cnx_module_header"><h1 >Using the                                                           
-
-&lt;param&gt; tag                                                          
+<div id="cnx_module_header"><h1 >Using the &lt;param&gt; tag                                                          
 
 </h1></div>
 
@@ -6106,9 +6018,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <a href="audio">audio</a>, <a href="flash">flash</a>, <a href="video">video</a>, <a href="java-applet">java-applet</a>, <a href="image">image</a>, <a href="labview">labview</a>, <a href="download">download</a>
 </div>
 
-<div id="download"><h1 >Using the                                                           
-
-&lt;download&gt; tag                                                          
+<div id="download"><h1 >Using the &lt;download&gt; tag                                                          
 
 </h1></div>
       The <code class="codeline">download</code> tag is used to 
@@ -6215,9 +6125,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <a href="media">media</a>, <a href="audio">audio</a>, <a href="flash">flash</a>, <a href="video">video</a>, <a href="java-applet">java-applet</a>, <a href="image">image</a>, <a href="labview">labview</a>, <a href="download">download</a>
 </div>
 
-<div id="emphasis"><h1 >Using the                                                           
-
-&lt;emphasis&gt; tag                                                          
+<div id="emphasis"><h1 >Using the &lt;emphasis&gt; tag                                                          
 
 </h1></div>
   The <code class="codeline">emphasis</code> tag is used to identify text 
@@ -6295,9 +6203,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#title">title</a>, <a href="#label">label</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#link">link</a>, <a href="#emphasis">emphasis</a>, <a href="#term">term</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#quote">quote</a>, <a href="#foreign">foreign</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#code">code</a>, <a href="#caption">caption</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#entry">entry</a>, <a href="#audio">audio</a>, <a href="#flash">flash</a>, <a href="#video">video</a>, <a href="#java-applet">java-applet</a>, <a href="#image">image</a>, <a href="#labview">labview</a>, <a href="#download">download</a>
 </div>
 
-<div id="quote(inline)"><h1 >Using the                                                           
-
-&lt;quote&gt; tag                                                          
+<div id="quote(inline)"><h1 >Using the &lt;quote&gt; tag                                                          
 
 </h1></div>
   The <code class="codeline">quote</code> tag is used to insert a 
@@ -6438,9 +6344,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <a href="#content">content</a>, <a href="#section">section</a>, <a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#quote">quote</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#example">example</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#statement">statement</a>, <a href="#proof">proof</a>, <a href="#entry">entry</a>, <a href="#title">title</a>, <a href="#label">label</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#link">link</a>, <a href="#emphasis">emphasis</a>, <a href="#term">term</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#quote">quote</a>, <a href="#foreign">foreign</a>, <a href="#code">code</a>, <a href="#caption">caption</a>, <a href="#audio">audio</a>, <a href="#flash">flash</a>, <a href="#video">video</a>, <a href="#java-applet">java-applet</a>, <a href="#image">image</a>, <a href="#labview">labview</a>, <a href="#download">download</a>
 </div>
 
-<div id="foreign"><h1 >Using the                                                           
-
-&lt;foreign&gt; tag                                                          
+<div id="foreign"><h1 >Using the &lt;foreign&gt; tag                                                          
 
 </h1></div>
   The <code class="codeline">foreign</code> tag is used to identify any 
@@ -6526,9 +6430,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <div class="para" id="cnx_eip_help_parents">
 <a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#title">title</a>, <a href="#label">label</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#link">link</a>, <a href="#emphasis">emphasis</a>, <a href="#term">term</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#quote">quote</a>, <a href="#foreign">foreign</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#code">code</a>, <a href="#caption">caption</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#entry">entry</a>, <a href="#audio">audio</a>, <a href="#flash">flash</a>, <a href="#video">video</a>, <a href="#java-applet">java-applet</a>, <a href="#image">image</a>, <a href="#labview">labview</a>, <a href="#download">download</a>
 </div>
-<div id="code"><h1 >Using the                                                           
-
-&lt;code&gt; tag                                                          
+<div id="code"><h1 >Using the &lt;code&gt; tag                                                          
 
 </h1></div>
       The <code class="codeline">code</code> tag is used to insert a line or 
@@ -6633,9 +6535,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <a href="#title">title</a> (one, optional), <a href="#label">label</a> (one, optional), <a href="#preformat">preformat</a> (code must be block display), <a href="#para">para</a>, <a href="#cite-title">cite-title</a>, <a href="#cite">cite</a>, <a href="#link">link</a>, <a href="#emphasis">emphasis</a>, <a href="#term">term</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#quote">quote</a> (code must be block display), <a href="#foreign">foreign</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a> (code must be block display), <a href="#item">item</a>, <a href="#code">code</a>, <a href="#figure">figure</a>, <a href="#subfigure">subfigure</a>, <a href="#caption">caption</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#entry">entry</a>, <a href="#content">content</a> (code must be block display), <a href="#section">section</a> (code must be block display), <a href="#example">example</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#statement">statement</a>, <a href="#proof">proof</a>, <a href="#audio">audio</a>, <a href="#flash">flash</a>, <a href="#video">video</a>, <a href="#java-applet">java-applet</a>, <a href="#image">image</a>, <a href="#labview">labview</a>, <a href="#download">download</a>
 </div>
 
-<div id="sub"><h1 >Using the                                                           
-
-&lt;sub&gt; tag                                                          
+<div id="sub"><h1 >Using the &lt;sub&gt; tag                                                          
 
 </h1></div>
       The <code class="codeline">sub</code> tag is used to display subscript text. It should not be used to
@@ -6683,9 +6583,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#title">title</a>, <a href="#label">label</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#link">link</a>, <a href="#emphasis">emphasis</a>, <a href="#term">term</a>, <a href="#sup">sup</a>, <a href="#sub">sub</a>, <a href="#quote">quote</a>, <a href="#foreign">foreign</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#code">code</a>, <a href="#caption">caption</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#entry">entry</a>, <a href="#audio">audio</a>, <a href="#flash">flash</a>, <a href="#video">video</a>, <a href="#java-applet">java-applet</a>, <a href="#image">image</a>, <a href="#labview">labview</a>, <a href="#download">download</a>
 </div>
 
-<div id="sup"><h1 >Using the                                                           
-
-&lt;sup&gt; tag                                                          
+<div id="sup"><h1 >Using the &lt;sup&gt; tag                                                          
 
 </h1></div>
      <p> The <code class="codeline">sup</code> tag is used to display superscript text.  It should not be used to
@@ -6733,9 +6631,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#title">title</a>, <a href="#label">label</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#link">link</a>, <a href="#emphasis">emphasis</a>, <a href="#term">term</a>, <a href="#sup">sup</a>, <a href="#sub">sub</a>, <a href="#quote">quote</a>, <a href="#foreign">foreign</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#code">code</a>, <a href="#caption">caption</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#entry">entry</a>, <a href="#audio">audio</a>, <a href="#flash">flash</a>, <a href="#video">video</a>, <a href="#java-applet">java-applet</a>, <a href="#image">image</a>, <a href="#labview">labview</a>, <a href="#download">download</a>
 </div>
 
-<div id="preformat(inline)"><h1 >Using the                                                           
-
-&lt;preformat&gt; tag                                                          
+<div id="preformat(inline)"><h1 >Using the &lt;preformat&gt; tag                                                          
 
 </h1></div>
     The <code class="codeline">preformat</code> tag is used to insert a line or 
@@ -6811,9 +6707,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <div class="para" id="cnx_eip_help_parents">
 <a href="#content">content</a>, <a href="#section">section</a>, <a href="#para">para</a>, <a href="#preformat">preformat</a>, <a href="#quote">quote</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#example">example</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#statement">statement</a>, <a href="#proof">proof</a>, <a href="#entry">entry</a>, <a href="#title">title</a>, <a href="#label">label</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#link">link</a>, <a href="#emphasis">emphasis</a>, <a href="#term">term</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#foreign">foreign</a>, <a href="#code">code</a>, <a href="#caption">caption</a>, </div>
 
-<div id="link"><h1 >Using the                                                           
-
-&lt;link&gt; tag                                                          
+<div id="link"><h1 >Using the &lt;link&gt; tag                                                          
 
 </h1></div>
   The <code class="codeline">link</code> tag is used to insert links to 
@@ -6923,9 +6817,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#title">title</a>, <a href="#label">label</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#link">link</a>, <a href="#emphasis">emphasis</a>, <a href="#term">term</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#quote">quote</a>, <a href="#foreign">foreign</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#code">code</a>, <a href="#caption">caption</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#entry">entry</a>
 </div>
 
-<div id="cite"><h1 >Using the                                                           
-
-&lt;cite&gt; tag                                                          
+<div id="cite"><h1 >Using the &lt;cite&gt; tag                                                          
 
 </h1></div>
     The <code class="codeline">cite</code> tag is used to create
@@ -7037,9 +6929,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#title">title</a>, <a href="#label">label</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#link">link</a>, <a href="#emphasis">emphasis</a>, <a href="#term">term</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#quote">quote</a>, <a href="#foreign">foreign</a>, <a href="#foonote">foonote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#code">code</a>, <a href="#caption">caption</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#entry">entry</a>, <a href="#audio">audio</a>, <a href="#flash">flash</a>, <a href="#video">video</a>, <a href="#java-applet">java-applet</a>, <a href="#image">image</a>, <a href="#labview">labview</a>, <a href="#download">download</a>
 </div>
 
-<div id="cite-title"><h1 >Using the                                                           
-
-&lt;cite-title&gt; tag                                                          
+<div id="cite-title"><h1 >Using the &lt;cite-title&gt; tag                                                          
 
 </h1></div>
       The <code class="codeline">cite-title</code> tag is used to explicitly define
@@ -7118,9 +7008,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <a href="preformat">preformat</a>, <a href="para">para</a>, <a href="title">title</a>, <a href="label">label</a>, <a href="cite">cite</a>, <a href="cite-title">cite-title</a>, <a href="link">link</a>, <a href="emphasis">emphasis</a>, <a href="term">term</a>, <a href="sub">sub</a>, <a href="sup">sup</a>, <a href="quote">quote</a>, <a href="foreign">foreign</a>, <a href="footnote">footnote</a>, <a href="note">note</a>, <a href="item">item</a>, <a href="code">code</a>, <a href="caption">caption</a>, <a href="commentary">commentary</a>, <a href="meaning">meaning</a>, <a href="entry">entry</a>, <a href="audio">audio</a>, <a href="flash">flash</a>, <a href="video">video</a>, <a href="java-applet">java-applet</a>, <a href="image">image</a>, <a href="labview">labview</a>, <a href="download">download</a>
 </div>
 
-<div id="term"><h1 >Using the                                                           
-
-&lt;term&gt; tag                                                          
+<div id="term"><h1 >Using the &lt;term&gt; tag                                                          
 
 </h1></div>
   The <code class="codeline">term</code> tag is used to mark a word or 
@@ -7227,9 +7115,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#title">title</a>, <a href="#label">label</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#link">link</a>, <a href="#emphasis">emphasis</a>, <a href="#term">term</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#quote">quote</a>, <a href="#foreign">foreign</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#code">code</a>, <a href="#caption">caption</a>, <a href="#commentary">commentary</a>, <a href="#definition">definition</a>, <a href="#meaning">meaning</a>, <a href="#seealso">seealso</a>, <a href="#entry">entry</a>, <a href="#audio">audio</a>, <a href="#flash">flash</a>, <a href="#video">video</a>, <a href="#java-applet">java-applet</a>, <a href="#image">image</a>, <a href="#labview">labview</a>, <a href="#download">download</a>
 </div>
 
-<div id="title"><h1 >Using the                                                           
-
-&lt;title&gt; tag                                                          
+<div id="title"><h1 >Using the &lt;title&gt; tag                                                          
 
 </h1></div>
   The <code class="codeline">title</code> tag is used to insert an optional label or 
@@ -7333,9 +7219,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <a href="#section">section</a>, <a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#quote">quote</a>, <a href="#footnote">footnote</a>, <a href="#equation">equation</a>, <a href="#note">note</a>, <a href="#list">list</a>, <a href="#code">code</a>, <a href="#figure">figure</a>, <a href="#subfigure">subfigure</a>, <a href="#example">example</a>, <a href="#exercise">exercise</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#rule">rule</a>, <a href="#statement">statement</a>, <a href="#proof">proof</a>, <a href="#table">table</a>
 </div>
 
-<div id="label"><h1 >Using the                                                           
-
-&lt;label&gt; tag                                                          
+<div id="label"><h1 >Using the &lt;label&gt; tag                                                          
 
 </h1></div>
       The <code class="codeline">label</code> tag is used to override the default label for CNXML elements that use
@@ -7408,9 +7292,7 @@ A unique identifier, whose value must begin with a letter and contain only lette
 <a href="section">section</a>, <a href="quote">quote</a>, <a href="equation">equation</a>, <a href="note">note</a>, <a href="list">list</a>, <a href="item">item</a>, <a href="code">code</a>, <a href="figure">figure</a>, <a href="subfigure">subfigure</a>, <a href="example">example</a>, <a href="exercise">exercise</a>, <a href="problem">problem</a>, <a href="solution">solution</a>, <a href="commentary">commentary</a>, <a href="definition">definition</a>, <a href="seealso">seealso</a>, <a href="rule">rule</a>, <a href="statement">statement</a>, <a href="proof">proof</a>, <a href="table">table</a>
 </div>
 
-<div id="footnote"><h1 >Using the                                                           
-
-&lt;footnote&gt; tag                                                          
+<div id="footnote"><h1 >Using the &lt;footnote&gt; tag                                                          
 
 </h1></div>
       The <code class="codeline">footnote</code> tag is used to generate a footnote on selected text.
