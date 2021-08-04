@@ -184,8 +184,6 @@
 <div class="para" id="cnx_eip_help_parents">document</div>
 
 
-
-
 <div id="para"><h1 id="para">Using the 
             &lt;para&gt; tag
           </h1></div>
@@ -334,8 +332,6 @@
 <div class="para" id="cnx_eip_help_parents">
 <a href="#content">content</a>, <a href="#section">section</a>, <a href="#example">example</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#statement">statement</a>, <a href="#proof">proof</a>
 </div>
-
-
 
 <div id="code"><h1 >Using the 
             &lt;code&gt; tag
@@ -576,8 +572,6 @@
 </div>
 
 
-
-
 <div id="item"><h1 >Using the 
             &lt;item&gt; tag
           </h1></div>
@@ -626,8 +620,6 @@
       <h2 class="para-header">
 <span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents"><a href="list">list</a></div>
-
-
 
 <div id="equation"><h1 >Using the 
             &lt;equation&gt; tag
@@ -1020,8 +1012,6 @@
 <span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents"><a href="exercise">exercise</a></div>
 
-
-
 <div id="solution"><h1 >Using the 
             &lt;solution&gt; tag
           </h1></div>
@@ -1118,8 +1108,6 @@
       <h2 class="para-header">
 <span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents"><a href="exercise">exercise</a></div>
-
-
 
 <div id="commentary"><h1 >Using the 
             &lt;commentary&gt; tag
@@ -1471,8 +1459,6 @@
 </div>
 
 
-
-
 <div id="cnx_module_header"><h1 >Using the 
             &lt;tgroup&gt; tag
           </h1></div>
@@ -1649,8 +1635,6 @@
       <h2 class="para-header">
 <span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents"><a href="table">table</a></div>
-
-
 
 
 <div id="cnx_module_header"><h1 >Using the 
@@ -1831,8 +1815,6 @@
 <a href="tgroup">tgroup</a>, <a href="thead">thead</a>, <a href="tfoot">tfoot</a>, <a href="entrytbl">entrytbl</a>
 </div>
 
-
-
 <div id="cnx_module_header"><h1 >Using the 
             &lt;spanspec&gt; tag
           </h1></div>
@@ -2003,8 +1985,6 @@
 <a href="tgroup">tgroup</a>, <a href="entrytbl">entrytbl</a>
 </div>
 
-
-
 <div id="cnx_module_header"><h1 >Using the 
             &lt;thead&gt; tag
           </h1></div>
@@ -2114,8 +2094,6 @@
 <div class="para" id="cnx_eip_help_parents">
 <a href="tgroup">tgroup</a>, <a href="entrytbl">entrytbl</a>
 </div>
-
-
 
 <div id="cnx_module_header"><h1 >Using the 
             &lt;tfoot&gt; tag
@@ -2227,8 +2205,6 @@
 <a href="tgroup">tgroup</a>, <a href="entrytbl">entrytbl</a>
 </div>
 
-
-
 <div id="cnx_module_header"><h1 >Using the 
             &lt;tbody&gt; tag
           </h1></div>
@@ -2322,8 +2298,6 @@
 <div class="para" id="cnx_eip_help_parents">
 <a href="tgroup">tgroup</a>, <a href="entrytbl">entrytbl</a>
 </div>
-
-
 
 <div id="cnx_module_header"><h1 >Using the 
             &lt;row&gt; tag
@@ -2446,8 +2420,6 @@
 <div class="para" id="cnx_eip_help_parents">
 <a href="thead">thead</a>, <a href="tfoot">tfoot</a>, <a href="tbody">tbody</a>
 </div>
-
-
 
 <div id="cnx_module_header"><h1 >Using the 
             &lt;entrytbl&gt; tag
@@ -2964,10 +2936,6 @@
 <span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents"><a href="row">row</a></div>
 
-
-
-
-
 <div id="rule"><h1 >Using the 
             &lt;rule&gt; tag
           </h1></div>
@@ -3068,10 +3036,6 @@
 <a href="#content">content</a>, <a href="#section">section</a>, <a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#quote">quote</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#example">example</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#statement">statement</a>, <a href="#proof">proof</a>, <a href="#entry">entry</a>
 </div>
 
-
-
-
-
 <div id="statement"><h1 >Using the 
             &lt;statement&gt; tag
           </h1></div>
@@ -3131,8 +3095,6 @@
       <h2 class="para-header">
 <span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents"><a href="rule">rule</a></div>
-
-
 
 <div id="cnx_module_header"><h1 >Using the 
             &lt;proof&gt; tag
@@ -3215,10 +3177,6 @@
 <span class="title">Parents</span>
 </h2>
 <div class="para" id="cnx_eip_help_parents"><a href="rule">rule</a></div>
-
-
-
-
 
 <div id="definition"><h1 >Using the 
             &lt;definition&gt; tag
@@ -3397,8 +3355,6 @@
 <span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents"><a href="definition">definition</a></div>
 
-
-
 <div id="glossary"><h1 >Using the 
             &lt;glossary&gt; tag
           </h1></div>
@@ -3466,8 +3422,6 @@
 <div class="para" id="cnx_eip_help_parents">document</div>
 
 
-
-
 <div id="seealso"><h1 >Using the 
             &lt;seealso&gt; tag
           </h1></div>
@@ -3527,8 +3481,6 @@
 <span class="title">Parents</span></h2>
 <div class="para" id="cnx_eip_help_parents">
 <a href="definition">definition</a> (only one seealso tag may appear inside a definition tag)</div>
-
-
 
 
 <div id="quote(block)"><h1 >Using the 
@@ -3658,8 +3610,6 @@
 <a href="#content">content</a>, <a href="#section">section</a>, <a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#quote">quote</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#example">example</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#statement">statement</a>, <a href="#proof">proof</a>, <a href="#entry">entry</a>, <a href="#title">title</a>, <a href="#label">label</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#link">link</a>, <a href="#emphasis">emphasis</a>, <a href="#term">term</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#quote">quote</a>, <a href="#foreign">foreign</a>, <a href="#code">code</a>, <a href="#caption">caption</a>, <a href="#audio">audio</a>, <a href="#flash">flash</a>, <a href="#video">video</a>, <a href="#java-applet">java-applet</a>, <a href="#image">image</a>, <a href="#labview">labview</a>, <a href="#download">download</a>
 </div>
 
-
-
 <div id="figure"><h1 >Using the 
             &lt;figure&gt; tag
           </h1></div>
@@ -3750,8 +3700,6 @@
 </div>
 
 
-
-
 <div id="caption"><h1 >Using the 
             &lt;caption&gt; tag
           </h1></div>
@@ -3809,8 +3757,6 @@
 <div class="para" id="cnx_eip_help_parents">
 <a href="figure">figure</a>, <a href="subfigure">subfigure</a>, <a href="table">table</a>, <a href="code">code</a>
 </div>
-
-
 
 <div id="subfigure"><h1 >Using the 
             &lt;subfigure&gt; tag
@@ -3969,8 +3915,6 @@ Roses are red
 </h2>
 <div class="para" id="cnx_eip_help_parents">
 <a href="#content">content</a>, <a href="#section">section</a>, <a href="#para">para</a>, <a href="#preformat">preformat</a>, <a href="#quote">quote</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#example">example</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#statement">statement</a>, <a href="#proof">proof</a>, <a href="#entry">entry</a>, <a href="#title">title</a>, <a href="#label">label</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#link">link</a>, <a href="#emphasis">emphasis</a>, <a href="#term">term</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#foreign">foreign</a>, <a href="#code">code</a>, <a href="#caption">caption</a>, </div>
-
-
 
 
 <div id="newline"><h1 >Using the 
@@ -4422,10 +4366,6 @@ reference "&amp;amp;". More information can be found on the
 <a href="media">media</a>, <a href="audio">audio</a>, <a href="flash">flash</a>, <a href="video">video</a>, <a href="java-applet">java-applet</a>, <a href="image">image</a>, <a href="labview">labview</a>, <a href="download">download</a>
 </div>
 
-
-
-
-
 <div id="audio"><h1 >Using the 
             &lt;audio&gt; tag
           </h1></div>
@@ -4551,8 +4491,6 @@ reference "&amp;amp;". More information can be found on the
 <div class="para" id="cnx_eip_help_parents">
 <a href="media">media</a>, <a href="audio">audio</a>, <a href="flash">flash</a>, <a href="video">video</a>, <a href="java-applet">java-applet</a>, <a href="image">image</a>, <a href="labview">labview</a>, <a href="download">download</a>
 </div>
-
-
 
 <div id="video"><h1 >Using the 
             &lt;video&gt; tag
@@ -4701,8 +4639,6 @@ reference "&amp;amp;". More information can be found on the
 <a href="media">media</a>, <a href="audio">audio</a>, <a href="flash">flash</a>, <a href="video">video</a>, <a href="java-applet">java-applet</a>, <a href="image">image</a>, <a href="labview">labview</a>, <a href="download">download</a>
 </div>
 
-
-
 <div id="java-applet"><h1 >Using the 
             &lt;java-applet&gt; tag
           </h1></div>
@@ -4830,10 +4766,6 @@ reference "&amp;amp;". More information can be found on the
 <a href="media">media</a>, <a href="audio">audio</a>, <a href="flash">flash</a>, <a href="video">video</a>, <a href="java-applet">java-applet</a>, <a href="image">image</a>, <a href="labview">labview</a>, <a href="download">download</a>
 </div>
 
-
-
-
-
 <div id="labview"><h1 >Using the 
             &lt;labview&gt; tag
           </h1></div>
@@ -4952,8 +4884,6 @@ reference "&amp;amp;". More information can be found on the
 </div>
 
 
-
-
 <div id="cnx_module_header"><h1 >Using the 
             &lt;param&gt; tag
           </h1></div>
@@ -5016,10 +4946,6 @@ reference "&amp;amp;". More information can be found on the
 <div class="para" id="cnx_eip_help_parents">
 <a href="audio">audio</a>, <a href="flash">flash</a>, <a href="video">video</a>, <a href="java-applet">java-applet</a>, <a href="image">image</a>, <a href="labview">labview</a>, <a href="download">download</a>
 </div>
-
-
-
-
 
 <div id="download"><h1 >Using the 
             &lt;download&gt; tag
@@ -5114,10 +5040,6 @@ reference "&amp;amp;". More information can be found on the
 <div class="para" id="cnx_eip_help_parents">
 <a href="media">media</a>, <a href="audio">audio</a>, <a href="flash">flash</a>, <a href="video">video</a>, <a href="java-applet">java-applet</a>, <a href="image">image</a>, <a href="labview">labview</a>, <a href="download">download</a>
 </div>
-
-
-
-
 
 
 <div id="emphasis"><h1 >Using the 
@@ -5539,10 +5461,6 @@ reference "&amp;amp;". More information can be found on the
 <a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#title">title</a>, <a href="#label">label</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#link">link</a>, <a href="#emphasis">emphasis</a>, <a href="#term">term</a>, <a href="#sup">sup</a>, <a href="#sub">sub</a>, <a href="#quote">quote</a>, <a href="#foreign">foreign</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#code">code</a>, <a href="#caption">caption</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#entry">entry</a>, <a href="#audio">audio</a>, <a href="#flash">flash</a>, <a href="#video">video</a>, <a href="#java-applet">java-applet</a>, <a href="#image">image</a>, <a href="#labview">labview</a>, <a href="#download">download</a>
 </div>
 
-
-
-
-
 <div id="sup"><h1 >Using the 
             &lt;sup&gt; tag
           </h1></div>
@@ -5587,10 +5505,6 @@ reference "&amp;amp;". More information can be found on the
 <div class="para" id="cnx_eip_help_parents">
 <a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#title">title</a>, <a href="#label">label</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#link">link</a>, <a href="#emphasis">emphasis</a>, <a href="#term">term</a>, <a href="#sup">sup</a>, <a href="#sub">sub</a>, <a href="#quote">quote</a>, <a href="#foreign">foreign</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#code">code</a>, <a href="#caption">caption</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#entry">entry</a>, <a href="#audio">audio</a>, <a href="#flash">flash</a>, <a href="#video">video</a>, <a href="#java-applet">java-applet</a>, <a href="#image">image</a>, <a href="#labview">labview</a>, <a href="#download">download</a>
 </div>
-
-
-
-
 
 <div id="preformat(inline)"><h1 >Using the 
             &lt;preformat&gt; tag
@@ -5662,8 +5576,6 @@ Roses are red
 </h2>
 <div class="para" id="cnx_eip_help_parents">
 <a href="#content">content</a>, <a href="#section">section</a>, <a href="#para">para</a>, <a href="#preformat">preformat</a>, <a href="#quote">quote</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#example">example</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#statement">statement</a>, <a href="#proof">proof</a>, <a href="#entry">entry</a>, <a href="#title">title</a>, <a href="#label">label</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#link">link</a>, <a href="#emphasis">emphasis</a>, <a href="#term">term</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#foreign">foreign</a>, <a href="#code">code</a>, <a href="#caption">caption</a>, </div>
-
-
 
 
 <div id="link"><h1 >Using the 
@@ -5771,10 +5683,6 @@ reference "&amp;amp;". More information can be found on the
 <a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#title">title</a>, <a href="#label">label</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#link">link</a>, <a href="#emphasis">emphasis</a>, <a href="#term">term</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#quote">quote</a>, <a href="#foreign">foreign</a>, <a href="#footnote">footnote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#code">code</a>, <a href="#caption">caption</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#entry">entry</a>
 </div>
 
-
-
-
-
 <div id="cite"><h1 >Using the 
             &lt;cite&gt; tag
           </h1></div>
@@ -5878,8 +5786,6 @@ is a classic novel.
 <div class="para" id="cnx_eip_help_parents">
 <a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#title">title</a>, <a href="#label">label</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#link">link</a>, <a href="#emphasis">emphasis</a>, <a href="#term">term</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#quote">quote</a>, <a href="#foreign">foreign</a>, <a href="#foonote">foonote</a>, <a href="#note">note</a>, <a href="#item">item</a>, <a href="#code">code</a>, <a href="#caption">caption</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#entry">entry</a>, <a href="#audio">audio</a>, <a href="#flash">flash</a>, <a href="#video">video</a>, <a href="#java-applet">java-applet</a>, <a href="#image">image</a>, <a href="#labview">labview</a>, <a href="#download">download</a>
 </div>
-
-
 
 
 <div id="cite-title"><h1 >Using the 
@@ -6065,8 +5971,6 @@ is a classic novel.
 </div>
 
 
-
-
 <div id="title"><h1 >Using the 
             &lt;title&gt; tag
           </h1></div>
@@ -6150,8 +6054,6 @@ is a classic novel.
 <div class="para" id="cnx_eip_help_parents">
 <a href="#section">section</a>, <a href="#preformat">preformat</a>, <a href="#para">para</a>, <a href="#quote">quote</a>, <a href="#footnote">footnote</a>, <a href="#equation">equation</a>, <a href="#note">note</a>, <a href="#list">list</a>, <a href="#code">code</a>, <a href="#figure">figure</a>, <a href="#subfigure">subfigure</a>, <a href="#example">example</a>, <a href="#exercise">exercise</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#rule">rule</a>, <a href="#statement">statement</a>, <a href="#proof">proof</a>, <a href="#table">table</a>
 </div>
-
-
 
 <div id="label"><h1 >Using the 
             &lt;label&gt; tag
