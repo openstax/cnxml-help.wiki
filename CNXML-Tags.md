@@ -5742,19 +5742,19 @@ numbering; numbering is controlled by the parent tag's "type" attribute.
 <div class="code"><pre class="codeblock"><code>
 &lt;figure id="fig1"&gt;
  &lt;label&gt;Figura&lt;/label&gt;
- &lt;media id="frogpic" alt="Perro sentado en la cama"&gt;
+ &lt;media id="frogpic" alt="Una rana sentada en la tierra"&gt;
  &lt;image mime-type="image/jpeg" src="image1.jpg" /&gt;
  &lt;/media&gt;
- &lt;caption&gt;Este es mi perro Benny
+ &lt;caption&gt;Este es mi rana
  haciendo lo que hace mejor.&lt;/caption&gt;
 &lt;/figure&gt;
  </code></pre></div>
  <p class="para">Results in this display:</p>
 <div class="figure" id="fig1"><table border="0" cellpadding="0" cellspacing="0" align="center" width="50%">
 <caption class="figure-caption" align="bottom">
-<strong class="cnx_label">Figura 1: </strong>Este es mi perro Benny
+<strong class="cnx_label">Figura 1: </strong>Este es mi rana
  haciendo lo que hace mejor.</caption>
-<tbody><tr><td class="inner-figure"><span class="media" id="frogpic"><img src="image1.jpg" alt="Un perro sentado en una cama"></span></td></tr></tbody>
+<tbody><tr><td class="inner-figure"><span class="media" id="frogpic"><img src="image1.jpg" alt="Una rana sentada en una tierra"></span></td></tr></tbody>
 </table></div>
 
 
