@@ -3436,7 +3436,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <div class="code"><pre class="codeblock"><code>
 &lt;figure id="cute-frog"&gt;
  &lt;title&gt;The World's Cutest Frog&lt;/title&gt;
- &lt;media id="frogpic" alt="A frog sitting on a bed"&gt;
+ &lt;media id="frogpic" alt="A frog sitting upside down"&gt;
  &lt;image mime-type="image/jpeg" src="image1.jpg" /&gt;
  &lt;/media&gt;
  &lt;caption&gt;
@@ -3521,7 +3521,7 @@ caption for a <a href="figure" >figure</a>, <a href="subfigure" >subfigure</a>, 
  <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
 &lt;figure id="fig1"&gt;
- &lt;media id="frog-pic" alt="A frog sitting on a bed"&gt;
+ &lt;media id="frog-pic" alt="A frog sitting upside down"&gt;
  &lt;image mime-type="image/jpeg" src="image1.jpg"/&gt;
  &lt;/media&gt;
  &lt;caption&gt;
@@ -3538,7 +3538,7 @@ This frog is sitting, unlike some frogs.
 </caption>
 <tbody>
 <tr><td class="inner-figure"><span class="media" id="frog-picture">
-<img src="image1.jpg" id="frog-img" alt="A frog sitting on a bed"></span></td></tr>
+<img src="image1.jpg" id="frog-img" alt="A frog sitting upside down"></span></td></tr>
 </tbody>
 </table>
 </div>
@@ -3580,7 +3580,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
  &lt;title&gt;Some very cute frogs&lt;/title&gt;
  &lt;subfigure id="frogs-subfig1"&gt;
  &lt;media id="frog-1"
-alt="A frog sitting on a bed"&gt;
+alt="A frog sitting upside down"&gt;
 &lt;image mime-type="image/jpeg" 
 src="image1.jpg" /&gt;
  &lt;/media&gt;
@@ -3604,8 +3604,8 @@ src="image2.jpg" /&gt;
 <th class="horizontal-subfigure-caption"><strong class="cnx_label">(b) </strong></th>
 </tr></tfoot>
 <tbody><tr>
-<td class="inner-horizontal-subfigure" id="frogs-subfig1"><span class="media" id="frog-1"><img src="image1.jpg" alt="A frog sitting on a bed"></span></td>
-<td class="inner-horizontal-subfigure" id="frogs-subfig2"><span class="media" id="frog-2"><img src="image2.jpg" alt="A frog looking on"></span></td>
+<td class="inner-horizontal-subfigure" id="frogs-subfig1"><span class="media" id="frog-1"><img src="https://raw.githubusercontent.com/openstax/cnxml-help/main/image2.jpg" alt="A frog sitting upside down"></span></td>
+<td class="inner-horizontal-subfigure" id="frogs-subfig2"><span class="media" id="frog-2"><img src="https://raw.githubusercontent.com/openstax/cnxml-help/main/image1.jpg" alt="A frog looking on"></span></td>
 </tr></tbody>
 </table></td></tr></tbody>
 </table></div>
@@ -3619,14 +3619,11 @@ src="image2.jpg" /&gt;
 
 Defines the type of subfigure in order to give specialized control over numbering.
 Subfigures of the same type are numbered in series (i.e., Figure 1(a), Figure 1(b)...).
-Type can be used in conjunction with <a href="label" >label</a> so that subfigures of each
-user-defined type appear with their own label. Type can be any user-defined value 
-that reflects the purpose of the subfigure.
+Type can be used in conjunction with <a href="label" >label</a> so that subfigures of each user-defined type appear with their own label. Type can be any user-defined value that reflects the purpose of the subfigure.
  </li>
 <li class="item">
 <b>id</b> <i>(required)</i>: 
-A unique identifier, whose value must begin with a letter and contain only letters, 
-numbers, hyphens, underscores, colons, and/or periods (no spaces).
+A unique identifier, whose value must begin with a letter and contain only letters, numbers, hyphens, underscores, colons, and/or periods (no spaces).
  </li>
 </ul>
 </div>
