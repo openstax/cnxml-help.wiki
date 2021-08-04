@@ -3867,10 +3867,8 @@ Fill in the blanks:
  <div class="para" id="chem-para2"> 
 A water molecule is made up of two 
 <pre class="space underline"> 
-
 </pre> atoms and one
 <pre class="space underline"> 
-
 </pre> atom.
 	</div>
 <div class="solution" id="chem-solution-1" style="display: none;">
@@ -3878,18 +3876,11 @@ A water molecule is made up of two
 <p class="para" id="solution1"> Hydrogen; Oxygen </p>
 </div>
 <div class="solution-toggles" style="display: block;"><a href="#" onclick="toggleSolution('chem-exercise',1); return false;"><span class="solution-toggle">
-[
-Show Solution
-]
+[Show Solution]
  </span><span class="solution-toggle" style="display: none;">
-[ 
-Hide Solution
-]
+[Hide Solution]
  </span></a></div>
 </div>
-
-
- 
 <h2 class="list-header">
 <strong class="title">Attributes</strong></h2>
 <ul class="bullet">
