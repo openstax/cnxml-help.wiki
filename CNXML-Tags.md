@@ -366,16 +366,10 @@
        alert($popmsg);
    }
             </code></pre></div>
-        
       <p id="cnx_eip_help_code_escaping_cdata" class="para">
       Note that ampersand and angle bracket characters (<code class="codeline">&amp;</code>, <code class="codeline">&lt;</code>, and <code class="codeline">&gt;</code>) must be 
-        <dfn class="term">escaped</dfn>.  Their escaped equivalents are <code class="codeline">&amp;amp;</code>, <code class="codeline">&amp;lt;</code>, and <code class="codeline">&amp;gt;</code>,
-       respectively.  Alternatively, 
-           one can insert <code class="codeline">&lt;![CDATA[</code> before 
-           the code text and <code class="codeline">]]&gt;</code> after it 
-           to eliminate the need for escaping.
+        <dfn class="term">escaped</dfn>.  Their escaped equivalents are <code class="codeline">&amp;amp;</code>, <code class="codeline">&amp;lt;</code>, and <code class="codeline">&amp;gt;</code>, respectively.  Alternatively, one can insert <code class="codeline">&lt;![CDATA[</code> before the code text and <code class="codeline">]]&gt;</code> after it to eliminate the need for escaping.
       </p>
-    
 <h2 class="list-header">
 <strong class="title">Attributes</strong>
 </h2>
