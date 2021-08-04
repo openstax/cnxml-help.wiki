@@ -3429,29 +3429,27 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 
 <div id="figure"><h1 >Using the &lt;figure&gt; tag
 </h1></div>
- The <code class="codeline">figure</code> tag is used to provide the 
- structure for inserting a figure into a CNXML document. A figure 
- may contain an image, multimedia object, or caption tag.
+ The <code class="codeline">figure</code> tag is used to provide the  structure for inserting a figure into a CNXML document. A figure  may contain an image, multimedia object, or caption tag.
 
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
  <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
-&lt;figure id="cute-dog"&gt;
- &lt;title&gt;The World's Cutest Dog&lt;/title&gt;
- &lt;media id="dogpic" alt="A dog sitting on a bed"&gt;
+&lt;figure id="cute-frog"&gt;
+ &lt;title&gt;The World's Cutest Frog&lt;/title&gt;
+ &lt;media id="frogpic" alt="A frog sitting on a bed"&gt;
  &lt;image mime-type="image/jpeg" src="image1.jpg" /&gt;
  &lt;/media&gt;
  &lt;caption&gt;
- Notice how cute the dog is just sitting there.
+ Notice how cute the frog is just sitting there.
  &lt;/caption&gt;
 &lt;/figure&gt;
  </code></pre></div>
  <p class="para">Results in this display:</p>
-<div class="figure" id="cute-dog"><table border="0" cellpadding="0" cellspacing="0" align="center" width="50%">
+<div class="figure" id="cute-frog"><table border="0" cellpadding="0" cellspacing="0" align="center" width="50%">
 <caption class="figure-caption" align="bottom">
-<strong class="cnx_label">Figure 1: </strong>Notice how cute the dog is just sitting there.</caption>
-<thead><tr><th class="figure-name"><strong class="title">The World's Cutest Dog</strong></th></tr></thead>
-<tbody><tr><td class="inner-figure"><span class="media" id="dogpic"><img src="image1.jpg" alt="A dog sitting on a bed"></span></td></tr></tbody>
+<strong class="cnx_label">Figure 1: </strong>Notice how cute the frog is just sitting there.</caption>
+<thead><tr><th class="figure-name"><strong class="title">The World's Cutest Frog</strong></th></tr></thead>
+<tbody><tr><td class="inner-figure"><span class="media" id="frogpic"><img src="https://raw.githubusercontent.com/openstax/cnxml-help/main/image1.jpg" alt="A frog doing a handstand."></span></td></tr></tbody>
 </table></div>
 
 
@@ -3523,11 +3521,11 @@ caption for a <a href="figure" >figure</a>, <a href="subfigure" >subfigure</a>, 
  <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
 &lt;figure id="fig1"&gt;
- &lt;media id="dog-pic" alt="A dog sitting on a bed"&gt;
+ &lt;media id="frog-pic" alt="A frog sitting on a bed"&gt;
  &lt;image mime-type="image/jpeg" src="image1.jpg"/&gt;
  &lt;/media&gt;
  &lt;caption&gt;
- This dog is sitting, unlike some dogs.
+ This frog is sitting, unlike some frogs.
  &lt;/caption&gt;
 &lt;/figure&gt;
  </code></pre></div>
@@ -3536,12 +3534,11 @@ caption for a <a href="figure" >figure</a>, <a href="subfigure" >subfigure</a>, 
 <table border="0" cellpadding="0" cellspacing="0" align="center" width="50%">
 <caption class="figure-caption" align="bottom">
 <strong class="cnx_label">Figure 1: </strong>
-This dog is sitting,
-unlike some dogs.
+This frog is sitting, unlike some frogs.
 </caption>
 <tbody>
-<tr><td class="inner-figure"><span class="media" id="dog-picture">
-<img src="image1.jpg" id="dog-img" alt="A dog sitting on a bed"></span></td></tr>
+<tr><td class="inner-figure"><span class="media" id="frog-picture">
+<img src="image1.jpg" id="frog-img" alt="A frog sitting on a bed"></span></td></tr>
 </tbody>
 </table>
 </div>
@@ -3579,18 +3576,18 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
  <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
-&lt;figure id="dogs-fig" orient="horizontal"&gt;
- &lt;title&gt;Some very cute dogs&lt;/title&gt;
- &lt;subfigure id="dogs-subfig1"&gt;
- &lt;media id="dog-1"
-alt="A dog sitting on a bed"&gt;
+&lt;figure id="frogs-fig" orient="horizontal"&gt;
+ &lt;title&gt;Some very cute frogs&lt;/title&gt;
+ &lt;subfigure id="frogs-subfig1"&gt;
+ &lt;media id="frog-1"
+alt="A frog sitting on a bed"&gt;
 &lt;image mime-type="image/jpeg" 
 src="image1.jpg" /&gt;
  &lt;/media&gt;
  &lt;/subfigure&gt;
- &lt;subfigure id="dogs-subfig2"&gt;
- &lt;media id="dog-2"
-alt="A dog looking on"&gt;
+ &lt;subfigure id="frogs-subfig2"&gt;
+ &lt;media id="frog-2"
+alt="A frog looking on"&gt;
 &lt;image mime-type="image/jpeg" 
 src="image2.jpg" /&gt;
  &lt;/media&gt;
@@ -3598,17 +3595,17 @@ src="image2.jpg" /&gt;
 &lt;/figure&gt;
  </code></pre></div>
  <p class="para">Results in this display:</p>
-<div class="figure" id="dogs-fig"><table cellspacing="0" cellpadding="0" width="50%" border="0" align="center">
+<div class="figure" id="frogs-fig"><table cellspacing="0" cellpadding="0" width="50%" border="0" align="center">
 <caption align="bottom" class="figure-caption"><strong class="cnx_label">Figure 1</strong></caption>
-<thead><tr><th class="figure-name"><strong class="title">Some very cute dogs</strong></th></tr></thead>
+<thead><tr><th class="figure-name"><strong class="title">Some very cute frogs</strong></th></tr></thead>
 <tbody><tr><td class="inner-figure"><table cellspacing="0" cellpadding="0" border="0" class="horizontal-subfigure">
 <tfoot><tr>
 <th class="horizontal-subfigure-caption"><strong class="cnx_label">(a) </strong></th>
 <th class="horizontal-subfigure-caption"><strong class="cnx_label">(b) </strong></th>
 </tr></tfoot>
 <tbody><tr>
-<td class="inner-horizontal-subfigure" id="dogs-subfig1"><span class="media" id="dog-1"><img src="image1.jpg" alt="A dog sitting on a bed"></span></td>
-<td class="inner-horizontal-subfigure" id="dogs-subfig2"><span class="media" id="dog-2"><img src="image2.jpg" alt="A dog looking on"></span></td>
+<td class="inner-horizontal-subfigure" id="frogs-subfig1"><span class="media" id="frog-1"><img src="image1.jpg" alt="A frog sitting on a bed"></span></td>
+<td class="inner-horizontal-subfigure" id="frogs-subfig2"><span class="media" id="frog-2"><img src="image2.jpg" alt="A frog looking on"></span></td>
 </tr></tbody>
 </table></td></tr></tbody>
 </table></div>
@@ -3949,8 +3946,8 @@ reference "&amp;amp;". More information can be found on the
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
  <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
-&lt;media id="dog_on_couch"
- alt="A dog sitting on a couch."&gt;
+&lt;media id="frog_on_couch"
+ alt="A frog sitting on a couch."&gt;
  
  &lt;image mime-type="image/jpeg"
  src="image1.jpg" /&gt;
@@ -3958,7 +3955,7 @@ reference "&amp;amp;". More information can be found on the
 &lt;/media&gt;
  </code></pre></div>
  <p class="para">Results in this display:</p>
-<img src="image1.jpg" alt="A dog sitting on a couch">
+<img src="image1.jpg" alt="A frog sitting on a couch">
 
 
 <h2 class="list-header">
@@ -4032,7 +4029,7 @@ The <code class="codeline">image</code> tag is used to place image files, such a
  </code></pre></div></div>
  <p class="para">Results in this display:</p>
 
-<span class="media" id="frogue"><img src="https://raw.githubusercontent.com/openstax/cnxml-help/main/image1.jpg" alt="A greyhound relaxing on a bed."></span>
+<span class="media" id="frogue"><img src="https://raw.githubusercontent.com/openstax/cnxml-help/main/image1.jpg" alt="round frog doing a handstand."></span>
 
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
  <p class="para">This CNXML:</p>
@@ -4047,7 +4044,7 @@ The <code class="codeline">image</code> tag is used to place image files, such a
 &lt;/media&gt;
  </code></pre></div>
  <p class="para">Results in this display:</p>
-<span class="media" id="greyhound"><img src="https://raw.githubusercontent.com/openstax/cnxml-help/main/image1.jpg" alt="A greyhound relaxing on a bed."></span>
+<span class="media" id="greyhound"><img src="https://raw.githubusercontent.com/openstax/cnxml-help/main/image1.jpg" alt="A round frog doing a handstand."></span>
  
 <p class="additionalnote">This example demonstrates the use of the <code class="codeline">for</code> attribute to specify an alternate image for the PDF version
 of the module. The Web-ready JPEG image, here used as the default option, will be displayed when viewing the module online and the second image, a higher-resolution EPS file, will be used for the PDF version.
@@ -5758,7 +5755,7 @@ numbering; numbering is controlled by the parent tag's "type" attribute.
 <div class="code"><pre class="codeblock"><code>
 &lt;figure id="fig1"&gt;
  &lt;label&gt;Figura&lt;/label&gt;
- &lt;media id="dogpic" alt="Perro sentado en la cama"&gt;
+ &lt;media id="frogpic" alt="Perro sentado en la cama"&gt;
  &lt;image mime-type="image/jpeg" src="image1.jpg" /&gt;
  &lt;/media&gt;
  &lt;caption&gt;Este es mi perro Benny
@@ -5770,7 +5767,7 @@ numbering; numbering is controlled by the parent tag's "type" attribute.
 <caption class="figure-caption" align="bottom">
 <strong class="cnx_label">Figura 1: </strong>Este es mi perro Benny
  haciendo lo que hace mejor.</caption>
-<tbody><tr><td class="inner-figure"><span class="media" id="dogpic"><img src="image1.jpg" alt="Un perro sentado en una cama"></span></td></tr></tbody>
+<tbody><tr><td class="inner-figure"><span class="media" id="frogpic"><img src="image1.jpg" alt="Un perro sentado en una cama"></span></td></tr></tbody>
 </table></div>
 
 
