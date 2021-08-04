@@ -1,6 +1,6 @@
 
 
-<h1 id="cnx_eip_help_title">Introduction to CNXML tags</h1>
+<h1 >Introduction to CNXML tags</h1>
 
 <div><a href="#tags">CNXML tag list</a></div>
 
@@ -145,7 +145,7 @@
 
 
 
-<div id="content"><h1 id="cnx_eip_help_title">Using the 
+<div id="content"><h1 >Using the 
             &lt;content&gt; tag
           </h1></div>
       
@@ -255,7 +255,7 @@
 
 
 
-<div id="section"><h1 id="cnx_eip_help_title">Using the 
+<div id="section"><h1 >Using the 
             &lt;section&gt; tag
           </h1></div>
 
@@ -355,7 +355,7 @@
 
 
 
-<div id="code"><h1 id="cnx_eip_help_title">Using the 
+<div id="code"><h1 >Using the 
             &lt;code&gt; tag
           </h1></div>
 
@@ -451,7 +451,7 @@
 
 
 
-<div id="list"><h1 id="cnx_eip_help_title">Using the 
+<div id="list"><h1 >Using the 
             &lt;list&gt; tag
           </h1></div>
   
@@ -602,7 +602,7 @@
 
 
 
-<div id="item"><h1 id="cnx_eip_help_title">Using the 
+<div id="item"><h1 >Using the 
             &lt;item&gt; tag
           </h1></div>
       
@@ -659,7 +659,7 @@
 
 
 
-<div id="equation"><h1 id="cnx_eip_help_title">Using the 
+<div id="equation"><h1 >Using the 
             &lt;equation&gt; tag
           </h1></div>
 
@@ -789,7 +789,7 @@
 
 
 
-<div id="note"><h1 id="cnx_eip_help_title">Using the 
+<div id="note"><h1 >Using the 
             &lt;note&gt; tag
           </h1></div>
 
@@ -878,7 +878,7 @@
 
 
 
-<div id="exercise"><h1 id="cnx_eip_help_title">Using the 
+<div id="exercise"><h1 >Using the 
             &lt;exercise&gt; tag
           </h1></div>
 
@@ -986,7 +986,7 @@
 
 
 
-<div id="problem"><h1 id="cnx_eip_help_title">Using the 
+<div id="problem"><h1 >Using the 
             &lt;problem&gt; tag
           </h1></div>
       
@@ -1076,7 +1076,7 @@
 
 
 
-<div id="solution"><h1 id="cnx_eip_help_title">Using the 
+<div id="solution"><h1 >Using the 
             &lt;solution&gt; tag
           </h1></div>
       
@@ -1181,7 +1181,7 @@
 
 
 
-<div id="commentary"><h1 id="cnx_eip_help_title">Using the 
+<div id="commentary"><h1 >Using the 
             &lt;commentary&gt; tag
           </h1></div>
       
@@ -1282,7 +1282,7 @@
 
 
 
-<div id="example"><h1 id="cnx_eip_help_title">Using the 
+<div id="example"><h1 >Using the 
             &lt;example&gt; tag
           </h1></div>
 
@@ -1352,7 +1352,7 @@
 
 
 
-<div id="table"><h1 id="cnx_eip_help_title">Using the 
+<div id="table"><h1 >Using the 
             &lt;table&gt; tag
           </h1></div>
 
@@ -1545,7 +1545,7 @@
 
 
 
-<div id="cnx_module_header"><h1 id="cnx_eip_help_title">Using the 
+<div id="cnx_module_header"><h1 >Using the 
             &lt;tgroup&gt; tag
           </h1></div>
 
@@ -1725,7 +1725,7 @@
 
 
 
-<div id="cnx_module_header"><h1 id="cnx_eip_help_title">Using the 
+<div id="cnx_module_header"><h1 >Using the 
             &lt;colspec&gt; tag
           </h1></div>
 
@@ -1905,7 +1905,7 @@
 
 
 
-<div id="cnx_module_header"><h1 id="cnx_eip_help_title">Using the 
+<div id="cnx_module_header"><h1 >Using the 
             &lt;spanspec&gt; tag
           </h1></div>
 
@@ -2077,7 +2077,7 @@
 
 
 
-<div id="cnx_module_header"><h1 id="cnx_eip_help_title">Using the 
+<div id="cnx_module_header"><h1 >Using the 
             &lt;thead&gt; tag
           </h1></div>
 
@@ -2189,7 +2189,7 @@
 
 
 
-<div id="cnx_module_header"><h1 id="cnx_eip_help_title">Using the 
+<div id="cnx_module_header"><h1 >Using the 
             &lt;tfoot&gt; tag
           </h1></div>
 
@@ -2301,7 +2301,7 @@
 
 
 
-<div id="cnx_module_header"><h1 id="cnx_eip_help_title">Using the 
+<div id="cnx_module_header"><h1 >Using the 
             &lt;tbody&gt; tag
           </h1></div>
 
@@ -2397,7 +2397,7 @@
 
 
 
-<div id="cnx_module_header"><h1 id="cnx_eip_help_title">Using the 
+<div id="cnx_module_header"><h1 >Using the 
             &lt;row&gt; tag
           </h1></div>
 
@@ -2521,7 +2521,7 @@
 
 
 
-<div id="cnx_module_header"><h1 id="cnx_eip_help_title">Using the 
+<div id="cnx_module_header"><h1 >Using the 
             &lt;entrytbl&gt; tag
           </h1></div>
 
@@ -2813,7 +2813,7 @@
 
 
 
-<div id="entry"><h1 id="cnx_eip_help_title">Using the 
+<div id="entry"><h1 >Using the 
             &lt;entry&gt; tag
           </h1></div>
       
@@ -3046,7 +3046,7 @@
 
 
 
-<div id="rule"><h1 id="cnx_eip_help_title">Using the 
+<div id="rule"><h1 >Using the 
             &lt;rule&gt; tag
           </h1></div>
 
@@ -3150,7 +3150,7 @@
 
 
 
-<div id="statement"><h1 id="cnx_eip_help_title">Using the 
+<div id="statement"><h1 >Using the 
             &lt;statement&gt; tag
           </h1></div>
       
@@ -3212,7 +3212,7 @@
 
 
 
-<div id="cnx_module_header"><h1 id="cnx_eip_help_title">Using the 
+<div id="cnx_module_header"><h1 >Using the 
             &lt;proof&gt; tag
           </h1></div>
 
@@ -3298,7 +3298,7 @@
 
 
 
-<div id="definition"><h1 id="cnx_eip_help_title">Using the 
+<div id="definition"><h1 >Using the 
             &lt;definition&gt; tag
           </h1></div>
 
@@ -3402,7 +3402,7 @@
 
 
 
-<div id="meaning"><h1 id="cnx_eip_help_title">Using the 
+<div id="meaning"><h1 >Using the 
             &lt;meaning&gt; tag
           </h1></div>
       
@@ -3489,7 +3489,7 @@
 
 
 
-<div id="glossary"><h1 id="cnx_eip_help_title">Using the 
+<div id="glossary"><h1 >Using the 
             &lt;glossary&gt; tag
           </h1></div>
       
@@ -3564,7 +3564,7 @@
 
 
 
-<div id="seealso"><h1 id="cnx_eip_help_title">Using the 
+<div id="seealso"><h1 >Using the 
             &lt;seealso&gt; tag
           </h1></div>
       
@@ -3639,7 +3639,7 @@
 
 
 
-<div id="quote(block)"><h1 id="cnx_eip_help_title">Using the 
+<div id="quote(block)"><h1 >Using the 
             &lt;quote&gt; tag
           </h1></div>
 
@@ -3774,7 +3774,7 @@
 
 
 
-<div id="figure"><h1 id="cnx_eip_help_title">Using the 
+<div id="figure"><h1 >Using the 
             &lt;figure&gt; tag
           </h1></div>
 
@@ -3866,7 +3866,7 @@
 
 
 
-<div id="caption"><h1 id="cnx_eip_help_title">Using the 
+<div id="caption"><h1 >Using the 
             &lt;caption&gt; tag
           </h1></div>
       
@@ -3932,7 +3932,7 @@
 
 
 
-<div id="subfigure"><h1 id="cnx_eip_help_title">Using the 
+<div id="subfigure"><h1 >Using the 
             &lt;subfigure&gt; tag
           </h1></div>
       
@@ -4026,7 +4026,7 @@
 
 
 
-<div id="preformat (block)"><h1 id="cnx_eip_help_title">Using the 
+<div id="preformat (block)"><h1 >Using the 
             &lt;preformat&gt; tag
           </h1></div>
 
@@ -4099,7 +4099,7 @@ Roses are red
 
 
 
-<div id="newline"><h1 id="cnx_eip_help_title">Using the 
+<div id="newline"><h1 >Using the 
             &lt;newline&gt; tag
           </h1></div>
       
@@ -4239,7 +4239,7 @@ Roses are red
 
 
 
-<div id="space"><h1 id="cnx_eip_help_title">Using the 
+<div id="space"><h1 >Using the 
             &lt;space&gt; tag
           </h1></div>
       
@@ -4337,7 +4337,7 @@ Roses are red
 
 
 
-<div id="media"><h1 id="cnx_eip_help_title">Using the 
+<div id="media"><h1 >Using the 
             &lt;media&gt; tag
           </h1></div>
 
@@ -4428,7 +4428,7 @@ reference "&amp;amp;". More information can be found on the
 <a href="#preformat">preformat</a> (media must be block display), <a href="#para">para</a>, <a href="#title">title</a>, <a href="#label">label</a>, <a href="#cite">cite</a>, <a href="#cite-title">cite-title</a>, <a href="#link">link</a>, <a href="#emphasis">emphasis</a>, <a href="#term">term</a>, <a href="#sub">sub</a>, <a href="#sup">sup</a>, <a href="#quote">quote</a> (media must be block display), <a href="#foreign">foreign</a>, <a href="#footnote">footnote</a>, <a href="#equation">equation</a>, <a href="#note">note</a> (media must be block display), <a href="#item">item</a>, <a href="#code">code</a> (media must be block display), <a href="#figure">figure</a>, <a href="#subfigure">subfigure</a>, <a href="#caption">caption</a>, <a href="#commentary">commentary</a>, <a href="#meaning">meaning</a>, <a href="#entry">entry</a>, <a href="#statement">statement</a>, <a href="#proof">proof</a>, <a href="#problem">problem</a>, <a href="#solution">solution</a>, <a href="#content">content</a> (media must be block display), <a href="#section">section</a> (media must be block display)</div>
 
 
-<div id="cnx_module_header"><h1 id="cnx_eip_help_title">Using the 
+<div id="cnx_module_header"><h1 >Using the 
             &lt;image&gt; tag
           </h1></div>
 
@@ -4570,7 +4570,7 @@ reference "&amp;amp;". More information can be found on the
 
 
 
-<div id="audio"><h1 id="cnx_eip_help_title">Using the 
+<div id="audio"><h1 >Using the 
             &lt;audio&gt; tag
           </h1></div>
       
@@ -4704,7 +4704,7 @@ reference "&amp;amp;". More information can be found on the
 
 
 
-<div id="video"><h1 id="cnx_eip_help_title">Using the 
+<div id="video"><h1 >Using the 
             &lt;video&gt; tag
           </h1></div>
       
@@ -4859,7 +4859,7 @@ reference "&amp;amp;". More information can be found on the
 
 
 
-<div id="java-applet"><h1 id="cnx_eip_help_title">Using the 
+<div id="java-applet"><h1 >Using the 
             &lt;java-applet&gt; tag
           </h1></div>
       
@@ -4996,7 +4996,7 @@ reference "&amp;amp;". More information can be found on the
 
 
 
-<div id="labview"><h1 id="cnx_eip_help_title">Using the 
+<div id="labview"><h1 >Using the 
             &lt;labview&gt; tag
           </h1></div>
       
@@ -5116,7 +5116,7 @@ reference "&amp;amp;". More information can be found on the
 
 
 
-<div id="cnx_module_header"><h1 id="cnx_eip_help_title">Using the 
+<div id="cnx_module_header"><h1 >Using the 
             &lt;param&gt; tag
           </h1></div>
 
@@ -5183,7 +5183,7 @@ reference "&amp;amp;". More information can be found on the
 
 
 
-<div id="download"><h1 id="cnx_eip_help_title">Using the 
+<div id="download"><h1 >Using the 
             &lt;download&gt; tag
           </h1></div>
       
@@ -5288,7 +5288,7 @@ reference "&amp;amp;". More information can be found on the
 
 
 
-<div id="emphasis"><h1 id="cnx_eip_help_title">Using the 
+<div id="emphasis"><h1 >Using the 
             &lt;emphasis&gt; tag
           </h1></div>
 
@@ -5366,7 +5366,7 @@ reference "&amp;amp;". More information can be found on the
 
 
 
-<div id="quote(inline)"><h1 id="cnx_eip_help_title">Using the 
+<div id="quote(inline)"><h1 >Using the 
             &lt;quote&gt; tag
           </h1></div>
 
@@ -5500,7 +5500,7 @@ reference "&amp;amp;". More information can be found on the
 
 
 
-<div id="foreign"><h1 id="cnx_eip_help_title">Using the 
+<div id="foreign"><h1 >Using the 
             &lt;foreign&gt; tag
           </h1></div>
 
@@ -5589,7 +5589,7 @@ reference "&amp;amp;". More information can be found on the
 
 
 
-<div id="code"><h1 id="cnx_eip_help_title">Using the 
+<div id="code"><h1 >Using the 
             &lt;code&gt; tag
           </h1></div>
 
@@ -5686,7 +5686,7 @@ reference "&amp;amp;". More information can be found on the
 
 
 
-<div id="sub"><h1 id="cnx_eip_help_title">Using the 
+<div id="sub"><h1 >Using the 
             &lt;sub&gt; tag
           </h1></div>
 
@@ -5735,7 +5735,7 @@ reference "&amp;amp;". More information can be found on the
 
 
 
-<div id="sup"><h1 id="cnx_eip_help_title">Using the 
+<div id="sup"><h1 >Using the 
             &lt;sup&gt; tag
           </h1></div>
 
@@ -5790,7 +5790,7 @@ reference "&amp;amp;". More information can be found on the
 
 
 
-<div id="preformat(inline)"><h1 id="cnx_eip_help_title">Using the 
+<div id="preformat(inline)"><h1 >Using the 
             &lt;preformat&gt; tag
           </h1></div>
 
@@ -5870,7 +5870,7 @@ Roses are red
 
 
 
-<div id="link"><h1 id="cnx_eip_help_title">Using the 
+<div id="link"><h1 >Using the 
             &lt;link&gt; tag
           </h1></div>
 
@@ -5985,7 +5985,7 @@ reference "&amp;amp;". More information can be found on the
 
 
 
-<div id="cite"><h1 id="cnx_eip_help_title">Using the 
+<div id="cite"><h1 >Using the 
             &lt;cite&gt; tag
           </h1></div>
 
@@ -6092,7 +6092,7 @@ is a classic novel.
 
 
 
-<div id="cite-title"><h1 id="cnx_eip_help_title">Using the 
+<div id="cite-title"><h1 >Using the 
             &lt;cite-title&gt; tag
           </h1></div>
       
@@ -6177,7 +6177,7 @@ is a classic novel.
 
 
 
-<div id="term"><h1 id="cnx_eip_help_title">Using the 
+<div id="term"><h1 >Using the 
             &lt;term&gt; tag
           </h1></div>
 
@@ -6289,7 +6289,7 @@ is a classic novel.
 
 
 
-<div id="title"><h1 id="cnx_eip_help_title">Using the 
+<div id="title"><h1 >Using the 
             &lt;title&gt; tag
           </h1></div>
 
@@ -6381,7 +6381,7 @@ is a classic novel.
 
 
 
-<div id="label"><h1 id="cnx_eip_help_title">Using the 
+<div id="label"><h1 >Using the 
             &lt;label&gt; tag
           </h1></div>
       
@@ -6461,7 +6461,7 @@ is a classic novel.
 
 
 
-<div id="footnote"><h1 id="cnx_eip_help_title">Using the 
+<div id="footnote"><h1 >Using the 
             &lt;footnote&gt; tag
           </h1></div>
       
