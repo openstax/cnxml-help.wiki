@@ -3449,7 +3449,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <caption class="figure-caption" align="bottom">
 <strong class="cnx_label">Figure 1: </strong>Notice how cute the frog is just sitting there.</caption>
 <thead><tr><th class="figure-name"><strong class="title">The World's Cutest Frog</strong></th></tr></thead>
-<tbody><tr><td class="inner-figure"><span class="media" id="frogpic"><img src="https://raw.githubusercontent.com/openstax/cnxml-help/main/image1.jpg" alt="A frog doing a handstand."></span></td></tr></tbody>
+<tbody><tr><td class="inner-figure"><span class="media" id="frogpic"><img src="https://raw.githubusercontent.com/openstax/cnxml-help/main/image1.jpg" alt="A frog sitting upside down"></span></td></tr></tbody>
 </table></div>
 
 
@@ -3538,7 +3538,7 @@ This frog is sitting, unlike some frogs.
 </caption>
 <tbody>
 <tr><td class="inner-figure"><span class="media" id="frog-picture">
-<img src="image1.jpg" id="frog-img" alt="A frog sitting upside down"></span></td></tr>
+<img src="https://raw.githubusercontent.com/openstax/cnxml-help/main/image1.jpg" id="frog-img" alt="A frog sitting upside down"></span></td></tr>
 </tbody>
 </table>
 </div>
@@ -3944,15 +3944,14 @@ reference "&amp;amp;". More information can be found on the
  <p class="para">This CNXML:</p>
 <div class="code"><pre class="codeblock"><code>
 &lt;media id="frog_on_couch"
- alt="A frog sitting on a couch."&gt;
+ alt="A frog sitting upside down."&gt;
  
  &lt;image mime-type="image/jpeg"
- src="image1.jpg" /&gt;
-		 
+ src="image1.jpg" /&gt; 
 &lt;/media&gt;
  </code></pre></div>
  <p class="para">Results in this display:</p>
-<img src="image1.jpg" alt="A frog sitting on a couch">
+<img src="https://raw.githubusercontent.com/openstax/cnxml-help/main/image1.jpg" alt="A frog sitting upside down.">
 
 
 <h2 class="list-header">
@@ -4026,7 +4025,7 @@ The <code class="codeline">image</code> tag is used to place image files, such a
  </code></pre></div></div>
  <p class="para">Results in this display:</p>
 
-<span class="media" id="frogue"><img src="https://raw.githubusercontent.com/openstax/cnxml-help/main/image1.jpg" alt="round frog doing a handstand."></span>
+<span class="media" id="frogue"><img src="https://raw.githubusercontent.com/openstax/cnxml-help/main/image1.jpg" alt="A round frog doing a handstand."></span>
 
 <h2 class="example-header"><span class="cnx_label">Example</span></h2>
  <p class="para">This CNXML:</p>
@@ -4041,7 +4040,7 @@ The <code class="codeline">image</code> tag is used to place image files, such a
 &lt;/media&gt;
  </code></pre></div>
  <p class="para">Results in this display:</p>
-<span class="media" id="greyhound"><img src="https://raw.githubusercontent.com/openstax/cnxml-help/main/image1.jpg" alt="A round frog doing a handstand."></span>
+<span class="media" id="frogue"><img src="https://raw.githubusercontent.com/openstax/cnxml-help/main/image1.jpg" alt="A round frog doing a handstand."></span>
  
 <p class="additionalnote">This example demonstrates the use of the <code class="codeline">for</code> attribute to specify an alternate image for the PDF version
 of the module. The Web-ready JPEG image, here used as the default option, will be displayed when viewing the module online and the second image, a higher-resolution EPS file, will be used for the PDF version.
