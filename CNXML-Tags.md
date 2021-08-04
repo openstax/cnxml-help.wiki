@@ -5589,7 +5589,7 @@ reference "&amp;amp;". More information can be found on the
 
 
 
-<div id="code(inline)"><h1 id="cnx_eip_help_title">Using the 
+<div id="code"><h1 id="cnx_eip_help_title">Using the 
             &lt;code&gt; tag
           </h1></div>
 
