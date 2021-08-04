@@ -4174,7 +4174,7 @@ reference "&amp;amp;". More information can be found on the
 <div id="cnx_module_header"><h1 >Using the 
             &lt;image&gt; tag
           </h1></div>
-      <h2 class="para-header"><strong class="name">Description</strong></h2>
+
 <div class="para" id="cnx_eip_help_description">
       The <code class="codeline">image</code> tag is used to place
       image files, such as JPG, GIF, and PNG, into modules. Any image file with a valid
@@ -4825,7 +4825,7 @@ reference "&amp;amp;". More information can be found on the
 <div id="cnx_module_header"><h1 >Using the 
             &lt;param&gt; tag
           </h1></div>
-      <h2 class="para-header"><strong class="name">Description</strong></h2>
+
 <div class="para" id="cnx_eip_help_description">
   The <code class="codeline">param</code> tag is used to pass parameters 
   to the various types of media elements.
