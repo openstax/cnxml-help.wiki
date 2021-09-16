@@ -1627,12 +1627,12 @@ Dichotomies
  The width of the column.
 <i>Possible values:</i>
 <div class="list"><ul class="bullet">
-<li class="item">a proportional measure (i.e., number*) - "5*" means five times the proportion.</li><li class="item">a fixed measure (i.e., a number followed by units) - "3pt" means 3 points.</li>
+<li class="item">a proportional measure (i.e., number*) - "5*" means five times the proportion.</li><li class="item">a percentage - "50%" means the column would take up 50% of the table</li><li class="item">a fixed measure (i.e., a number followed by units) - "3rem"</li>
 <!--
 <value name="a mixed measure">5*+3pt means five times the proportion plus 3 points.</value>
 -->
 </ul></div>
- Default is "1*".
+ Default is "1*". OpenStax's order of preference is proportions, t hen  percentages, then rems.
  </li>
 <li class="item">
 <b>colsep</b> <i>(optional)</i>: 
