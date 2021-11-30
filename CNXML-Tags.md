@@ -3461,7 +3461,7 @@ numbers, hyphens, underscores, colons, and/or periods (no spaces).
 <b>orient</b> <i>(optional)</i>: 
 
  Allows you to determine which way <a href="#subfigure">subfigure</a> elements are 
- arranged. Has no effect if the figure has no <a href="#subfigure">subfigure</a> children.
+ arranged. Has no effect if the figure has no <a href="#subfigure">subfigure</a> children. THIS IS CURRENTLY NOT SUPPORTED. Please use one figure with labels for the subfigures and upload as one image.
 <i>Possible values:</i>
 <div class="list"><ul class="bullet">
 <li class="item">horizontal - 
