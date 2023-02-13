@@ -15,7 +15,7 @@
 <td valign="top">
  <div class="list">
  <ul class="bullet">
-<li class="item"><a href="#using the &lt;content&gt; tag">content</a></li>
+<li class="item"><a href="#Using the &lt;content&gt; tag">content</a></li>
 <li class="item"><a href="#section">section</a></li>
 <li class="item"><a href="#para">para</a></li>
 <li class="item"><a href="#example">example</a></li>
